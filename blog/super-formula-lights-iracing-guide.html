@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Super Formula Lights iRacing guide: setup, braking, throttle control</title>
+  <meta name="description" content="Learn how to drive the SF23 Lights competitive on iRacing. Setup baseline, braking technique, and throttle management for consistent lap times." />
+  <link rel="canonical" href="https://realiracing.com/blog/super-formula-lights-iracing-guide.html" />
+  <meta property="og:title" content="Super Formula Lights iRacing guide: setup, braking, throttle control" />
+  <meta property="og:description" content="Learn how to drive the SF23 Lights competitive on iRacing. Setup baseline, braking technique, and throttle management for consistent lap times." />
+  <meta property="og:url" content="https://realiracing.com/blog/super-formula-lights-iracing-guide.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://realiracing.com/assets/photos/pedals-cover.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="563" />
+  <meta property="og:image:alt" content="Cover art: a rising series of bars" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://realiracing.com/assets/photos/pedals-cover.jpg" />
+  <link rel="stylesheet" href="blog.css?v=20261123" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Super Formula Lights iRacing guide: setup, braking, throttle control",
+    "description": "Learn how to drive the SF23 Lights competitive on iRacing. Setup baseline, braking technique, and throttle management for consistent lap times.",
+    "author": { "@type": "Person", "@id": "https://realiracing.com/#carlos", "name": "Carlos Martinez", "url": "https://realiracing.com/", "sameAs": ["https://www.youtube.com/@realtape","https://www.instagram.com/realiracing"] },
+    "publisher": { "@type": "Organization", "name": "RealIRacing", "url": "https://realiracing.com" },
+    "mainEntityOfPage": "https://realiracing.com/blog/super-formula-lights-iracing-guide.html",
+    "image": "https://realiracing.com/assets/photos/pedals-cover.jpg",
+    "datePublished": "2026-11-09",
+    "dateModified": "2026-11-09"
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realiracing.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://realiracing.com/blog/"},{"@type":"ListItem","position":3,"name":"Super Formula Lights iRacing guide: setup, braking, throttle control","item":"https://realiracing.com/blog/super-formula-lights-iracing-guide.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ItemList","name":"The gear in this guide","itemListElement":[{"@type":"ListItem","position":1,"name":"MOZA R9 Direct Drive Wheelbase","description":"9 N·m direct drive — the base bolted to my rig right now","url":"https://realiracing.com/blog/super-formula-lights-iracing-guide.html#rir-gear"},{"@type":"ListItem","position":2,"name":"MOZA CS V2 Steering Wheel","description":"the round rim my whole FFB profile is tuned around","url":"https://realiracing.com/blog/super-formula-lights-iracing-guide.html#rir-gear"},{"@type":"ListItem","position":3,"name":"1440p 120 Hz+ G-SYNC Compatible Gaming Monitor","description":"my single-screen setup — high refresh matters more than size","url":"https://realiracing.com/blog/super-formula-lights-iracing-guide.html#rir-gear"}]}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much harder should I brake in the SF23 Lights compared to the F3?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The SF23 Lights brakes 8-12 percent harder than the F3 at most tracks. This means your braking marker moves deeper into the braking zone by roughly one car length at high-speed corners. Start with your F3 marker and move it one car length deeper, then adjust forward or backward based on whether you lock the fronts or run wide." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my car feel loose mid-corner even with a soft front wing?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Loose mid-corner is usually a throttle or brake issue, not aero. You are either releasing brake pressure too quickly (causing sudden weight transfer rearward) or applying throttle before your target apex. Delay throttle application and hold a small brake pressure (5-10 percent) into mid-corner. If that fixes it, your aero setup is correct." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a safe brake bias starting point for the SF23 Lights?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Start with 55-58 percent front bias. Most drivers find 56-57 percent front produces consistent braking without lock-ups on typical road courses. If you are locking the fronts, move bias backward by 1 percent. If you lose front confidence on late braking, move bias forward by 1 percent." }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should I pit in a 60-minute SF23 Lights race?",
+      "acceptedAnswer": { "@type": "Answer", "text": "One pit stop between lap 30 and lap 40 is typical for a 60-minute race on a road course. Tire degradation costs you 0.3-0.5 seconds per lap by lap 40, so a pit stop is faster than running the full race on one set. Monitor tire pressure in practice. If tires reach 28+ psi by lap 35, pit closer to lap 30." }
+    }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">
+      <svg class="nav-logo-wheel" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#e8ff00" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#2a2d35" stroke-width="7"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#e8ff00" stroke-width="2" stroke-dasharray="14 56" stroke-dashoffset="-10"/>
+        <line x1="20" y1="20" x2="7" y2="24" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="33" y2="16" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="20" y2="34" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#e8ff00"/>
+      </svg>
+      <span>Real</span>IRacing
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#media">Media</a></li>
+      <li><a href="/#content">Content</a></li>
+      <li><a class="active" href="/blog/">Blog</a></li>
+      <li><a href="/packs/">Setup Packs</a></li>
+      <li><a href="/forum/">Forum</a></li>
+      <li><a href="/gear.html">My Rig</a></li>
+      <li><a href="/#platforms">Platforms</a></li>
+      <li><a class="nav-cta" href="https://www.youtube.com/@realtape" target="_blank">Subscribe</a></li>
+    </ul>
+  </nav>
+
+  <main class="article-wrap">
+    <p class="section-label">Car Guide · Open Wheel</p>
+    <h1>Super Formula Lights iRacing guide: setup, braking, throttle control</h1>
+    <div class="article-meta">
+      <span class="author"><a href="https://dongaston.com/" rel="noopener" style="color:inherit">Carlos Martinez</a></span>
+      <span class="dot">·</span>
+      <span>Updated November 9, 2026</span>
+      <span class="dot">·</span>
+      <span>9 min read</span>
+      <span class="dot">·</span>
+      <a class="meta-gear" href="#rir-gear">Gear picks ↓</a>
+    </div>
+
+        <figure class="article-photo">
+          <img src="/assets/photos/pedals-cover.jpg" width="1000" height="563" alt="Cover art: a rising series of bars" srcset="/assets/photos/pedals-cover-sm.jpg 560w, /assets/photos/pedals-cover.jpg 1000w" sizes="(max-width: 760px) 100vw, 712px" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption>Illustration: RealiRacing</figcaption>
+        </figure>
+
+    <div class="article-body">
+      <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Some links on this page may earn RealIRacing a commission at no extra cost to you. Gear I personally race on is called out as such; other picks are researched recommendations.</p>
+
+      
+
+      <p class="article-lead">The Super Formula Lights SF23 sits between the Dallara F3 and the full Super Formula SF23 in iRacing's open-wheel progression. It is quicker, more forgiving on entry, and more demanding on exit than the F3. Drivers often expect it to feel like a larger car with more grip, but the SF23 Lights rewards precision in throttle application and corner entry speed more than raw aggression.</p>
+
+      <p>This guide covers the fundamental differences in how you approach the SF23 Lights relative to junior open-wheel cars, baseline setup tuning, braking markers, and the throttle control required to extract consistent pace without crashing.</p>
+
+      <h2>Setup baseline and aerodynamic balance</h2>
+
+      <p>Start with the default setup and run 15-20 laps before making changes. The SF23 Lights is more sensitive to aero balance than the F3. A common baseline is neutral to slightly rear-biased aero (50/50 to 52/48 front to rear), which gives you predictable mid-corner rotation without loose front entry.</p>
+
+      <ul>
+        <li>Ride height: start at minimum front, 2-3 mm rear. Lower ride height increases aero load and downforce. Increase rear ride height if the car feels planted on corner exit but loose on entry.</li>
+        <li>Anti-roll bars: front bar stiffer than rear for understeer control on long corners. A ratio of 10 front to 7 rear is a working starting point. Adjust front bar stiffness first if the car is loose or tight.</li>
+        <li>Brake bias: set 55-58 percent to front. The SF23 Lights has harder braking markers than the F3, so front bias is higher. Adjust bias backward if you lock the fronts repeatedly; forward if you lose confidence on late braking.</li>
+        <li>Differential: coast lock at 40-50 percent, power lock at 60-70 percent. Lower coast lock makes the rear slide on entry, which helps rotation but reduces edge grip. Increase coast lock if you are spun by understeer on turn-in.</li>
+      </ul>
+
+      <div class="tip-box">
+        <span class="box-label">Loose mid-corner fix</span>
+        <p>Do not run aggressive front wing immediately. Pilots often add front wing to fix loose mid-corner behavior, but loose mid-corner is usually a throttle control or brake bias issue, not aero. Fix steering input first, then aero.</p>
+      </div>
+
+      <h2>Braking and trail braking technique</h2>
+
+      <p>The SF23 Lights brakes later than the F3 and requires smooth brake application to avoid locking the fronts. Many drivers brake too hard at trail-brake entry and lose speed entering the turn. Progressive braking that releases brake pressure gradually into the corner is the fastest method.</p>
+
+      <p>Start your braking marker slightly later than you did in the F3. On most high-speed corners (130+ mph entry speed), move your marker 1-2 car lengths deeper into the braking zone. On slower corners, the difference is smaller. Once you find your marker, brake in a straight line for the first 50 percent of deceleration, then begin releasing brake pressure as you turn in.</p>
+
+      <ul>
+        <li>Trail brake pressure: start with 60-70 percent brake force at turn-in and release to 20-40 percent by mid-corner. Release brake force progressively; avoid abrupt on/off inputs.</li>
+        <li>Lock prevention: if you are locking the fronts on entry, you are either braking too late, too hard, or not releasing brake pressure smoothly. Move your marker earlier by one car length and try again.</li>
+        <li>Threshold braking on downhill braking zones: brakes have more power downhill because weight transfers to the front. Use lighter pedal pressure and release earlier than on flat ground.</li>
+        <li>Brake temperature management: the SF23 Lights brakes heat up quickly in endurance stints. Monitor brake temperature on your dash. If brakes fade mid-stint, begin braking earlier to lower temperatures in the second half of the stint.</li>
+      </ul>
+
+      <h2>Throttle control and mid-corner momentum</h2>
+
+      <p>This is the largest difference from junior open-wheel cars. The SF23 Lights is sensitive to throttle input mid-corner. Applying throttle too aggressively destabilizes the rear and causes oversteer. Conversely, steering is slow if you delay throttle application waiting for the apex. The fastest drivers apply small throttle inputs early, building momentum smoothly.</p>
+
+      <ol>
+        <li>Apex speed first: decide your target apex speed before you enter the turn. Set your braking and entry speed to hit that apex speed with 100 percent throttle applied by the apex.</li>
+        <li>Smooth throttle progression: after turn-in, remain off throttle for 2-3 meters (roughly one-tenth of a second). Begin applying throttle gradually at 25 percent, then step to 50 percent by mid-corner, and reach 100 percent at or just before the apex.</li>
+        <li>Avoid on-off inputs: sudden throttle stabs cause the rear to slide. Smooth, progressive inputs keep the car stable.</li>
+        <li>Exit grip: once at 100 percent throttle at the apex, you have full power. Do not reduce throttle after the apex unless you are losing the rear. Keep your hands smooth and let the downforce stabilize the car through exit.</li>
+      </ol>
+
+      <p>A common error is lifting off throttle mid-corner to tighten the line. This causes sudden weight transfer rearward and oversteer. Instead, adjust your entry speed and apex speed target in the next lap. Consistency comes from committing to an apex speed and holding it with smooth inputs, not correcting mid-corner.</p>
+
+      <div class="tip-box">
+        <span class="box-label">Debug your pace</span>
+        <p>Record a clean lap and compare your throttle trace to a faster pilot's on the same track. Most SF23 Lights lag time comes from insufficient throttle application before the apex, not from braking later.</p>
+      </div>
+
+      <h2>Common driver errors and fixes</h2>
+
+      <ul>
+        <li>Loose mid-corner despite soft aero: you are releasing brake pressure too quickly or applying throttle too early. Delay throttle application by 0.1-0.2 seconds and hold a small brake pressure into mid-corner (5-10 percent).</li>
+        <li>Spinning on corner exit: you are applying full throttle before reaching the apex, or your apex speed is too high. Lower your target apex speed by 2-3 mph and progress throttle more slowly.</li>
+        <li>Slow corner exit and low top speed on straights: you are not at 100 percent throttle by the apex. Check your telemetry. If throttle position is below 80 percent at the apex, you are leaving pace on the table.</li>
+        <li>Locking fronts and unable to fix with brake bias: your braking point is too late. Move it one car length earlier and see if lock disappears. If it does, your brake bias is correct.</li>
+      </ul>
+
+      <h2>Tire management across a stint</h2>
+
+      <p>The SF23 Lights tires degrade faster than the F3 tires, especially the front left and rear right in right-hand turns. After 20 laps, you will lose 0.3-0.5 seconds of pace. Plan your qualifying and race strategy accordingly.</p>
+
+      <p>In practice, run heat-cycle laps (one or two aggressive laps to warm tires, then two cooling laps) to match tire temperature in qualifying. In longer races, plan a pit stop around 30-40 minutes to swap tires before tire degradation costs more than 0.8 seconds per lap.</p>
+
+      <ul>
+        <li>Tire pressure: start with 26-27 psi front and 26-27 psi rear. Tire pressure increases 0.5-1 psi per 10 laps due to heat. If tires are at 28+ psi by mid-stint, pit earlier.</li>
+        <li>Qualifying tires: use the heat cycle method to ensure tires are fully warm before your qualifying lap. Cold tires cost 0.2-0.3 seconds in the first lap.</li>
+        <li>Race tire management: pace your first 5 laps at 95 percent effort to bed tires. Run full pace laps 6-30. Plan a pit stop before lap 40 if tires are overheating.</li>
+      </ul>
+
+      <h2>Streaming and recording setup</h2>
+
+      <p>I stream and record iRacing races on OBS using the <a href="https://www.amazon.com/s?k=RTX+5060+Ti+8GB+graphics+card&amp;tag=realiracing-20" data-aff="gpu-rtx-5060-ti" target="_blank" rel="sponsored noopener">RTX 5060 Ti</a> on a 1440p 120 Hz monitor. The SF23 Lights at most tracks runs above 100 fps at high settings. Enable G-SYNC in your monitor settings and set OBS to capture at 60 fps. This balance preserves your frame rate in the sim while providing a smooth stream or recording file.</p>
+
+      <p>When comparing your lap to faster drivers, use RaceHub or iRacing's telemetry viewer to overlay throttle, brake, and steering traces. These tools reveal exactly where you lose time relative to the car ahead. This is more effective than reviewing onboard footage alone. Capture 2-3 clean laps per track in practice and save them for review during the offseason.</p>
+
+      <h2>Recommended progression</h2>
+
+      <p>If you are stepping up from the Dallara F3, your first session in the SF23 Lights will feel slow and loose. This is normal. Commit to 30 laps before you adjust setup or conclude the car is wrong for you. By lap 20, the car will feel more planted as you adapt your throttle application and braking technique.</p>
+
+      <p>After 50 laps, you should be within 1 second of your personal F3 pace at the same track. After 200 laps across multiple tracks, you will be near your baseline pace and ready to focus on setup tuning. A safe approach is to run a track you know well (Okayama, Suzuka, or Spa) and complete 50 laps in a single session to build muscle memory before moving to unfamiliar tracks.</p>
+
+      
+      <div class="tip-box rir-pitstop-callout">
+        <span class="box-label">From the RealiRacing shop</span>
+        <p><strong>Before your next session, free up your rig.</strong> NWM PitStop is the clean-up + stream-priority script set we run before every session &mdash; our own product, not a third-party pick. <a href="/packs/nwm-pitstop.html?utm_source=realiracing&amp;utm_medium=blog_callout&amp;utm_campaign=pitstop&amp;utm_content=super-formula-lights-iracing-guide">See NWM PitStop &rarr;</a></p>
+      </div>
+
+      <div id="rir-gear"><div class="gear-box">
+        <span class="box-label">The gear in this guide</span>
+        <div class="table-scroll">
+          <table class="gear-table">
+            <thead><tr><th scope="col">Pick</th><th scope="col">Why it made the list</th><th scope="col">Tested?</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9 Direct Drive Wheelbase</a></th><td>9 N·m direct drive — the base bolted to my rig right now</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=MOZA+CS+V2+steering+wheel&amp;rh=p_89%3AMOZA&amp;tag=realiracing-20" data-aff="moza-cs-v2" target="_blank" rel="sponsored noopener">MOZA CS V2 Steering Wheel</a></th><td>the round rim my whole FFB profile is tuned around</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=1440p+144hz+g-sync+compatible+gaming+monitor&amp;tag=realiracing-20" data-aff="monitor-1440p-120" target="_blank" rel="sponsored noopener">1440p 120 Hz+ G-SYNC Compatible Gaming Monitor</a></th><td>my single-screen setup — high refresh matters more than size</td><td><span class="rig-badge">Raced on</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aff-note">As an Amazon Associate I earn from qualifying purchases. Some links are affiliate links — I may earn a commission at no cost to you.</p>
+      </div></div>
+
+      <div class="cta-box">
+        <h3>Watch it, don't just read about it</h3>
+        <p>I stream and upload iRacing races on my MOZA R9 rig — real laps, real force feedback, real mistakes. See the gear from this guide working before you spend a cent.</p>
+        <a class="btn-primary" href="https://www.youtube.com/@realtape" target="_blank">▶ Subscribe on YouTube</a>
+      </div>
+      <div class="cta-box rir-pack-cta">
+        <h3>Skip the trial and error</h3>
+        <p>The force-feedback, pedal and baseline settings I actually race, written up as setup packs for MOZA, iRacing, ACC and Le Mans Ultimate. The opening section of each pack is free to read.</p>
+        <a class="btn-primary" href="/packs/">See the setup packs &rarr;</a>
+      </div>
+      <div class="cta-box rir-join-box">
+        <h3>Free FFB tuning checklist</h3>
+        <p>The order I tune force feedback in, from rig to wheelbase software to iRacing, plus the clipping check. Enter your email and the checklist opens right here. No spam, unsubscribe anytime.</p>
+        <form class="rir-join" method="post" novalidate data-api="https://netwebmedia.com/api/public/forms/submit" data-form="hub-realiracing-ffb" data-source="blog-ffb-checklist" data-campaign="ffb-checklist" data-dl="/ffb-checklist.html" data-ok="You're in. Here's your checklist:" data-bad="Enter a valid email." data-err="Something went wrong. Please try again.">
+          <div class="jr"><input id="rir-join-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@email.com" aria-label="Email address"><button class="btn-primary" type="submit">Send me the checklist</button></div>
+          <input class="hp" type="text" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="jm" role="status" aria-live="polite"></p>
+          <p class="fine">See the <a href="/privacy.html">privacy notice</a>.</p>
+        </form>
+      </div>
+
+      <h2>FAQ</h2>
+
+      <div class="faq-item">
+        <h3>How much harder should I brake in the SF23 Lights compared to the F3?</h3>
+        <p>The SF23 Lights brakes 8-12 percent harder than the F3 at most tracks. This means your braking marker moves deeper into the braking zone by roughly one car length at high-speed corners. Start with your F3 marker and move it one car length deeper, then adjust forward or backward based on whether you lock the fronts or run wide.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Why does my car feel loose mid-corner even with a soft front wing?</h3>
+        <p>Loose mid-corner is usually a throttle or brake issue, not aero. You are either releasing brake pressure too quickly (causing sudden weight transfer rearward) or applying throttle before your target apex. Delay throttle application and hold a small brake pressure (5-10 percent) into mid-corner. If that fixes it, your aero setup is correct.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What is a safe brake bias starting point for the SF23 Lights?</h3>
+        <p>Start with 55-58 percent front bias. Most drivers find 56-57 percent front produces consistent braking without lock-ups on typical road courses. If you are locking the fronts, move bias backward by 1 percent. If you lose front confidence on late braking, move bias forward by 1 percent.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How often should I pit in a 60-minute SF23 Lights race?</h3>
+        <p>One pit stop between lap 30 and lap 40 is typical for a 60-minute race on a road course. Tire degradation costs you 0.3-0.5 seconds per lap by lap 40, so a pit stop is faster than running the full race on one set. Monitor tire pressure in practice. If tires reach 28+ psi by lap 35, pit closer to lap 30.</p>
+      </div>
+    </div>
+  </main>
+
+  <div class="related">
+    <h2>Keep reading</h2>
+    <div class="related-grid">
+      <a class="related-card" href="aston-martin-vantage-gt4-iracing-guide.html"><span>Car Guide</span>Aston Martin Vantage GT4 iRacing Setup and Driving Guide</a>
+      <a class="related-card" href="audi-r8-lms-gt3-iracing-guide.html"><span>Car Guide</span>The Audi R8 LMS GT3 on iRacing: Stable Under Braking, Rewarding on Exit</a>
+      <a class="related-card" href="porsche-992-cup-iracing-guide.html"><span>Car Guide</span>The Porsche 911 GT3 Cup (992) on iRacing: Setup and Driving Guide</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 RealIRacing · iRacing User: <strong>Carlos Martinez9</strong></p>
+    <p style="margin-top:6px;font-size:0.78rem;">
+      <a href="/">Home</a> · <a href="/blog/">Blog</a> ·
+      <a href="https://realiracing.com/go/" target="_blank">realiracing.com/go</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/contact.html">Contact</a>
+    </p>
+    <p class="dg-credit" style="margin-top:8px;font-size:0.78rem;text-align:center">A <a href="https://dongaston.com/" rel="noopener" style="color:inherit;text-decoration:underline">Don Gast&oacute;n</a> company</p>
+  <div class="nwm-credit" style="flex:1 1 100%;width:100%;box-sizing:border-box;margin-top:14px;padding-top:10px;border-top:1px solid rgba(128,128,128,.25);font-size:12px;line-height:1.6;text-align:center;opacity:1">Made by <a href="https://netwebmedia.com/?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;text-decoration:underline">NetWebMedia</a> · est. 2006 · <a class="nwm-credit-cta" href="https://netwebmedia.com/free-audit.html?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;font-weight:600;text-decoration:underline;white-space:nowrap">Want a site like this? Get a free audit →</a></div>
+  </footer>
+
+  <script src="/js/ga4.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/affiliates.js" defer></script>
+  <script src="/js/join.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (typeof renderGearBox === 'function') {
+        renderGearBox('rir-gear', ["moza-r9","moza-cs-v2","monitor-1440p-120"], 'The gear in this guide');
+      }
+      if (window.RIR_AFF) { RIR_AFF.hydrateLinks(); }
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NASCAR Xfinity Series iRacing Guide: Setup, Racing Line, Tire Strategy</title>
+  <meta name="description" content="Master the Xfinity car on oval tracks. Learn setup fundamentals, racing line discipline, and tire-wear strategy to stay competitive." />
+  <link rel="canonical" href="https://realiracing.com/blog/nascar-xfinity-series-iracing-guide.html" />
+  <meta property="og:title" content="NASCAR Xfinity Series iRacing Guide: Setup, Racing Line, Tire Strategy" />
+  <meta property="og:description" content="Master the Xfinity car on oval tracks. Learn setup fundamentals, racing line discipline, and tire-wear strategy to stay competitive." />
+  <meta property="og:url" content="https://realiracing.com/blog/nascar-xfinity-series-iracing-guide.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://realiracing.com/assets/photos/track-pitlane.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="562" />
+  <meta property="og:image:alt" content="Crew working in the pit lane" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://realiracing.com/assets/photos/track-pitlane.jpg" />
+  <link rel="stylesheet" href="blog.css?v=20261123" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "NASCAR Xfinity Series iRacing Guide: Setup, Racing Line, Tire Strategy",
+    "description": "Master the Xfinity car on oval tracks. Learn setup fundamentals, racing line discipline, and tire-wear strategy to stay competitive.",
+    "author": { "@type": "Person", "@id": "https://realiracing.com/#carlos", "name": "Carlos Martinez", "url": "https://realiracing.com/", "sameAs": ["https://www.youtube.com/@realtape","https://www.instagram.com/realiracing"] },
+    "publisher": { "@type": "Organization", "name": "RealIRacing", "url": "https://realiracing.com" },
+    "mainEntityOfPage": "https://realiracing.com/blog/nascar-xfinity-series-iracing-guide.html",
+    "image": "https://realiracing.com/assets/photos/track-pitlane.jpg",
+    "datePublished": "2026-11-09",
+    "dateModified": "2026-11-09"
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realiracing.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://realiracing.com/blog/"},{"@type":"ListItem","position":3,"name":"NASCAR Xfinity Series iRacing Guide: Setup, Racing Line, Tire Strategy","item":"https://realiracing.com/blog/nascar-xfinity-series-iracing-guide.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ItemList","name":"The gear in this guide","itemListElement":[{"@type":"ListItem","position":1,"name":"MOZA R9 Direct Drive Wheelbase","description":"9 N·m direct drive — the base bolted to my rig right now","url":"https://realiracing.com/blog/nascar-xfinity-series-iracing-guide.html#rir-gear"},{"@type":"ListItem","position":2,"name":"MOZA SR-P Load Cell Pedals","description":"the pedals on my rig, managed in the same Pit House software as the R9","url":"https://realiracing.com/blog/nascar-xfinity-series-iracing-guide.html#rir-gear"},{"@type":"ListItem","position":3,"name":"1440p 120 Hz+ G-SYNC Compatible Gaming Monitor","description":"my single-screen setup — high refresh matters more than size","url":"https://realiracing.com/blog/nascar-xfinity-series-iracing-guide.html#rir-gear"}]}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best tire pressure for Xfinity racing?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Tire pressure depends on track banking and speed. Short, flat tracks typically run 28 to 30 PSI front and rear. High-speed banked ovals may run 30 to 32 PSI to handle sustained cornering load. Start at the middle of your track's range, run 10 laps, and check tire temperatures. Hotter tires indicate lower pressure is needed; cooler tires suggest you can add pressure. Adjust in 0.5 PSI increments." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I know if my car is too tight or too loose?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A tight car pushes the nose down in the turn and resists your steering input. You feel constant pressure on the wheel and struggle to point the car where you want. A loose car feels responsive at first but slides the rear mid-turn or on exit. Your steering wheel lightens and the car feels hard to control. Tight cars need less wedge or softer front bars. Loose cars need more wedge or stiffer rear bars." }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I brake before or during the turn entry?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Brake before and during the earliest part of turn entry if needed, but release the brakes as the steering angle increases. Braking while fully turned in unsettles the front end and reduces grip. Most Xfinity drivers brake hard in a straight line, then transition to coast or light throttle as the car points toward the apex. This keeps front-tire grip in reserve for steering." }
+    },
+    {
+      "@type": "Question",
+      "name": "How many pit stops should I plan for a 100-lap race?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Two pit stops is common for 100 laps. Measure fuel consumption and tire wear in practice, then calculate when you will need to stop. Three stops is safer if your fuel economy is poor or if tires wear faster than expected, but it costs track position. Two stops works if you drive cleanly and manage tire degradation. Always have a backup strategy if a caution flag changes the timing." }
+    }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">
+      <svg class="nav-logo-wheel" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#e8ff00" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#2a2d35" stroke-width="7"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#e8ff00" stroke-width="2" stroke-dasharray="14 56" stroke-dashoffset="-10"/>
+        <line x1="20" y1="20" x2="7" y2="24" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="33" y2="16" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="20" y2="34" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#e8ff00"/>
+      </svg>
+      <span>Real</span>IRacing
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#media">Media</a></li>
+      <li><a href="/#content">Content</a></li>
+      <li><a class="active" href="/blog/">Blog</a></li>
+      <li><a href="/packs/">Setup Packs</a></li>
+      <li><a href="/forum/">Forum</a></li>
+      <li><a href="/gear.html">My Rig</a></li>
+      <li><a href="/#platforms">Platforms</a></li>
+      <li><a class="nav-cta" href="https://www.youtube.com/@realtape" target="_blank">Subscribe</a></li>
+    </ul>
+  </nav>
+
+  <main class="article-wrap">
+    <p class="section-label">Car Guide · Oval Racing</p>
+    <h1>NASCAR Xfinity Series iRacing Guide: Setup, Racing Line, Tire Strategy</h1>
+    <div class="article-meta">
+      <span class="author"><a href="https://dongaston.com/" rel="noopener" style="color:inherit">Carlos Martinez</a></span>
+      <span class="dot">·</span>
+      <span>Updated November 9, 2026</span>
+      <span class="dot">·</span>
+      <span>9 min read</span>
+      <span class="dot">·</span>
+      <a class="meta-gear" href="#rir-gear">Gear picks ↓</a>
+    </div>
+
+        <figure class="article-photo">
+          <img src="/assets/photos/track-pitlane.jpg" width="1000" height="562" alt="Crew working in the pit lane" srcset="/assets/photos/track-pitlane-sm.jpg 560w, /assets/photos/track-pitlane.jpg 1000w" sizes="(max-width: 760px) 100vw, 712px" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/User:Just_a_Man" target="_blank" rel="noopener nofollow">Just a Man</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener nofollow">CC BY 4.0</a> · Source: <a href="https://commons.wikimedia.org/wiki/File:TC_Gran_Premio_Coronaci%C3%B3n_2025._Domingo._Post_Carrera_-_37.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a></figcaption>
+        </figure>
+
+    <div class="article-body">
+      <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Some links on this page may earn RealIRacing a commission at no extra cost to you. Gear I personally race on is called out as such; other picks are researched recommendations.</p>
+
+      
+
+      <h2>Xfinity Car Characteristics and Handling</h2>
+
+      <p class="article-lead">The NASCAR Xfinity Series car sits between the Rookie stock car and the Cup Series machine in terms of downforce, power, and braking capacity. The Xfinity delivers ~750 horsepower and carries significant aerodynamic load, which means it responds sharply to small setup changes. Understeer and oversteer can flip quickly if you chase the balance instead of building a stable baseline.</p>
+
+      <p>The car generates grip through a combination of spring rates, anti-roll bars, and aerodynamic trim angle. Unlike road cars where you might dial in individual corner balance, oval setups on the Xfinity tend to favor symmetrical geometry. Front and rear springs, sway bars, and shock settings all work together to manage the car's tendency to push or loose under sustained cornering load.</p>
+
+      <h2>Baseline Setup Strategy</h2>
+
+      <p>Start with a balanced setup that does not over-commit to either the entry or exit phase of a turn. Most drivers begin with a modest amount of wedge (cross-weight transfer), around 50-100 pounds, depending on track banking and your preferred driving style. Wedge makes the car tighter in the center of the turn and looser off the corner. If you find yourself fighting the wheel through turns, you have too much wedge.</p>
+
+      <ul>
+        <li>Front anti-roll bar: Medium stiffness (~60-70 percent of max) to control entry understeer without killing the front-end grip.</li>
+        <li>Rear anti-roll bar: Slightly softer than front to allow the rear to rotate and help you exit the turn cleanly.</li>
+        <li>Spring stiffness: Symmetric front and rear is a safe starting point; adjust in small increments if the car feels loose or tight over bumps.</li>
+        <li>Brake bias: Typically 50-55 percent front (varies by track). Test on a practice run to avoid locking the rear wheels.</li>
+        <li>Tire pressure: Increase pressure by ~1-2 PSI for high-speed tracks; lower pressure on short tracks provides more mechanical grip at the cost of tire wear.</li>
+      </ul>
+
+      <div class="tip-box">
+        <span class="box-label">Baseline Philosophy</span>
+        <p>Oval setups reward consistency over aggression. A car that is 0.1 seconds slower but predictable through 10 laps will beat a car that is 0.2 seconds faster but unstable. Build a setup that lets you repeat your line every single lap.</p>
+      </div>
+
+      <h2>Racing Line and Throttle Application</h2>
+
+      <p>The Xfinity car teaches discipline around the oval. Brake as late as you safely can, but brake in a straight line. Most drivers brake too hard into the turn, which unsettles the front end and forces you to use more steering angle. Use steady, controlled pressure and release the brakes while pointing the car toward the apex.</p>
+
+      <p>Throttle application begins as soon as the front wheels are pointed toward the exit. The Xfinity generates significant power and will spin the rear tires if you stab the throttle mid-turn, so roll it in smoothly. Many competitive drivers use a two-stage throttle philosophy: light throttle through the middle of the turn, then aggressive application once the steering angle begins to unwind at exit.</p>
+
+      <p>On banked tracks, you can run higher in the groove early in the stint when tires are fresh, then drop lower as grip fades. The car will feel more responsive to inputs on new tires, so be prepared to make small setup adjustments if your car feels loose or tight after the first pit stop.</p>
+
+      <h2>Tire Management and Strategy</h2>
+
+      <p>Xfinity tires wear predictably if you drive a repeatable line. The front tires wear faster than the rears because they carry steering load and brake load. A typical 100-lap run will show measurable wear by lap 30 to 40, and significant pace loss by lap 70 to 80. Plan your pit strategy around two or three stops depending on caution flags and track position.</p>
+
+      <ul>
+        <li>New tires: Tires come in hot and lose some grip in the first 5 to 10 laps as they cool. Expect a dip in pace right after pit stops.</li>
+        <li>Mid-life tires (laps 20-60): Peak performance window. Drive smoothly and build a gap if you are ahead, or plan your move if you are chasing.</li>
+        <li>Worn tires (laps 60-100): Tire fall-off becomes severe. Brake earlier, add throttle smoothly, and focus on hitting your marks. Pit stop strategy becomes critical.</li>
+        <li>Tire stagger: Xfinity setups often use stagger (smaller rear tire than front), which helps the car rotate and exit cleanly. Check the setup sheet and adjust if the car feels over-rotated or plowed at exit.</li>
+      </ul>
+
+      <h2>Common Setup Adjustments and Fixes</h2>
+
+      <p>A tight car (pushing) in the center of the turn means the front end is over-loaded. Remove wedge, soften the front anti-roll bar, or add air pressure to the front tires. A loose car (sliding the rear) needs more front grip or rear stability. Add wedge, stiffen the rear anti-roll bar, or increase rear tire pressure.</p>
+
+      <p>If the car feels good on entry but struggles mid-turn, the issue is spring stiffness. Stiffer springs resist body roll and load transfer, which helps control the car through high-speed corners. If the car feels planted but sluggish, the springs may be too stiff or the anti-roll bars too aggressive. Adjust one variable at a time and run the same lap five to ten times before deciding if the change worked.</p>
+
+      <p>Brake bias changes dramatically affect how the car behaves into the turn. More front brake bias (higher percentage) transfers weight to the front and slows the car more aggressively, but risks locking the front wheels on cold tires or bumpy sections. Start at 52 percent and adjust by single percentage increments only after you have mastered your line.</p>
+
+      <h2>Pit Stop Execution and Fuel Strategy</h2>
+
+      <p>Fuel strategy in Xfinity racing can win or lose a race. Calculate your fuel consumption per lap and plan stops so you are not stranded on the track or over-fueling and losing track position to slower crews. A typical pit stop takes about 12 to 14 seconds if you add four tires and fuel. Use practice sessions to measure your car's fuel burn at the track you are racing.</p>
+
+      <p>During pit stops, coast into your box smoothly and let the crew work without interference. Stay alert for pit-road speed limits, which vary by track. Pit-road speeding penalties cost you several laps and destroy your race. If you are unsure of the limit, ask in practice or watch a replay to confirm the legal speed.</p>
+
+      <div class="tip-box">
+        <span class="box-label">Pit Strategy</span>
+        <p>Two-stop strategy often beats three if you can manage tire wear and fuel correctly. Fewer stops mean fewer opportunities to lose time in the pits and fewer moments when you are vulnerable to on-track passes.</p>
+      </div>
+
+      <h2>Multi-Car Racing and Track Position</h2>
+
+      <p>Xfinity racing in online series rewards clean passes and aggressive defense without wrecking. Stay to the inside or outside of your competitor through the turn and complete the pass decisively. Half-passes are dangerous because a small mistake by either driver can cause contact.</p>
+
+      <p>Defending requires you to anticipate where the other car will move. If you see a car on your bumper heading into a turn, shift your line slightly earlier and smoother to encourage them to find a different passing point. Many passes happen in low-grip zones (like restarts), so be especially careful and patient in these moments.</p>
+
+      <p>Lead changes often come on pit stops. If you pit one lap before your rival, you might exit the pits with a gap. If they pit first, you have a chance to track them and plan a move on track. Study your rival's pit strategy throughout the race and adjust yours accordingly. Also see <a href="pit-stop-strategy-undercut-overcut-track-position.html">pit stop strategy guide</a> for in-depth examples.</p>
+
+      <h2>Practice Session Drill for Consistency</h2>
+
+      <p>Run your baseline setup for 15 to 20 laps at race pace. Log your lap times and note which laps are faster or slower. A spread of more than 0.3 seconds between your fastest and slowest lap means your line or throttle input is inconsistent. Slow down slightly and focus on repeatable inputs rather than raw speed.</p>
+
+      <ol>
+        <li>Build pace over the first 5 laps as tires heat up.</li>
+        <li>Run laps 6 through 15 at your goal race pace and document each time.</li>
+        <li>Make one setup change if needed and repeat the drill.</li>
+        <li>If times improve by 0.1 to 0.2 seconds and consistency improves, keep the change. If not, revert.</li>
+        <li>Finish with a pit stop sim: brake hard, roll into the box, and prepare to accelerate back onto track immediately.</li>
+      </ol>
+
+      
+      <div class="tip-box rir-pitstop-callout">
+        <span class="box-label">From the RealiRacing shop</span>
+        <p><strong>Before your next session, free up your rig.</strong> NWM PitStop is the clean-up + stream-priority script set we run before every session &mdash; our own product, not a third-party pick. <a href="/packs/nwm-pitstop.html?utm_source=realiracing&amp;utm_medium=blog_callout&amp;utm_campaign=pitstop&amp;utm_content=nascar-xfinity-series-iracing-guide">See NWM PitStop &rarr;</a></p>
+      </div>
+
+      <div id="rir-gear"><div class="gear-box">
+        <span class="box-label">The gear in this guide</span>
+        <div class="table-scroll">
+          <table class="gear-table">
+            <thead><tr><th scope="col">Pick</th><th scope="col">Why it made the list</th><th scope="col">Tested?</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9 Direct Drive Wheelbase</a></th><td>9 N·m direct drive — the base bolted to my rig right now</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=MOZA+SR-P+pedals&amp;rh=p_89%3AMOZA&amp;tag=realiracing-20" data-aff="moza-sr-p" target="_blank" rel="sponsored noopener">MOZA SR-P Load Cell Pedals</a></th><td>the pedals on my rig, managed in the same Pit House software as the R9</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=1440p+144hz+g-sync+compatible+gaming+monitor&amp;tag=realiracing-20" data-aff="monitor-1440p-120" target="_blank" rel="sponsored noopener">1440p 120 Hz+ G-SYNC Compatible Gaming Monitor</a></th><td>my single-screen setup — high refresh matters more than size</td><td><span class="rig-badge">Raced on</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aff-note">As an Amazon Associate I earn from qualifying purchases. Some links are affiliate links — I may earn a commission at no cost to you.</p>
+      </div></div>
+
+      <div class="cta-box">
+        <h3>Watch it, don't just read about it</h3>
+        <p>I stream and upload iRacing races on my MOZA R9 rig — real laps, real force feedback, real mistakes. See the gear from this guide working before you spend a cent.</p>
+        <a class="btn-primary" href="https://www.youtube.com/@realtape" target="_blank">▶ Subscribe on YouTube</a>
+      </div>
+      <div class="cta-box rir-pack-cta">
+        <h3>Skip the trial and error</h3>
+        <p>The force-feedback, pedal and baseline settings I actually race, written up as setup packs for MOZA, iRacing, ACC and Le Mans Ultimate. The opening section of each pack is free to read.</p>
+        <a class="btn-primary" href="/packs/">See the setup packs &rarr;</a>
+      </div>
+      <div class="cta-box rir-join-box">
+        <h3>Free FFB tuning checklist</h3>
+        <p>The order I tune force feedback in, from rig to wheelbase software to iRacing, plus the clipping check. Enter your email and the checklist opens right here. No spam, unsubscribe anytime.</p>
+        <form class="rir-join" method="post" novalidate data-api="https://netwebmedia.com/api/public/forms/submit" data-form="hub-realiracing-ffb" data-source="blog-ffb-checklist" data-campaign="ffb-checklist" data-dl="/ffb-checklist.html" data-ok="You're in. Here's your checklist:" data-bad="Enter a valid email." data-err="Something went wrong. Please try again.">
+          <div class="jr"><input id="rir-join-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@email.com" aria-label="Email address"><button class="btn-primary" type="submit">Send me the checklist</button></div>
+          <input class="hp" type="text" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="jm" role="status" aria-live="polite"></p>
+          <p class="fine">See the <a href="/privacy.html">privacy notice</a>.</p>
+        </form>
+      </div>
+
+      <h2>FAQ</h2>
+
+      <div class="faq-item">
+        <h3>What is the best tire pressure for Xfinity racing?</h3>
+        <p>Tire pressure depends on track banking and speed. Short, flat tracks typically run 28 to 30 PSI front and rear. High-speed banked ovals may run 30 to 32 PSI to handle sustained cornering load. Start at the middle of your track's range, run 10 laps, and check tire temperatures. Hotter tires indicate lower pressure is needed; cooler tires suggest you can add pressure. Adjust in 0.5 PSI increments.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How do I know if my car is too tight or too loose?</h3>
+        <p>A tight car pushes the nose down in the turn and resists your steering input. You feel constant pressure on the wheel and struggle to point the car where you want. A loose car feels responsive at first but slides the rear mid-turn or on exit. Your steering wheel lightens and the car feels hard to control. Tight cars need less wedge or softer front bars. Loose cars need more wedge or stiffer rear bars.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Should I brake before or during the turn entry?</h3>
+        <p>Brake before and during the earliest part of turn entry if needed, but release the brakes as the steering angle increases. Braking while fully turned in unsettles the front end and reduces grip. Most Xfinity drivers brake hard in a straight line, then transition to coast or light throttle as the car points toward the apex. This keeps front-tire grip in reserve for steering.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How many pit stops should I plan for a 100-lap race?</h3>
+        <p>Two pit stops is common for 100 laps. Measure fuel consumption and tire wear in practice, then calculate when you will need to stop. Three stops is safer if your fuel economy is poor or if tires wear faster than expected, but it costs track position. Two stops works if you drive cleanly and manage tire degradation. Always have a backup strategy if a caution flag changes the timing.</p>
+      </div>
+    </div>
+  </main>
+
+  <div class="related">
+    <h2>Keep reading</h2>
+    <div class="related-grid">
+      <a class="related-card" href="bmw-m4-gt4-iracing-guide.html"><span>Car Guide</span>BMW M4 GT4 in iRacing — Why It's the Best Car to Learn GT Racing</a>
+      <a class="related-card" href="dallara-p217-lmp2-iracing-guide.html"><span>Car Guide</span>Dallara P217 LMP2 iRacing guide: setup, braking, fuel</a>
+      <a class="related-card" href="lotus-79-historic-formula-cars-iracing.html"><span>Car Guide</span>Lotus 79 and Historic Formula Cars on iRacing</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 RealIRacing · iRacing User: <strong>Carlos Martinez9</strong></p>
+    <p style="margin-top:6px;font-size:0.78rem;">
+      <a href="/">Home</a> · <a href="/blog/">Blog</a> ·
+      <a href="https://realiracing.com/go/" target="_blank">realiracing.com/go</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/contact.html">Contact</a>
+    </p>
+    <p class="dg-credit" style="margin-top:8px;font-size:0.78rem;text-align:center">A <a href="https://dongaston.com/" rel="noopener" style="color:inherit;text-decoration:underline">Don Gast&oacute;n</a> company</p>
+  <div class="nwm-credit" style="flex:1 1 100%;width:100%;box-sizing:border-box;margin-top:14px;padding-top:10px;border-top:1px solid rgba(128,128,128,.25);font-size:12px;line-height:1.6;text-align:center;opacity:1">Made by <a href="https://netwebmedia.com/?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;text-decoration:underline">NetWebMedia</a> · est. 2006 · <a class="nwm-credit-cta" href="https://netwebmedia.com/free-audit.html?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;font-weight:600;text-decoration:underline;white-space:nowrap">Want a site like this? Get a free audit →</a></div>
+  </footer>
+
+  <script src="/js/ga4.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/affiliates.js" defer></script>
+  <script src="/js/join.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (typeof renderGearBox === 'function') {
+        renderGearBox('rir-gear', ["moza-r9","moza-sr-p","monitor-1440p-120"], 'The gear in this guide');
+      }
+      if (window.RIR_AFF) { RIR_AFF.hydrateLinks(); }
+    });
+  </script>
+
+</body>
+</html>
