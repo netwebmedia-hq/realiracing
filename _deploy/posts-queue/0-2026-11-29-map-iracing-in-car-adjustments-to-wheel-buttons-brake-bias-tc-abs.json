@@ -1,0 +1,124 @@
+{
+  "slug": "map-iracing-in-car-adjustments-to-wheel-buttons-brake-bias-tc-abs",
+  "tag": "Setup Guide · Controls",
+  "author": "Carlos Martinez",
+  "readTime": "7 min read",
+  "title": "iRacing In-Car Adjustments on Wheel Buttons: Bias, TC, ABS",
+  "description": "How I bind brake bias, traction control and ABS to wheel buttons in iRacing so the layout stays the same in every car and my hands never leave the rim.",
+  "published": "2026-11-29",
+  "dateLabel": "November 29, 2026",
+  "gearKeys": [
+    "moza-r9",
+    "moza-crp2",
+    "cockpit"
+  ],
+  "sections": [
+    {
+      "p": "The race where I stopped putting this off was a GT3 stint at night. The rear started stepping out on the exits as the tyres wore, and I knew one more click of traction control would calm it down. The problem was that TC was bound to nothing. To change it I had to open the black box with an F-key, find the line, and tap a key on the keyboard sitting on a shelf beside the rig, all while trying to keep the car on the road. I did it on a straight, lost focus, and missed my braking point at the next corner."
+    },
+    {
+      "p": "After that I sat down and mapped every in-car adjustment I actually use to buttons on the wheel. It took one evening. This is how I set it up on my rig, a MOZA R9 base with CRP2 pedals in a fixed aluminium cockpit, and the layout rules that made it stick."
+    },
+    {
+      "h2": "What in-car adjustments are"
+    },
+    {
+      "p": "In-car adjustments are the settings you can change while driving, as opposed to the garage setup you lock in before the session. Which ones you get depends on the car. A modern GT3 usually gives you brake bias, traction control and ABS. A prototype adds more. An older or simpler car may give you brake bias and nothing else."
+    },
+    {
+      "p": "iRacing shows them in the black boxes, the in-car panels you open with the F-keys. I covered those panels in <a href=\"iracing-black-boxes-explained-relative-fuel-tires.html\">iRacing black boxes explained</a>. Binding the adjustments means you can change them without opening any panel at all."
+    },
+    {
+      "h2": "Where the bindings live"
+    },
+    {
+      "p": "Open iRacing, go to Options, then Controls. The in-car adjustments are listed there with an increment and a decrement binding for each one: brake bias forward and back, traction control up and down, ABS up and down. Click a slot, press the button on your wheel, and it is bound."
+    },
+    {
+      "p": "Two things to know before you start. First, some bindings are shared across cars and some are car-specific, so a binding you set in one car may need to be checked in another. Second, you set these up from inside a session in that car, because the list only shows what the car you are sitting in supports. I open a test session in each car class I race and bind from there."
+    },
+    {
+      "h2": "My layout and why it is the same in every car"
+    },
+    {
+      "p": "The single rule that helped most was this: the same function goes on the same button in every car. If brake bias forward is the top-left thumb button in a GT3, it is the top-left thumb button in a prototype and in a GT4. Muscle memory does not care which car you are in, and in the middle of a stint you will not remember a different layout per car."
+    },
+    {
+      "list": [
+        "Brake bias forward and back: the two buttons closest to my left thumb. It is the adjustment I touch most during a stint, so it gets the easiest reach.",
+        "Traction control up and down: on a rotary encoder if the wheel has one, otherwise the two buttons closest to my right thumb.",
+        "ABS up and down: a second pair of buttons, a little further from the thumbs, because I change it far less often.",
+        "Anything else the car offers: lower buttons, out of the way, so I cannot hit them by accident."
+      ]
+    },
+    {
+      "p": "Cars that do not have TC or ABS simply leave those buttons doing nothing, which is fine. The point is that a button never does something different from one car to the next."
+    },
+    {
+      "tip": "Bind increment to the button that feels like up or forward and decrement to the one that feels like down or back. If your brain has to translate, you will press the wrong one under pressure.",
+      "tipLabel": "Small detail"
+    },
+    {
+      "h2": "Encoders versus buttons"
+    },
+    {
+      "p": "If your wheel has rotary encoders, they are excellent for settings with many steps, like traction control on cars that have a wide range. One click of the encoder is one step, and you can feel each step without looking. Buttons are better for settings you change one step at a time and want to be sure you only changed once, like brake bias in a close battle."
+    },
+    {
+      "p": "I have tried brake bias on an encoder and found I sometimes turned it two clicks when I meant one. On buttons that does not happen to me. Your mileage will vary with the wheel; try both in practice before deciding."
+    },
+    {
+      "h2": "Check that it works before you race"
+    },
+    {
+      "p": "After binding, open a practice session and drive a few laps with the black box open. Press each button and watch the value change on screen. Make sure increment goes up and decrement goes down, and that nothing is bound twice. It is much better to find a mistake in practice than to discover in a race that the button you trust does nothing."
+    },
+    {
+      "list": [
+        "Press each bound button and confirm the right value moves in the black box.",
+        "Check that no button triggers two actions at once.",
+        "Drive a full lap changing brake bias and confirm you can feel the difference into the heaviest braking zone.",
+        "Repeat in every car class you race."
+      ]
+    },
+    {
+      "h2": "Back up the controls once they are right"
+    },
+    {
+      "p": "An evening of binding is easy to lose to a reinstall or an update that resets settings. Once everything works, copy your iRacing settings folder somewhere safe. I explained which files and how in <a href=\"back-up-iracing-settings-before-update-reinstall-moza-r9.html\">back up your iRacing settings before an update or reinstall</a>. On the MOZA side, wheel and base settings live in Pit House, and I keep one preset per car class, which I wrote about in <a href=\"moza-pit-house-presets-iracing-one-per-car-class.html\">MOZA Pit House presets for iRacing</a>."
+    },
+    {
+      "h2": "When a button box makes sense"
+    },
+    {
+      "p": "If your wheel has few buttons, or you race cars with many adjustments, a button box mounted on the cockpit adds more inputs within reach. I would still keep the adjustments you use most on the wheel itself, because your hands are already there. The box is for the things you set once per stint. There is more on choosing one in the <a href=\"button-box-guide-sim-racing.html\">button box guide</a>."
+    },
+    {
+      "h2": "How to use the adjustments once they are bound"
+    },
+    {
+      "p": "Having the buttons is half the job. The other half is knowing when to press them. My own habit is to change one thing at a time and give it a couple of corners before I judge it. If the rear is loose on exit as the tyres wear, one step more TC. If the car will not turn in under braking, a step of brake bias rearward. If the fronts lock in the heaviest braking zone, a step more ABS or a step of bias rearward, depending on the car."
+    },
+    {
+      "p": "I note what I changed and when on the out lap of the next stint, so I can start from there. Over a few races you learn the range where each car feels right, and the buttons stop being a novelty and become part of driving."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Where do I bind brake bias in iRacing?",
+      "a": "In Options, then Controls, while sitting in a car that supports it. Brake bias has an increment and a decrement binding; click each slot and press the wheel button you want to use."
+    },
+    {
+      "q": "Do iRacing button bindings carry over between cars?",
+      "a": "Some do and some are car-specific. Check your bindings in a test session in each car class you race, and keep the same function on the same button everywhere."
+    },
+    {
+      "q": "Should traction control go on a button or an encoder?",
+      "a": "An encoder works well for settings with many steps, because each click is one step. Buttons are better when you want to be sure you changed only one step, as with brake bias in a close battle."
+    },
+    {
+      "q": "How do I keep my bindings after an iRacing reinstall?",
+      "a": "Copy your iRacing settings folder to a safe place once the bindings work, and restore it after the reinstall or update."
+    }
+  ]
+}
