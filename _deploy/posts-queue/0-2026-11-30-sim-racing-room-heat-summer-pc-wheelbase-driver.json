@@ -1,0 +1,146 @@
+{
+  "slug": "sim-racing-room-heat-summer-pc-wheelbase-driver",
+  "tag": "Comfort · Rig Setup",
+  "author": "Carlos Martinez",
+  "readTime": "8 min read",
+  "title": "Keeping a Sim Rig Room Cool in Summer: PC, Base, Driver",
+  "description": "How I keep my sim rig room cool through a La Serena summer: PC thermals, a warm MOZA R9 base and driver comfort, with a simple checklist before long sessions.",
+  "published": "2026-11-30",
+  "dateLabel": "November 30, 2026",
+  "gearKeys": [
+    "moza-r9",
+    "gpu-rtx-5060-ti",
+    "cockpit",
+    "whoop"
+  ],
+  "sections": [
+    {
+      "p": "The first hot week of summer in La Serena caught me out. I sat down for a long iRacing session in the afternoon, the blinds half open, the PC under full load, and about an hour in the room felt like a small oven. My shirt was damp, my palms were slick on the wheel rim, and the frame rate had started to wobble in a way it never does in winter. Nothing was broken. The room had simply stored up heat from every device in it, me included."
+    },
+    {
+      "p": "December to February is summer here, and a sim rig is a good space heater whether you want one or not. This is how I think about the heat sources in my room, what I changed, and what I now check before a long session. My rig is a MOZA R9 direct drive base (~9 Nm) with CRP2 load-cell pedals in a fixed aluminium-profile cockpit, a PC with an RTX-class GPU and a Ryzen CPU, and a 1440p monitor."
+    },
+    {
+      "h2": "Where the heat in a sim room comes from"
+    },
+    {
+      "p": "Four things warm the room, and they are not equal."
+    },
+    {
+      "olist": [
+        "The PC. The GPU under load is the biggest single source. A modern graphics card can draw a few hundred watts in a demanding session, and every watt ends up as heat in the room.",
+        "The monitor. It is a smaller source, but it sits right at face level and runs for the whole session.",
+        "The wheelbase. The motor and its power supply warm up during long sessions with high force, and the base sits a short distance from your hands and knees.",
+        "You. A person at rest gives off a surprising amount of heat, and a driver who is concentrating and gripping a wheel gives off more."
+      ]
+    },
+    {
+      "p": "Seeing the list this way changed what I tried first. I used to point a single fan at my face and call it done. Now I treat it as three separate jobs: keep the PC from throttling, keep the base from heating up, and keep my own body comfortable enough that my hands behave."
+    },
+    {
+      "h2": "The PC: throttling is the real cost of a hot room"
+    },
+    {
+      "p": "Heat does more than make the room unpleasant. When a GPU or CPU gets hot enough, it lowers its own clock speeds to protect itself, and that is called thermal throttling. In a sim, the result is a frame rate that sags or becomes uneven partway through a session, usually when the room has been warming for a while. If you have ever had a car feel smooth for twenty minutes and then slightly off, throttling is one thing worth ruling out."
+    },
+    {
+      "p": "I watch temperatures with MSI Afterburner and HWiNFO. Both can show GPU and CPU temperatures and clock speeds in an overlay or a sensor window while you drive. I do not memorise a magic number. I look at the trend. If clocks drop while temperatures climb during a session, the machine is telling me it is struggling. If you want to see how load and frame rate interact first, I explain that side in <a href=\"cpu-gpu-bottlenecks-iracing-performance.html\">CPU and GPU bottlenecks in iRacing</a>."
+    },
+    {
+      "h3": "Airflow and dust"
+    },
+    {
+      "list": [
+        "Keep the PC off carpet. Carpet fibres feed dust into the intake and block airflow under the case.",
+        "Leave a gap between the case and the wall. Exhaust fans need somewhere to push air, and a case pressed to a wall recirculates its own hot air.",
+        "Clean the dust filters. I check mine on a schedule through summer, because a clogged filter quietly raises temperatures over weeks."
+      ]
+    },
+    {
+      "p": "None of this costs much. I cannot promise a specific temperature drop for your build, because every case, cooler and room is different."
+    },
+    {
+      "h3": "Cap the frame rate"
+    },
+    {
+      "p": "The cheapest heat reduction I found is a frame-rate cap in iRacing. If the game renders far more frames than my monitor can show, the GPU works harder for no visible benefit. Setting a cap near what my display and my eyes use cuts GPU load, which cuts heat and fan noise at the same time. I now cap during summer and leave it uncapped only for testing. If you are weighing a bigger hardware change instead, my notes in the <a href=\"gpu-upgrade-guide-sim-racing-frame-rates.html\">GPU upgrade guide for sim racing frame rates</a> cover when a new card is worth it."
+    },
+    {
+      "tip": "Before a long session, open HWiNFO or Afterburner on a second screen or an overlay and glance at GPU temperature and clocks at the start, at the thirty minute mark, and near the end. Three glances are enough to see whether the room is slowly cooking the machine.",
+      "tipLabel": "Quick check"
+    },
+    {
+      "h2": "The wheelbase: warm bases protect themselves"
+    },
+    {
+      "p": "A direct drive base is a motor, and motors make heat when they work hard. In my case the R9 gets warm on long sessions with strong force settings, especially in a hot room where it has less cool air to shed heat into. MOZA Pit House shows the temperature of the base, and the base is designed to protect itself when it gets too hot. I will not quote thresholds because I have not verified them for every firmware version, but the behaviour is worth knowing: if force suddenly softens or the wheel feels different late in a session, heat is one possible reason."
+    },
+    {
+      "p": "What I do about it is simple."
+    },
+    {
+      "list": [
+        "Give the base breathing room. I keep the area around the base clear of towels, jackets and cables piled against it. If your cables are a tangle near the mount, my <a href=\"sim-rig-cable-management-guide.html\">sim rig cable management guide</a> shows how I tidied mine so air can move.",
+        "Check Pit House at the start of a long session and again halfway. It takes a few seconds and tells me whether the base is warming faster than usual.",
+        "Back the force off a little in the hottest part of the day. I can often find a setting that still feels detailed with less peak load on the motor.",
+        "Keep the power supply for the base out of a closed cupboard or under a pile of things."
+      ]
+    },
+    {
+      "h2": "The room: time, shade and air"
+    },
+    {
+      "p": "The best cooling I have found costs nothing: race when the room is coolest. In La Serena that means the morning or late evening. The afternoon sun on a sun-facing window can warm the room for hours, and then the PC has to work against a room that was already hot."
+    },
+    {
+      "list": [
+        "Close the blinds on any window that gets direct sun, before the room heats up and early in the day.",
+        "Air the room between sessions. Opening a window or door for a few minutes while the PC is idle lets the stored heat leave.",
+        "Aim a fan at yourself. Some rigs use a fan as a wind simulation, and even a simple one in front of the cockpit makes a long stint much more comfortable.",
+        "Do not stack extra hardware near the PC."
+      ]
+    },
+    {
+      "h2": "The driver: you are a heat source too"
+    },
+    {
+      "p": "This part surprised me most. When I get hot, my hands get damp. Damp hands change how the wheel rim feels, and the grip I use becomes a little different from the one I trained with. My small corrections get less precise, and I start to fight the wheel instead of feeling it."
+    },
+    {
+      "p": "What helps me:"
+    },
+    {
+      "list": [
+        "Hydration. I keep water within reach of the cockpit and drink before I feel thirsty.",
+        "Breathable clothing. A light cotton shirt and shorts beat a thick hoodie, even if the hoodie is comfortable in winter.",
+        "Gloves. A thin pair of racing gloves keeps the rim from getting slippery, and they absorb some of the moisture.",
+        "Breaks. In a long endurance session, a pit stop is a good excuse to stand up, drink and let the cockpit cool.",
+        "Screen comfort. Heat makes eye strain worse for me, so I keep the screen at a sensible distance, as I describe in <a href=\"eye-strain-screen-distance-long-sim-racing-sessions.html\">my notes on eye strain and screen distance</a>."
+      ]
+    },
+    {
+      "p": "I also use a WHOOP band to keep an eye on strain and recovery. In a hot week, it is a useful reminder that a long hot session costs my body something even when I am sitting down. It is optional, and the habits above matter more than any tracker."
+    },
+    {
+      "p": "None of these steps is complicated, and together they have kept my summer sessions steady and comfortable. Your room, case and base will behave differently from mine, so watch your own numbers for a week and adjust. If something looks wrong, such as clocks falling or the base running hotter than usual, stop and cool the room before pushing on."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a hot room really lower my frame rate in iRacing?",
+      "a": "It can. When a GPU or CPU gets hot, it may lower its own clock speeds to protect itself, which is called thermal throttling, and that can show up as a lower or uneven frame rate. Watch clocks and temperatures with a tool such as MSI Afterburner or HWiNFO during a long session to see whether it is happening on your machine."
+    },
+    {
+      "q": "Can a direct drive wheelbase overheat?",
+      "a": "A direct drive base gets warm on long sessions with high force, and a hot room gives it less cool air to shed heat into. MOZA Pit House shows base temperature, and the base can protect itself when it is hot. If force feels different late in a session, check the temperature and give the base time to cool."
+    },
+    {
+      "q": "What is the cheapest way to cut PC heat while racing?",
+      "a": "A frame-rate cap in iRacing. If the game renders more frames than your monitor can show, the GPU works harder with no visible benefit. A cap near what your display uses lowers GPU load, which lowers heat and fan noise."
+    },
+    {
+      "q": "How do I stop sweaty hands from affecting wheel feel?",
+      "a": "Keep water close, wear breathable clothing, run a fan on yourself and consider thin racing gloves. Racing in the cooler hours of the day helps too, since damp hands change the grip you rely on for small corrections."
+    }
+  ]
+}
