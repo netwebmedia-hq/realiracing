@@ -1,0 +1,108 @@
+{
+  "slug": "strength-of-field-rating-what-matters",
+  "tag": "iRacing Tips · Racing",
+  "author": "Carlos Martinez",
+  "readTime": "6 min read",
+  "title": "Strength of field in iRacing: what the rating really means",
+  "description": "Learn how SOF calculates actual driver skill in a race, why it matters more than field size, and how to find competitive sessions.",
+  "sections": [
+    {
+      "p": "Every iRacing race shows a Strength of Field (SOF) number before you commit. Most drivers ignore it or treat it as a curiosity. That mistake costs you podiums and fast laps. SOF is the single most reliable way to predict whether you're entering a field of sandbagging A-class drivers or a grid of real talent at your license level."
+    },
+    {
+      "p": "Understanding what SOF actually measures, and how to read it, separates drivers who build genuine racecraft from those who pad their iRating against weaker fields."
+    },
+    {
+      "h2": "What strength of field actually calculates"
+    },
+    {
+      "p": "SOF is a weighted average of the iRating points of all drivers in a session, skewed toward recent performance. It is not simply the average iRating divided by the grid size. Instead, iRacing applies a formula that emphasizes active, competitive drivers and discounts inactive accounts."
+    },
+    {
+      "p": "A session with 15 drivers of solid A-class iRating (2000+) will have a higher SOF than a session with 25 drivers where half are under 1500 iRating. Quantity of cars does not drive SOF. Driver quality does."
+    },
+    {
+      "p": "The formula also accounts for time decay. A driver's rating contribution decays if they haven't raced recently, so a D-class license holder's first race back does not drag down SOF as much as their raw iRating would suggest. Conversely, an active 1200-iRating road racer contributes more weight than a dormant 2500-iRating oval specialist who hasn't logged on in six months."
+    },
+    {
+      "h2": "Why SOF matters more than driver count"
+    },
+    {
+      "p": "Many drivers assume a larger field is a tougher race. It is not. A 35-car session at SOF 2200 is significantly easier than a 12-car session at SOF 2600, despite the difference in grid size."
+    },
+    {
+      "list": [
+        "SOF 1800–2000: Mixed C and B drivers, frequent novice mistakes, wide spread of pace.",
+        "SOF 2000–2200: Consistent B-class field, clean racecraft expected, tight lap times.",
+        "SOF 2200–2500: A-class dominant, minimal errors, pace difference between first and middle of grid is small.",
+        "SOF 2500+: Elite drivers, often pro-level iRating, single-tenth errors decide races."
+      ]
+    },
+    {
+      "p": "A 25-car field at SOF 1900 will produce faster pit stops, more passing, and looser racing than a 12-car field at SOF 2300. If you want to learn racecraft, the larger field is better. If you want a statistical improvement to your iRating per race, the smaller high-SOF session is the smarter entry."
+    },
+    {
+      "h2": "How to find competitive sessions"
+    },
+    {
+      "p": "The session browser shows SOF at the moment you are reading it, but SOF will rise or fall as drivers join or leave before the race begins. A session at 20 minutes to green showing SOF 2100 might climb to 2300 if ten more drivers sign up in the final minutes. Conversely, a 2400 session can drop to 2200 if top-rated drivers cancel."
+    },
+    {
+      "p": "Track sessions with high attrition or cancellation patterns. If a time slot consistently reaches SOF 2600 but lots of drivers bail at 15 minutes to green, joining that session early exposes you to unfinished fields. The opposite is true too: a session that climbs steadily from SOF 1800 at posting to 2200 at race start is likely to be stable and competitive."
+    },
+    {
+      "p": "Join sessions 5 to 15 minutes before the scheduled start. The field is usually close to final by then, and you can see the actual roster of drivers, not just a projected SOF. Some drivers stream their iRacing, so checking YouTube or Twitch for the same track and series you are about to enter gives you a preview of the actual pace and clean racing you will encounter."
+    },
+    {
+      "h2": "SOF and iRating progression"
+    },
+    {
+      "p": "iRating gain or loss in a race is weighted by the SOF you race in. Win a 25-car race at SOF 1500 and you gain fewer iRating points than a 10th place finish at SOF 2600. This is why climbing iRating quickly often requires entering higher-SOF sessions and accepting lower finish positions initially."
+    },
+    {
+      "p": "However, winning a lower-SOF session cleanly is worth more for safety rating and racecraft than finishing 15th in a chaotic high-SOF field. If you are aiming for consistent improvement, enter the highest SOF where you can hold a top-five pace. That balance maximizes both iRating per race and the quality of opposition you learn from."
+    },
+    {
+      "tip": "Check the driver list in a session before you join, not just the SOF number. If you recognize five or six names as known hotlaps or streamers, that session is likely to be close, clean racing even if the SOF looks modest on paper.",
+      "tipLabel": "Driver recognition tip"
+    },
+    {
+      "h2": "Common SOF misconceptions"
+    },
+    {
+      "list": [
+        "SOF and field size are independent. A packed 40-car session can have lower SOF than a thin 8-car session.",
+        "SOF does not predict your finishing position. It predicts the average skill of your opponents, not whether you will pass or be passed.",
+        "A high SOF session you do not finish counts less toward progression than a lower-SOF win. Completion and consistency over time matter more than individual race difficulty.",
+        "SOF changes after you join, so the number you see when committing to a session is not final. Plan for it to shift by 50-100 points."
+      ]
+    },
+    {
+      "p": "Build your season strategy around your honest iRating level. Enter sessions with SOF 100 to 300 points above your current iRating if you want to accelerate improvement. If you are hunting wins to build racecraft, stay in the 50-point range below your iRating. Both approaches work, they just measure different things."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does SOF include drivers who quit or disconnect during a race?",
+      "a": "No. SOF is calculated at the moment the session begins and does not update as drivers leave. That is why some races with high starting SOF can feel soft midway through if several drivers disconnect early."
+    },
+    {
+      "q": "Can I see the SOF history of a time slot across multiple weeks?",
+      "a": "Not through iRacing's native UI. Some third-party stat sites like iRacing Stats track historical SOF by series and time slot, so you can spot patterns in which sessions run highest SOF. That is useful for picking consistent racing."
+    },
+    {
+      "q": "If I am 1600 iRating, should I skip high-SOF sessions?",
+      "a": "No. Even if you finish last, the iRating swing is neutral or small. Racing clean against faster drivers teaches you more about racecraft and car control than winning in a soft field. Start entering SOF 1800-2000 sessions regularly to build speed and iRating simultaneously."
+    },
+    {
+      "q": "Why did my iRating go down after finishing 8th in a high-SOF race?",
+      "a": "If your current iRating is below the session's SOF, 8th place usually costs iRating because the system expects you to perform worse. The higher the SOF relative to your rating, the more important your finishing position is. Aim for top-five finishes in high-SOF sessions to gain points."
+    }
+  ],
+  "gearKeys": [
+    "moza-r9",
+    "cockpit"
+  ],
+  "published": "2026-11-30",
+  "dateLabel": "November 30, 2026"
+}

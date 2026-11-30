@@ -1,0 +1,165 @@
+{
+  "slug": "radical-sr10-iracing-complete-guide",
+  "tag": "Car Guide · Open Wheel",
+  "author": "Carlos Martinez",
+  "readTime": "9 min read",
+  "title": "Radical SR10 iRacing Guide: Setup, Braking, and Line Work",
+  "description": "Learn how to extract pace from the SR10 in iRacing. Covers throttle control, brake balance, downforce tuning, and racing dirty-air conditions.",
+  "sections": [
+    {
+      "p": "The Radical SR10 sits at an odd position in iRacing's open-wheel ladder. It is faster than the Formula Vee and closer to the FR3.5 in absolute speed, yet slower than the full Formula 4 cars. That identity makes it a machine that rewards precision over raw aggression. You will not overdrive an SR10 into the apex and walk away clean. Instead, the car punishes small throttle mistakes, rewards smooth inputs, and demands respect for weight transfer. If you are coming from oval racing or heavier single-seaters, the SR10 will feel twitchy at first. That sensation is the car doing what it was designed to do: respond instantly to steering and pedal movement."
+    },
+    {
+      "p": "What makes the SR10 interesting is its mid-range power band and skinny tires. It has less downforce than a modern F4 car, so setup choices affect your margin for error more directly. A poorly balanced car in the SR10 becomes immediately obvious on a hot lap. A well-sorted setup can make the difference between mid-field pace and consistent podiums in fixed series."
+    },
+    {
+      "h2": "Throttle control and power delivery"
+    },
+    {
+      "p": "The SR10 engine produces power linearly across the rev range, with no turbo lag or complex hybrid systems to manage. That simplicity means your throttle input is the entire story. Early application of full throttle will push the rear out in mid-corner; trail-throttle into a turn will compress the front and kill your exit speed."
+    },
+    {
+      "p": "Build throttle in small increments as the car straightens. At slow-speed corners (less than 100 mph), aim to reach 50 to 70 percent throttle by mid-apex, then add the final 30 percent only once you feel the rear settle. At medium-speed corners, you can be slightly more aggressive, feeding in throttle as soon as the steering is unloaded. At high-speed corners, any sudden input will trigger an oversteer moment you cannot correct without backing off."
+    },
+    {
+      "list": [
+        "Slow corners: progressive throttle from 50% at apex to 100% by mid-exit.",
+        "Medium corners: steady application from early apex onward, aiming for 85-90% by exit.",
+        "High-speed corners: smooth, deliberate input; patience here creates consistency.",
+        "Corner exits onto straights: aggressive final push only once the rear is settled and the car is pointing straight."
+      ]
+    },
+    {
+      "tip": "If you are losing time on exit versus the leader, record their replay and compare throttle application meter to meter. Most drivers feed throttle far earlier than they think, and a small video-based study will show the tempo you are missing.",
+      "tipLabel": "Throttle tempo check"
+    },
+    {
+      "h2": "Brake balance, trail braking, and speed management"
+    },
+    {
+      "p": "The SR10 stops hard and in a straight line, but brake balance errors show up fast. With a mid-engine layout, the rear load transfer during braking is subtle; a rear-biased setup will trigger lockups, and a front-biased setup will lengthen your braking distance."
+    },
+    {
+      "p": "Start with 55 to 60 percent front bias in the base setup. Run a few laps, braking into your most difficult corner (usually a heavy-braking turn after a straight). If the rear wheels are locking before the fronts, reduce front bias by 2 percent. If the fronts are locking, increase front bias by 2 percent. Once you find the threshold, adjust the pedal modulation to stay just below lockup on your hardest braking point."
+    },
+    {
+      "p": "Trail braking in the SR10 is essential and rewarding. As you turn in, maintain light brake pressure (10 to 20 percent pedal) to keep weight on the front axle and compress the springs. Release brake pressure as steering angle increases, aiming to be fully off the brakes by mid-corner. This technique adds 0.3 to 0.5 seconds per lap compared to brake-and-go driving, especially at high-speed entries like a third-gear corner on a medium-speed circuit."
+    },
+    {
+      "olist": [
+        "Enter the braking zone at full pressure (90-95% pedal).",
+        "Reduce brake pressure in a smooth curve as you turn the wheel.",
+        "Reach the apex with the pedal fully released.",
+        "Begin throttle application while steering is still applied."
+      ]
+    },
+    {
+      "h2": "Downforce, wing angles, and dirty-air behavior"
+    },
+    {
+      "p": "The SR10 offers front and rear wing adjustments. Most iRacing servers run the car at fixed intermediate settings, but understanding the trade-off helps you recognize why a certain setup feels off. More downforce equals more grip but higher drag; less downforce gives speed on straights but reduces stability in corners."
+    },
+    {
+      "p": "In open practice, start with a low-downforce setup if you are chasing top speed, then add wing if the car feels loose on corner entry. Downforce also affects how the car behaves in dirty air (the turbulence behind another car). A car following close behind a leader in the SR10 will lose front grip first, triggering understeer on entry. Adding front wing can recover some of that grip, but it costs exit acceleration. This is a core racing trade-off: you can be safer but slower, or committed but risky."
+    },
+    {
+      "list": [
+        "Low wing (more speed, less grip): suits low-drag circuits like a street course or high-speed ovals.",
+        "Mid wing (default): a balanced setup for most tracks; forgiving in dirty air.",
+        "High wing (less speed, more grip): necessary for high-downforce circuits or if the car feels loose on entry."
+      ]
+    },
+    {
+      "tip": "If you are struggling to pass in a race but your lap time in clear air is strong, the issue is likely dirty-air stability, not raw pace. Add 2-3 degrees front wing and run a qualifying session to confirm the car feels planted. If it does, that extra grip in traffic is worth the small straight-line cost.",
+      "tipLabel": "Traffic setup adjustment"
+    },
+    {
+      "h2": "Common setup errors and fixes"
+    },
+    {
+      "p": "New SR10 drivers often run anti-roll bars too stiff because stiffer bars feel more responsive in a simulator. The SR10 actually prefers compliance. Too much stiffness causes the inside rear wheel to unload during hard cornering, triggering oversteer mid-corner that you cannot correct. A softer anti-roll bar allows the suspension to work, keeping all four tires in contact with the track. Start at a low stiffness (around 3-4 on the front, 2-3 on the rear) and add stiffness only if the car rolls excessively."
+    },
+    {
+      "p": "Tire pressure is another culprit. The SR10 runs radials that are sensitive to both temperature and pressure. If your pressures are set too high (above 25 psi cold), the tires will not warm up properly, and your lap times will plateau mid-stint. If pressures are too low (below 22 psi cold), the sidewalls will flex too much, and the car will feel vague on entry. Find the sweet spot by logging a full race stint and comparing early-lap versus mid-stint laptimes. The mid-stint time should be faster by 0.3 to 0.5 seconds as tires come in; if times are flat or worsening, your pressure setup is wrong."
+    },
+    {
+      "list": [
+        "Oversteer on corner entry: soften anti-roll bars, reduce brake bias (move toward front), or add front wing.",
+        "Understeer on entry: stiffen anti-roll bars, increase brake bias (move toward rear), or reduce front wing.",
+        "Loose on exit: reduce rear wing, check differential settings for too much lock on power, or smooth throttle application.",
+        "Tire temperature plateau: raise cold pressures by 1-2 psi and re-test a full race distance.",
+        "Tire temperature rise too fast: lower cold pressures by 1-2 psi and check for excessive brake temperatures."
+      ]
+    },
+    {
+      "h2": "Racing line and passing techniques"
+    },
+    {
+      "p": "The SR10 rewards patience on entry and aggression on exit. Many drivers try to pass into slow corners, where the car's low mass means a small bump will punt the leader. Instead, focus on carrying higher entry speed through the corner and using that to set up an exit-based pass on the next straight."
+    },
+    {
+      "p": "The car's light mass also means it responds well to weight transfer management. Trailbraking harder than the car ahead allows you to load the front tires more, increasing entry speed without losing grip. This creates separation heading into the corner and positions you for a cleaner exit. By the following straight, you will have a tow and can use DRS if available, or simply use the extra speed to exit-pass into the next corner."
+    },
+    {
+      "p": "Defending in the SR10 is about corner placement, not yard-sale braking. If a car is faster on straights, focus on being first into the next corner and running the racing line defensively. Block the inside only if you are confident of the apex; a half-hearted block will cost you the corner and the position. Instead, sacrifice early apex, hold the defensive line through mid-corner, and claim the best exit. This forces the following driver to brake harder and lose momentum."
+    },
+    {
+      "h2": "Setup starting point for common tracks"
+    },
+    {
+      "p": "Every circuit is different, and the SR10 will need adjustments. Use this framework to build a base setup, then validate it with one focused practice session before racing."
+    },
+    {
+      "list": [
+        "High-speed circuits (Spa, Monza, Silverstone): low-to-mid wing, stiff suspension, focus on brake consistency and line smoothness.",
+        "Technical road courses (Nordschleife, Nurburgring, Brands Hatch): mid-wing, softer suspension for mid-corner compliance, slightly forward brake bias.",
+        "Tight street circuits (Monaco, Singapore): high wing, low anti-roll bar stiffness, responsive steering for constant direction changes.",
+        "Mixed circuits (Sebring, Road Atlanta): mid-to-high wing, balanced suspension, default brake bias as a starting point."
+      ]
+    },
+    {
+      "h2": "Practice plan: your first hour in the SR10"
+    },
+    {
+      "olist": [
+        "Load the base setup and run 10 laps in practice mode to warm up. Focus on smooth inputs and finding the grip level.",
+        "Identify your problem corner (slowest sector) and record a lap.",
+        "Adjust one variable (wing, anti-roll bar, brake bias) and test for 5 laps, then compare the recorded lap.",
+        "If the change improved that sector, keep it; otherwise, revert and try a different variable.",
+        "Run a full 15-lap stint to validate tire pressures and consistency.",
+        "Save the setup and move to qualifying with confidence in one clear improvement over the default."
+      ]
+    },
+    {
+      "tip": "The SR10 is unforgiving of repetition mistakes. If you are running the same lap time three stints in a row, you have either maxed out the setup potential or hit a mental limit on that track. Take a 15-minute break, review your video, and focus on one specific corner on the restart. Often, a single line or throttle correction unlocks another 0.2 seconds.",
+      "tipLabel": "Plateau-breaking technique"
+    },
+    {
+      "p": "The SR10 rewards drivers who think about weight transfer, braking zones, and exit speed. It is slower than the FR3.5 on absolute pace, but the racing is cleaner because the car punishes aggression and rewards precision. Master the SR10, and you will find that the same principles carry forward to any higher-formula single-seater you drive in iRacing. For more on open-wheel setup fundamentals, see the <a href=\"differential-settings-corner-entry-exit.html\">guide to differential settings</a>, which applies directly to SR10 behavior on power."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the ideal brake bias for the SR10?",
+      "a": "Start at 55 to 60 percent front bias. Test by braking into a heavy-braking corner and adjust by 1 to 2 percent increments until you find the threshold where neither axle locks before the other. Most drivers settle between 56 and 62 percent depending on track layout and personal preference."
+    },
+    {
+      "q": "How much throttle should I apply mid-corner?",
+      "a": "At slow corners, build from 50 percent at apex to 100 percent by mid-exit. At medium corners, reach 85 to 90 percent by exit. At high-speed corners, apply throttle smoothly and gradually; any sudden input will trigger oversteer. The key is progressive application as the steering is unloaded."
+    },
+    {
+      "q": "Why does my SR10 feel loose and oversteer-prone?",
+      "a": "Check anti-roll bar stiffness first. Many drivers run bars too stiff. Try lowering front and rear bars by 1 to 2 steps. Also confirm brake bias is not too far rear-biased, which will compress the rear during braking and cause oversteer on entry. Finally, ensure tire pressures are in the 22 to 25 psi cold range; pressures above 25 psi will make the car feel snappy but unstable."
+    },
+    {
+      "q": "How do I pass in an SR10 race?",
+      "a": "Avoid passing into slow corners where the light mass makes the car easy to bump. Instead, focus on carrying higher entry speed and setting up an exit-based pass onto the following straight. Use trailbraking to maximize entry speed and exit grip, then use the resulting tow or straightline advantage to pass on the next section of track."
+    }
+  ],
+  "gearKeys": [
+    "moza-r9",
+    "monitor-1440p-120"
+  ],
+  "published": "2026-11-30",
+  "dateLabel": "November 30, 2026"
+}

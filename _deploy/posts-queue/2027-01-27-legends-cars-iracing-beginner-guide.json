@@ -1,0 +1,149 @@
+{
+  "slug": "legends-cars-iracing-beginner-guide",
+  "tag": "Car Guide · Oval Racing",
+  "author": "Carlos Martinez",
+  "readTime": "9 min read",
+  "title": "Legends Cars in iRacing: Complete Beginner Guide to Setup and Racecraft",
+  "description": "Learn how to drive Legends cars in iRacing: setup basics, throttle control, racecraft on oval tracks, and common beginner mistakes to avoid.",
+  "sections": [
+    {
+      "p": "Legends cars are one of iRacing's most rewarding entry points into oval racing. These short-track open-wheel cars sit somewhere between a formula car and a full-contact oval racer. They demand precision over raw horsepower, and the racing is wheel-to-wheel contact, side-by-side passing, and clean racecraft. If you've been driving road courses or stock cars and want to understand what real short-track racing feels like, Legends is the series to try."
+    },
+    {
+      "p": "What makes Legends different is the combination of light weight, modest power, and narrow tires. The car pivots quickly. Momentum carries through corners. A small mistake compounds faster than in a heavier vehicle. The racing is tighter, more tactical, and far less forgiving than street stock or Truck Series. You'll learn more about throttle modulation, hitting your marks, and traffic management in a few weeks of Legends racing than you might in a full season of heavier cars."
+    },
+    {
+      "h2": "What you need to know about Legends cars"
+    },
+    {
+      "p": "Legends are very low-downforce machines. The front wing is small, the rear wing smaller still. That means very little aerodynamic grip compared to GT3 or stock cars. You make up for it with mechanical grip: suspension geometry, weight distribution, and throttle control. The power output is around 320 to 360 hp depending on the engine package, and it weighs less than 1200 pounds. That power-to-weight ratio is high, but the narrow tires mean traction is the limiting factor."
+    },
+    {
+      "p": "The braking zones are short. You'll brake later than you expect, then trail-brake hard into the apex. The car wants to rotate under braking, so a small lift of the throttle mid-corner is often faster than holding a constant speed. The rear tires are always close to the edge. A tiny throttle application mid-corner can wash out the rear or cause a push; both cost you a tenth or more."
+    },
+    {
+      "list": [
+        "Tire pressures run hot and need to come up to operating window quickly. Cold tires lock up.",
+        "The differential is locked or nearly locked, so the inside wheel still spins when you turn. Throttle control mid-corner is critical.",
+        "Fuel consumption is roughly 1.5 to 2.5 gallons per lap depending on the track and driving style.",
+        "Contact with the wall or another car can break a suspension arm or puncture a tire. Defensive driving matters.",
+        "Pit stops are fast, usually 4 to 7 seconds for fuel and new tires, but mistakes in pit lane cost time and safety rating."
+      ]
+    },
+    {
+      "h2": "Setup basics for Legends racing"
+    },
+    {
+      "p": "Legends setup is simpler than a GT3 or prototype, but it still rewards attention. The default setup in iRacing is usually a decent place to start, and many drivers will never need to change it. But if you're seeing either too much understeer on entry or too much oversteer mid-corner, small tweaks can help."
+    },
+    {
+      "h3": "Front and rear wing"
+    },
+    {
+      "p": "Wing angle affects both top speed and handling. More wing adds downforce but costs top-end speed on straights. Less wing makes the car looser on entry and mid-corner. Most drivers run very little rear wing, often 2 to 4 degrees. The front wing is usually 6 to 10 degrees. If you're spinning in mid-corner, try reducing rear wing by 1 or 2 degrees to free up rotation. If you're loose on entry and can't hold your line, add a degree of front wing."
+    },
+    {
+      "h3": "Suspension geometry"
+    },
+    {
+      "p": "Legends don't allow much suspension adjustment compared to prototypes or stock cars. You'll typically have changes available to bump stiffness, anti-roll bar, and ride height. The car is already planted low, so raise ride height only if you're hitting the ground on bumps. Anti-roll bars control how the chassis rolls into corners. Stiffer bars reduce roll and make the car feel more responsive, but too much makes it twitchy. A common starting point is around 25 to 35 for front and rear, then adjust up or down based on how the car handles mid-corner."
+    },
+    {
+      "h3": "Brake bias and pedal settings"
+    },
+    {
+      "p": "Brake bias balances braking effort between front and rear tires. Legends use 65 to 72 percent front bias. If you're locking the front tires under hard braking, reduce front bias by 1 or 2 percent. If the rear locks and slides out, increase front bias slightly. Brake saturation should be set high, usually 100 percent, so you get full stopping power with full pedal travel. The goal is linear, predictable deceleration."
+    },
+    {
+      "tip": "Start with the default iRacing setup and run 10 laps without changing anything. Find your natural pace and your problem area. Is it mid-corner rotation, entry grip, or top speed? Only then adjust that specific thing by one step. Legends respond dramatically to small changes.",
+      "tipLabel": "Setup Rule"
+    },
+    {
+      "h2": "Throttle control and racecraft on short tracks"
+    },
+    {
+      "p": "Legends racing is all about smooth throttle application. The tires are narrow, the grip is low, and the car will slide if you're abrupt. This is different from stock car racing, where you can go flat or lift abruptly. In Legends, every throttle input should be progressive."
+    },
+    {
+      "p": "On corner entry, brake hard but trail brake to control the nose of the car as it rotates. As the car points down the track, ease off the brakes and gradually add throttle. The apex is not where you're at full throttle. Full throttle comes 20 to 50 meters past the apex, depending on corner radius. Squeezing the throttle in too early causes the rear to wash out or the car to push wide."
+    },
+    {
+      "olist": [
+        "Brake hard on the straight, then ease off brakes while turning in.",
+        "At the apex, the throttle is closed or barely open (5 to 20 percent).",
+        "10 to 15 meters past the apex, begin adding throttle smoothly.",
+        "By the time you've exited the corner and straightened the wheel, you're at full throttle.",
+        "Use the full run-off area on exit. It's not a wall; it's track. Rolling off the racing surface loses time faster than using all available room."
+      ]
+    },
+    {
+      "p": "Fuel and tire wear matter in Legends racing, especially in longer events. A 30-minute race will usually require one stop. Run smoothly early, let the front runner take the wind, and save your tires. In the last five laps, if your tires still have heat and grip, you can be more aggressive. Many Legends races are won in the last lap or two by drivers who managed their tires better than the leader."
+    },
+    {
+      "h2": "Common beginner mistakes"
+    },
+    {
+      "list": [
+        "Lifting too abruptly mid-corner to slow the car. This unloads the tires instantly and slides the rear out. Use smooth throttle modulation instead.",
+        "Braking too early or too hard into slow corners. Legends have short braking zones. Practice later, more aggressive braking, then trail brake.",
+        "Turning in too early and running wide. The car has little grip and will push if you're not patient with the throttle.",
+        "Running into the back of another car under braking. Watch the car ahead, anticipate its line, and brake earlier to avoid a rear-end contact.",
+        "Spinning under yellow flags and causing a restart. Drive slowly on restarts. Full-contact oval racing means everyone is tight together.",
+        "Not using the radio callouts in traffic. Call your position, ask where the pass is happening, and communicate your line. Clean racing starts with clear communication."
+      ]
+    },
+    {
+      "tip": "Legends races are won by staying off the wall and not making mistakes, not by going faster every lap. The podium finishers are the ones who had clean tires, good fuel strategy, and patience in traffic on lap 25.",
+      "tipLabel": "Race Strategy"
+    },
+    {
+      "h2": "Learning path: how to build Legends racecraft"
+    },
+    {
+      "p": "Start in time trials and practice sessions to learn the lines and build muscle memory with the throttle. Aim for smooth input, not fast pace. Time and consistency come from smooth, deliberate moves. Once you can string together three laps without spinning or pushing wide, you're ready for a hosted session. Hosted sessions are more forgiving than official races. You can bump and rub, learn to pass and defend, and understand traffic without worrying about your iRating."
+    },
+    {
+      "p": "Move to official Legends racing once you're regularly finishing in the top 15 in hosted sessions. Official racing is cleaner. Drivers are more serious. You'll learn defensive lines and how to protect your position without ramming. Watch replays of drivers faster than you. Notice how they carry speed through mid-corner, where they brake, and how they position the car to defend or attack."
+    },
+    {
+      "p": "The Legends series also runs at some of iRacing's best short tracks: Lucas Oil Raceway, Martinsville, Hickory Motor Speedway, and others. Each track has a different character. Some reward aggression and throttle control. Others are technical and demand precision on entry. Learning Legends racing on a mix of tracks will make you faster at every kind of oval racing later, whether you move to <a href=\"best-sim-racing-wheels-iracing.html\">stock cars</a> or truck series."
+    },
+    {
+      "h2": "FFB and pedal settings for Legends"
+    },
+    {
+      "p": "Legends racing rewards FFB that tells you about tire load and rotation. Set your wheelbase to a force range that lets you feel the front tires losing grip on entry and the rear washing out mid-corner. On a MOZA R9, start with 100 percent force and adjust down only if the wheel is too heavy to control quickly. Legends demand fast steering inputs and quick corrections. Light FFB helps."
+    },
+    {
+      "p": "Brake pedal calibration is crucial. The load cell in your pedals (whether MOZA SR-P, Fanatec CSL Pedals, or another brand) should give you a smooth ramp from zero to full brake pressure. If your pedal is too sensitive at the beginning of the stroke, you'll lock up. Too soft, and you'll lack confidence under hard braking. Spend time calibrating and testing before your first race."
+    },
+    {
+      "p": "Throttle pedal should also be smooth and linear. Legends don't use engine braking, so the throttle is your only control over exit rotation. Practice modulating the throttle from 0 to 100 percent smoothly while holding the steering wheel steady. This is a core skill."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What iRating do I need to race Legends?",
+      "a": "No iRating requirement. Legends racing is open to anyone with a valid iRacing account and a road safety rating of at least B 2.0. Many drivers jump to Legends from other series. The skill transfer is real, but Legends demands different muscle memory and throttle control. Plan on taking 50 to 100 laps to adjust."
+    },
+    {
+      "q": "How much fuel do I use per lap?",
+      "a": "Fuel burn varies by track and driving style. A technical track like Hickory with lots of turning burns more fuel than a high-speed oval like Las Vegas. Plan for 1.5 to 2.5 gallons per lap in practice, then dial it in during time trials. Most 30-minute races require one fuel stop."
+    },
+    {
+      "q": "Can I use the same cockpit setup for Legends as I do for stock cars?",
+      "a": "Yes. Legends use the same iRacing framework as stock cars. Your cockpit, wheel settings, pedal calibration, and FFB tuning transfer directly. You may want to lower your FFB saturation slightly because Legends are more sensitive to feedback. Test before your first race."
+    },
+    {
+      "q": "How do I know if I'm ready to move from practice to official racing?",
+      "a": "Race in a hosted session first. If you consistently finish in the top 10 or 15 without spinning or causing contact, you have good racecraft. If you're finishing mid-pack or struggling with traffic, stay in hosted sessions a bit longer. Official races are more intense and mistakes are punished harder."
+    }
+  ],
+  "gearKeys": [
+    "moza-r9",
+    "moza-sr-p",
+    "monitor-1440p-120"
+  ],
+  "published": "2026-11-30",
+  "dateLabel": "November 30, 2026"
+}

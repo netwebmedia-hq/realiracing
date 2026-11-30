@@ -1,0 +1,124 @@
+{
+  "slug": "iracing-penalties-black-flag-drive-through-slow-down",
+  "tag": "iRacing Tips · Rules",
+  "author": "Carlos Martinez",
+  "readTime": "7 min read",
+  "title": "Black Flags, Drive-Throughs, and Slow-Down Penalties Explained",
+  "description": "Understand what triggers each penalty in iRacing, how to serve it correctly, and what happens if you ignore it.",
+  "sections": [
+    {
+      "p": "Penalties in iRacing fall into three categories: slow-down, drive-through, and black flag. Each one is triggered by a specific violation, served in a specific way, and carries different consequences if you ignore it. The difference between a warning and a black flag can be the difference between finishing a race and being ejected from it. Learning which infraction triggers which penalty, and how to serve each one correctly, keeps you in the race and builds consistent racecraft."
+    },
+    {
+      "h2": "Slow-Down Penalty: The First Warning"
+    },
+    {
+      "p": "A slow-down penalty appears as a message in the top-left corner of your screen and also in the black box. You'll see a timer counting down, usually 15 to 20 seconds depending on the track. The requirement is simple: you must maintain a speed that is slower than your best qualifying lap for that session, or in some cases, your fastest lap in the current race. The penalty is not served by visiting pit road. It's served by simply driving slowly enough for the duration of the countdown."
+    },
+    {
+      "p": "Common causes include minor contact, cutting a corner slightly, or minor pit road violations. A slow-down is a nudge from race control, a chance to improve. It costs you time because you have to lift off the throttle, but you stay on track and in the race. If you ignore a slow-down and continue at race pace without lifting, the timer does not disappear. The penalty escalates to a drive-through on your next pit stop, or if you don't pit, it may convert to a black flag."
+    },
+    {
+      "list": [
+        "Triggered by minor contact, track-limit cuts, or small pit road mistakes",
+        "Served by driving below your best lap pace until the timer expires",
+        "No pit stop required, penalty served while racing",
+        "Ignoring it escalates to a drive-through or black flag"
+      ]
+    },
+    {
+      "h2": "Drive-Through Penalty: Visit Pit Road"
+    },
+    {
+      "p": "A drive-through penalty requires you to enter the pits and pass through pit road without stopping. The timer counts down as you navigate pit road, and you must cross the pit exit line before it reaches zero. You cannot pit for fuel, tires, or repairs while serving a drive-through, though some series rules allow fuel-only stops during the drive-through. The standard is: get in, drive through pit lane at the speed limit, and exit."
+    },
+    {
+      "p": "Drive-throughs are issued for more serious infractions: a slow-down that you failed to serve, excessive contact, blocking another driver, or pit road violations like speeding or crossing the yellow line. The penalty costs you roughly 30 to 60 seconds depending on track length and pit lane speed limit. It forces you to lose position and time, but you can refuel or change tires if the series permits."
+    },
+    {
+      "p": "If you fail to complete a drive-through, or if you serve another drive-through without fully clearing the previous penalty, the system issues a black flag. Same result if you pit and park instead of driving through. The black box tracks whether you've met the requirement. If you're unsure whether you've cleared it, check the black box. If the penalty entry still shows red and active, you haven't finished serving it."
+    },
+    {
+      "list": [
+        "Issued for slow-downs not served, excessive contact, or deliberate blocking",
+        "Served by entering pit road and exiting without stopping",
+        "Must complete before pit exit line or penalty remains active",
+        "Failure to serve converts to a black flag"
+      ]
+    },
+    {
+      "h2": "Black Flag: Disqualification or Ejection"
+    },
+    {
+      "p": "A black flag is the final penalty. In some series, a black flag allows you to continue racing but marks you as disqualified for final standings. In others, you are immediately removed from the session. Either way, the race is effectively over for you. Black flags are issued for serious violations: repeated contact, ignoring drive-through or slow-down penalties, deliberate wrecking, excessive speeding on pit road, or unsafe pit exit."
+    },
+    {
+      "p": "Unlike a slow-down or drive-through, there is no way to serve a black flag and return to racing. The penalty is applied immediately and permanently for that race. Earning a black flag also affects your safety rating depending on the infraction. A black flag for ignoring a previous penalty might cost you 2 to 4 iRating points, but a black flag for deliberate contact or wrecking could cost much more and may trigger a protest review."
+    },
+    {
+      "tip": "Check your black box constantly during a race. If you see an active penalty with a red background, you have not finished serving it. Many drivers accidentally earn a black flag by thinking they've served a drive-through when they actually parked in pit box instead of driving through.",
+      "tipLabel": "Monitor the Black Box"
+    },
+    {
+      "h2": "How to Serve Each Penalty Correctly"
+    },
+    {
+      "olist": [
+        "Slow-down: When the timer appears, lift off the throttle and reduce speed to below your best qualifying lap. Maintain that reduced pace until the timer reaches zero. You will see a message confirming the penalty is complete.",
+        "Drive-through: Enter pit road, stay within the pit lane speed limit (usually 45 to 60 kph depending on track), and drive toward pit exit. Do not stop or park. Cross the pit exit line before the timer ends. The black box will show a green checkmark when complete.",
+        "Black flag: Stop racing immediately. Park your car in a safe location or continue at reduced pace while accepting that you are disqualified. Exiting the session does not undo the flag; it is logged in your record and in the race results."
+      ]
+    },
+    {
+      "h2": "What Causes Each Penalty Type"
+    },
+    {
+      "p": "Track-limit cuts and curbing violations usually trigger slow-downs on road courses. On ovals, minor contact that does not spin or disable another car often results in a slow-down. Contact that happens repeatedly or affects race position escalates to a drive-through or black flag. Blocking an approaching faster car (holding a line into a turn when the faster car has the racing line) triggers a drive-through. Blocking at speed, or blocking on the final lap, can result in a black flag."
+    },
+    {
+      "p": "Pit road violations are common and easily preventable. Speeding on pit road, crossing the yellow line, pitting in someone else's box, or exiting unsafely (turning into traffic before the pit exit line) all earn slow-downs or drive-throughs. A second pit road violation or repeated unsafe pit exits will draw a black flag. Failing to serve a slow-down or drive-through is an automatic black flag. Race control assumes that if you ignore an instruction, you're racing dirty, and the penalty is final."
+    },
+    {
+      "list": [
+        "Minor track cuts, light contact, small pit road mistakes = slow-down",
+        "Unserved slow-down, excessive contact, deliberate blocking = drive-through",
+        "Repeated violations, ignored drive-through, wrecking = black flag"
+      ]
+    },
+    {
+      "h2": "Penalty Strategy and Prevention"
+    },
+    {
+      "p": "The best penalty is no penalty. Focus on clean, predictable driving. Use reference points and brake markers so you don't need to cut corners under braking pressure. On ovals, avoid diving to the inside late in a turn if the other driver has the apex. On road courses, yield the apex if you're off-line. These small habits prevent slow-downs and drive-throughs before they happen."
+    },
+    {
+      "p": "If you do receive a penalty, serve it immediately and completely. A slow-down costs you time only if you serve it. If you ignore it, it becomes a drive-through, costing you a pit stop and position. A drive-through, if ignored, becomes a black flag and ends your race. The cost of ignoring scales rapidly. Serve slow-downs cleanly by lifting early and maintaining safe speed until the timer finishes. Serve drive-throughs by entering pit road early, driving straight through, and exiting at the pit line, not early. Use the black box to confirm each penalty is complete before returning to racing."
+    },
+    {
+      "p": "Understanding penalties also makes you a better strategic racer. In tight battles, you know that a small contact will cost you more than the other driver if you let it escalate into a drive-through or black flag. That knowledge encourages patience and line discipline. <a href=\"racing-clean-against-dirty-drivers-iracing.html\">Racing clean against dirty drivers</a> means recognizing where your contact risk is highest and adjusting your approach accordingly. A penalty on lap 20 of a 30-lap race is often worth avoiding more than it's worth fighting for a position you might gain anyway on a later restart."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What's the difference between a slow-down and a drive-through?",
+      "a": "A slow-down requires you to drive below your best qualifying lap pace for a fixed time, served while racing without visiting pit road. A drive-through requires you to enter pit road, drive through without stopping, and exit before the timer ends. Drive-throughs are issued for more serious violations and cost more time because they force you into the pits."
+    },
+    {
+      "q": "What happens if I ignore a slow-down penalty?",
+      "a": "If you continue racing at normal pace while a slow-down is active, the penalty timer does not clear. When you next pit, you will receive a drive-through penalty automatically. If you never pit, the system may convert it to a black flag. The penalty does not expire by ignoring it."
+    },
+    {
+      "q": "Can I pit for fuel or tires while serving a drive-through?",
+      "a": "This depends on series rules. Some series allow fuel-only stops during a drive-through; others do not. The safest approach is to assume you cannot pit for anything and must drive straight through. Check your series rulebook or sporting code before the race if you're unsure."
+    },
+    {
+      "q": "If I get a black flag, can I continue racing?",
+      "a": "In some series, a black flag marks you as disqualified but allows you to stay in the session for practice data. In others, you are immediately removed. Either way, you cannot finish in the official race results. The black flag is permanent for that race and cannot be served away like a drive-through."
+    }
+  ],
+  "gearKeys": [
+    "moza-r9"
+  ],
+  "published": "2026-11-30",
+  "dateLabel": "November 30, 2026"
+}

@@ -1,0 +1,130 @@
+{
+  "slug": "navarra-circuit-iracing-guide-setup-pace",
+  "tag": "Track Guides · Road Racing",
+  "author": "Carlos Martinez",
+  "readTime": "9 min read",
+  "title": "Navarra circuit iRacing guide: apex placement, brake points, setup",
+  "description": "Master Navarra's fast, technical corners and long straights. Learn brake markers, apex lines, and setup priorities for consistent pace.",
+  "sections": [
+    {
+      "p": "Navarra is a Spanish circuit that demands precision over raw speed. The track sits high in Aragon, and its fast-flowing corners reward smooth steering inputs and trail-braking discipline. Unlike wider road courses that forgive small mistakes, Navarra punishes imprecision. The fast right-hander at Turn 1 and the tight, technical section through Turns 7 to 10 are where most drivers lose time. Understanding the brake zones and carrying mid-corner speed is the difference between a mid-field lap and a podium finish."
+    },
+    {
+      "h2": "Track layout and brake zones"
+    },
+    {
+      "p": "Navarra is roughly 3.9 km and flows in one direction with minimal heavy braking. The track's character is medium-to-high speed corners connected by short straights. Turn 1 is a fast, downhill right-hander where you arrive at high speed off the main straight. Most drivers brake too early or too hard here, unsettling the front end. The key is to brake in a straight line, then trail brake into the apex as the car rotates."
+    },
+    {
+      "p": "The long second sector flows through several fast corners: a quick left-hander leading into a medium-speed right, then into a chicane-style left-right combination. This section is where momentum matters most. Exit speed from one corner directly affects entry speed into the next."
+    },
+    {
+      "list": [
+        "Turn 1: Brake around the 50-meter board, trail brake to mid-corner, focus on front-left grip.",
+        "Turns 4 to 6: Medium-speed flowing section. Keep the car settled and avoid sudden steering corrections.",
+        "Turns 7 to 8: Tight left-right transition. This is the technical core of Navarra. Early apex the left to maximize exit speed for the right.",
+        "Turns 9 to 10: Chicane requiring late apex on both sides. Rush the entry and you will run wide or miss the apex entirely.",
+        "Turn 12: Medium-speed right leading onto the final straight. Smooth throttle application here determines how much you gain on the main straight."
+      ]
+    },
+    {
+      "tip": "Navarra rewards smooth hands more than any other single input. The track surface is bumpy enough to unseat a nervous driver, but composed enough that aggressive steering corrections will cost time. Focus on one clean steering input per corner and trust your line.",
+      "tipLabel": "Smooth inputs matter most"
+    },
+    {
+      "h2": "Apex placement and line philosophy"
+    },
+    {
+      "p": "Many drivers treat Navarra like a point-and-shoot track, but it rewards late apexes and long corner exits. The fast corners (Turns 1, 4, 5, 12) need early apexes to build mid-corner speed, but the technical Turns 7 to 10 demand late apexes to exit onto straights without losing drive."
+    },
+    {
+      "p": "Turn 1 is the clearest example. A common mistake is a mid-corner apex that feels fast but kills exit speed. Instead, apex later, around two-thirds into the corner. This sacrifices early-corner speed for a powered exit onto the short straight before Turn 4. The lap time difference is usually 0.15 to 0.25 seconds in favor of the late apex."
+    },
+    {
+      "p": "Turns 7 to 10 require an entirely different mindset. The left-hander at Turn 7 should use an early-to-medium apex to set up a fast exit into the right-hander at Turn 8. These two corners are almost a single flowing movement. Rush Turn 7 and you will push wide at Turn 8. Wait too long at Turn 7 and you lose mid-corner speed for the following complex."
+    },
+    {
+      "olist": [
+        "Walk your line through Turns 7 to 10 in a hot lap. Identify where you feel the car unsettle or where you brake later than you expect.",
+        "Focus on exiting Turn 7 on power, holding a consistent radius through Turn 8, and hitting an early apex at Turn 9.",
+        "On your next lap, check if you carried more speed through the entire sequence. This is your reference."
+      ]
+    },
+    {
+      "h2": "Setup priorities for Navarra"
+    },
+    {
+      "p": "Navarra is mid-speed and bumpy, so the setup order is downforce, then ride height and anti-roll bars, then damping. A common starting point for most GT and formula cars is medium aero (around 50% front wing for GT3), mid-range suspension stiffness, and a ride height that avoids bottoming on the main straight."
+    },
+    {
+      "p": "Front-end stability matters most. The bumpy braking zones (especially into Turn 1) will unseat a loose front end. If you find yourself missing apexes or feeling understeery on entry, increase front anti-roll and reduce front brake bias slightly. The car will feel more planted, and you will trail brake later with confidence."
+    },
+    {
+      "list": [
+        "<strong>Aero:</strong> Start at 50 to 60% front wing. Too much and the car feels sluggish on the short straights. Too little and the front will wash out in the technical section.",
+        "<strong>Ride height:</strong> Set it as low as the bumps allow without bottoming on the main straight. A car that sits high will roll excessively through fast corners.",
+        "<strong>Anti-roll bars:</strong> Stiff fronts (around 70 to 80%) help with brake stability. Stiff rears (60 to 70%) help with mid-corner compliance and exit drive.",
+        "<strong>Brake bias:</strong> A common starting point is 55 to 58% front. Navarra has long straights and medium-speed corners, so rear bias is not critical.",
+        "<strong>Differential:</strong> A 50 to 65% lock on power (depending on car class) works for most. Navarra does not demand sharp throttle transitions, so a balanced diff is fine."
+      ]
+    },
+    {
+      "h2": "Common mistakes and fixes"
+    },
+    {
+      "p": "Most drivers lose time at Navarra by over-driving into the technical section. Turn 7 is approached at high speed, and the temptation is to brake late and turn hard. This leads to mid-corner understeer and a blown exit into Turn 8."
+    },
+    {
+      "p": "The fix: reduce brake pressure 20 to 30 meters earlier, start steering earlier at a lower rate, and trust that the car will grip through the mid-corner. This feels slower on the entry but recovers speed from the exit of Turn 8 all the way to Turn 12."
+    },
+    {
+      "list": [
+        "Braking too late into Turn 1: Causes the front to tuck and understeer mid-corner. Brake 50 meters earlier and trail brake to the apex instead.",
+        "Turning too aggressively at Turn 7: Leads to mid-corner wash and poor exit drive. Smooth the steering input and let the suspension work.",
+        "Understeer on power at Turn 12: Often caused by mid-corner understeer that persists on exit. Add front anti-roll stiffness or reduce front brake bias by 1 to 2 percent.",
+        "Missing the chicane at Turns 9 to 10: Caused by rushing the entry. Treat this as two separate late-apex corners, not one flowing movement."
+      ]
+    },
+    {
+      "tip": "Record a lap with a leading driver's setup and replay it at half speed. Focus on their steering wheel input and throttle application through Turns 7 to 10. You will see how smooth and committed they are compared to your own inputs.",
+      "tipLabel": "Study the fastest replays"
+    },
+    {
+      "h2": "Warm-up and practice structure"
+    },
+    {
+      "p": "Navarra requires 15 to 20 laps to find a stable pace. The track temperature and grip level change significantly in the first stint, so practice sessions should include at least one full warm-up cycle. Begin with low-pace laps in the technical section (Turns 7 to 10), building speed gradually. Once the tires and track warm, focus on brake points and exit speed from Turn 1."
+    },
+    {
+      "p": "In a race, the goal is to manage tire wear and maintain pace over a full stint. Navarra does not demand aggressive tire management like a track with heavy braking (say, Spa or Silverstone). Instead, focus on consistent inputs and smooth throttle application to manage tire temperature and avoid degradation. A lap that is 0.3 seconds slower but smooth will preserve tires better than a scrappy lap that is 0.1 seconds faster."
+    },
+    {
+      "p": "Use the delta bar to identify your weakest sector. For most drivers at Navarra, it is the technical section (Turns 7 to 10). Spend half your practice time perfecting this section, then move to Turn 1 and exit speed. The main straight and Turn 12 are usually where you gain on the field, so nail the exit onto the straight and you will gain time overall."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best brake point for Turn 1 at Navarra?",
+      "a": "Most cars brake around the 50-meter board in a straight line, then trail brake into the apex. The exact point depends on your car class and downforce level. Formula cars brake slightly later (40 to 45 meters) due to higher downforce. GT3 cars typically brake 50 to 60 meters. Practice in a few laps, noting where the trail brake ends and you are at full lock-in. That is your reference."
+    },
+    {
+      "q": "Why do I lose time through the Turns 7 to 10 technical section?",
+      "a": "Most drivers brake too late or turn too aggressively at Turn 7, causing mid-corner understeer that persists through Turn 8. The fix is to brake 20 to 30 meters earlier, start steering at a lower rate, and trust the car to grip. This feels slower initially but exits Turn 8 with more speed, gaining time overall. Also, reduce front brake bias by 1 to 2 percent to improve front-end compliance."
+    },
+    {
+      "q": "What aero level should I run at Navarra?",
+      "a": "A common starting point is 50 to 60% front wing for GT3 and formula cars. Too much aero makes the car feel sluggish on the short straights and reduces mid-speed corner speed. Too little causes understeer in braking and wash-out in the technical section. Start at 55% and adjust based on how much understeer or oversteer you feel in Turns 1 and 7."
+    },
+    {
+      "q": "How do I manage tire wear over a full Navarra stint?",
+      "a": "Navarra does not demand aggressive tire management like heavy-braking circuits. Focus instead on smooth inputs and consistent throttle application. A lap that is 0.3 seconds slower but smooth will preserve tires better than a scrappy 0.1-second faster lap. Avoid sudden steering corrections, smooth the throttle through Turns 1 and 12, and let the suspension absorb the bumps. This consistency will keep tire temperatures stable and degradation low."
+    }
+  ],
+  "gearKeys": [
+    "moza-r9",
+    "moza-sr-p",
+    "monitor-1440p-120"
+  ],
+  "published": "2026-11-30",
+  "dateLabel": "November 30, 2026"
+}

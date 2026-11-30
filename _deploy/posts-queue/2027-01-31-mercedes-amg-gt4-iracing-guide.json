@@ -1,0 +1,120 @@
+{
+  "slug": "mercedes-amg-gt4-iracing-guide",
+  "tag": "Car Guide · GT Racing",
+  "author": "Carlos Martinez",
+  "readTime": "9 min read",
+  "title": "Mercedes-AMG GT4 iRacing guide: Setup, braking, weight transfer",
+  "description": "Master the GT4 Mercedes with brake bias tuning, mid-corner balance adjustments, and tire management for consistent pace on road courses.",
+  "sections": [
+    {
+      "p": "The Mercedes-AMG GT4 is a mid-pack GT4 car in iRacing with forgiving mid-corner balance and powerful brakes. It rewards smooth inputs and punishes setup mistakes less harshly than lighter rivals, making it beginner-friendly for anyone stepping up from road course rookies. The challenge lies in extracting pace from a heavier platform without letting the extra mass hurt tire life or braking stability over a full stint."
+    },
+    {
+      "p": "Unlike front-engined rivals such as the BMW M240i Racing, the Mercedes carries its weight further back, shifting the balance zone deeper into corners. That rear-heavy weight distribution trades outright turn-in grip for stability under sustained cornering loads, so your setup priorities differ. This guide covers what that means for your brake bias, anti-roll bars, and tire pressures across common road course layouts."
+    },
+    {
+      "h2": "Brake bias and pedal modulation"
+    },
+    {
+      "p": "Start with 55 to 57 percent front brake bias. The rear-heavy weight distribution means the rear axle carries more load, so a higher rear brake proportion than you might expect in a front-engine car keeps braking balanced. Test on your first practice run by locking the rear wheels on entry to slow corners: if the rears lock easily, raise front bias by one percent. If the front tires lock before the rear, lower it slightly."
+    },
+    {
+      "p": "The Mercedes demands modulation over raw brake pressure. Avoid carrying maximum brake depth into mid-speed corners, where trail-braking grip will fade faster than in lighter GT4 machines. Early braking, smooth release around 50 meters from the apex, and a linear pedal stroke reward more lap time than late, aggressive stops. If you're spinning mid-corner after a late brake point, your trail-braking margin is gone."
+    },
+    {
+      "list": [
+        "Lock the rear first on slow corners: front bias is too low.",
+        "Lock the front first on fast corners: front bias is too high.",
+        "Smooth off-throttle transitions prevent weight transfer pitching the front or rear.",
+        "Brake balance can shift 1-2 percent between dry and damp patches on the same track."
+      ]
+    },
+    {
+      "h2": "Anti-roll bar and spring rate"
+    },
+    {
+      "p": "The Mercedes feels best with a relatively soft rear anti-roll bar (ARB) compared to the front. Start with front ARB at 8 to 9 and rear at 6.5 to 7.5. This setup allows the rear axle to extend and flex during load changes, feeding the rear tires grip without abrupt weight shifts that upset the balance mid-corner."
+    },
+    {
+      "p": "Spring rates matter less than ARB on this car because the chassis is already tolerant of small setup errors. Use baseline spring rates (around 80 to 90 front, 70 to 80 rear for a typical road course) and dial in your handling through ARB and bump/droop settings. If the front pushes early in corners, raise front ARB by 0.5 to 1.0. If the rear breaks loose on exit, lower rear ARB or increase front ARB to sharpen turn-in."
+    },
+    {
+      "h2": "Tire management and pressures"
+    },
+    {
+      "p": "The GT4 Mercedes is a tire-eater on fuel. Its weight means higher slip angles and more heat generation, especially on the rears. Plan for a 2 to 3 percent tire degradation per stint compared to lighter GT4 cars. Front tires hold grip longer, so your lap time window may stretch 5 to 10 laps before pace drops noticeably."
+    },
+    {
+      "p": "Tire pressure is your best tool for managing that degradation. Start at 26.5 to 27.0 psi front and 27.5 to 28.0 psi rear for a typical 60-minute race. If rear tires are blistering (overheating on the sidewalls), lower rear pressure by 0.3 psi and check your rear ARB or brake bias. If the fronts feel numb after 30 minutes, raise front pressure by 0.2 psi to regain feedback without losing mid-corner grip."
+    },
+    {
+      "tip": "Tire pressures rise during the race as tires warm. Set pressures cold in the garage expecting a 1 to 1.5 psi rise by lap 10. This matters more on the Mercedes because the extra mass accelerates pressure climbing.",
+      "tipLabel": "Cold vs. hot pressures"
+    },
+    {
+      "h2": "Weight transfer and throttle application"
+    },
+    {
+      "p": "The Mercedes rewards patience on corner exit more than any other GT4 car. Its rear-heavy bias means early aggressive throttle bleeds mid-corner grip quickly. Build throttle gradually from the apex, waiting until the front tires have fully extended and the chassis has rotated through the mid-corner zone."
+    },
+    {
+      "p": "On high-speed corners (Monza's parabolica, Spa's Mulsanne chicane), you can roll more throttle earlier because the weight is already settled. On technical, low-speed sections with a string of direction changes, patience pays dividends. Smooth, progressive inputs over three-tenths of a second outpace sharp steering or sudden throttle applications by 0.3 to 0.5 seconds per lap."
+    },
+    {
+      "h2": "Common setup mistakes and fixes"
+    },
+    {
+      "list": [
+        "<strong>Understeer mid-corner:</strong> Lower front ARB, reduce front brake bias (move weight to rear), or increase front toe-out slightly (but not past 0.30 degrees).",
+        "<strong>Oversteer on throttle:</strong> Raise rear ARB, increase rear wing angle by 1 to 2 degrees, or lower rear brake bias by 1 percent.",
+        "<strong>Tire graining after 20 laps:</strong> Reduce tire pressure by 0.2 to 0.3 psi and check for over-aggressive brake modulation or trail-braking inputs that lock wheels.",
+        "<strong>Vague steering feedback:</strong> Raise front tire pressure, reduce front ARB, or add more front camber (up to 2.5 to 3 degrees negative)."
+      ]
+    },
+    {
+      "h2": "Setup baseline for road courses"
+    },
+    {
+      "p": "Use this as your starting point. Adjust from here based on track width, surface grip, and bumps. If a track is narrow (Nordschleife, Tsukuba), tighten the setup: raise both ARBs by 0.5 and reduce wing angles by 1 to 2 degrees. If a track is high-grip and high-speed (Road Atlanta, Laguna Seca), loosen slightly: lower ARBs and add 1 to 2 degrees of rear wing."
+    },
+    {
+      "olist": [
+        "Front ARB: 8.5, Rear ARB: 7",
+        "Brake bias: 56 percent front",
+        "Front wing: 5 degrees, Rear wing: 8 degrees",
+        "Front camber: 2.5 degrees, Rear camber: 2.0 degrees",
+        "Front toe: 0.10 out, Rear toe: 0.05 out",
+        "Front tire pressure: 26.8 psi (cold), Rear tire pressure: 27.8 psi (cold)",
+        "Ride height: Front 40 mm, Rear 45 mm (adjust for bumps)"
+      ]
+    },
+    {
+      "p": "The Mercedes-AMG GT4 is best suited to drivers who value consistency over raw outright pace. Its forgiving balance makes it easy to build confidence across a season, and the tire management challenge teaches you habits that transfer to faster cars. If you're coming from fixed-setup series or struggling with oversteer in lighter GT4 machines, this car's weight and stability will reward smooth, methodical racecraft. See the <a href=\"best-sim-racing-pedals-iracing-2026.html\">pedal setup guide</a> for load cell recommendations that improve your brake modulation feel on any GT4 car."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the Mercedes-AMG GT4's main strength compared to other GT4 cars?",
+      "a": "Its rear-heavy weight distribution and stable mid-corner balance. The Mercedes is more forgiving of setup errors and maintains pace longer into a stint, making it beginner-friendly for GT4 road racing. The trade-off is higher tire degradation and a need for smooth inputs rather than aggressive driving."
+    },
+    {
+      "q": "Why does the Mercedes need higher rear brake bias than lighter GT4 cars?",
+      "a": "The extra weight shifts the load further back, so the rear axle carries proportionally more of the car's mass during braking. A rear brake bias of 55 to 57 percent front (versus 58 to 60 in lighter cars) balances the braking force across the axles and prevents rear lock-up or front lock-up."
+    },
+    {
+      "q": "How much tire degradation should I expect over a full race stint?",
+      "a": "Plan for 2 to 3 percent pace loss per 10 laps, or about 10 to 15 percent total over a 60-minute race. Front tires grip longer than rears, so your first pit stop should prioritize a rear tire change. Use tire pressure management and smooth inputs to extend the second set's usable life."
+    },
+    {
+      "q": "What is the best throttle strategy for the Mercedes on corner exit?",
+      "a": "Build throttle gradually and progressively over three-tenths of a second starting from the apex. The rear-heavy weight distribution means early aggressive throttle bleeds mid-corner grip. Patience on exit gains 0.3 to 0.5 seconds per lap compared to sharp, sudden power applications."
+    }
+  ],
+  "gearKeys": [
+    "moza-r9",
+    "moza-sr-p",
+    "monitor-1440p-120"
+  ],
+  "published": "2026-11-30",
+  "dateLabel": "November 30, 2026"
+}

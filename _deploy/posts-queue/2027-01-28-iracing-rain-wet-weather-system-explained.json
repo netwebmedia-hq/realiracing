@@ -1,0 +1,127 @@
+{
+  "slug": "iracing-rain-wet-weather-system-explained",
+  "tag": "iRacing Tips · Driving",
+  "author": "Carlos Martinez",
+  "readTime": "9 min read",
+  "title": "Racing in the rain: the iRacing wet weather system explained",
+  "description": "How iRacing's dynamic rain affects tire grip, track surface, and your setup. Learn when to adjust and how conditions evolve across a race.",
+  "sections": [
+    {
+      "p": "Rain in iRacing is not uniform. It does not fall at the same intensity everywhere on the track, it does not soak the asphalt all at once, and it does not behave like a simple grip reduction slider. The system tracks water depth, tire saturation, and local track temperature across the racing surface. Understanding how rain evolves during a session separates drivers who adapt quickly from those who struggle until the track dries."
+    },
+    {
+      "p": "The wet weather system in iRacing is designed to reflect real conditions: rain pools in low-lying corners, the racing line dries faster than the marbles, and intermediate tires work in a narrower window than full wets or slicks. Getting the most out of a wet race means knowing where grip exists, how your setup influences water management, and when conditions have shifted enough to warrant a pit stop."
+    },
+    {
+      "h2": "How water depth and grip work together"
+    },
+    {
+      "p": "iRacing calculates water depth on every part of the track. Areas that collect runoff or sit lower on the circuit hold deeper water. Standing water reduces tire contact patch and forces drivers to run a higher line through corners, often away from the racing line. At the same time, light rain on a drying section of asphalt can actually grip better than a fully wet surface because some water acts as a lubricant between tire and tarmac. Too little water and the rubber overheats; too much and aquaplaning becomes the limiting factor."
+    },
+    {
+      "p": "Tire compound matters enormously in this environment. Full wet tires are designed to clear water from the contact patch and generate grip on standing water. Intermediate tires work best on partially wet track, where sections are drying but rain is still present. Slick tires on a wet track will aquaplane, lose temperature, and offer almost no grip. The window in which intermediates perform best is often only a few minutes during a race."
+    },
+    {
+      "h2": "Track evolution during a wet race"
+    },
+    {
+      "h3": "Early rain: heavy downpour phase"
+    },
+    {
+      "p": "When rain starts or intensifies, standing water pools quickly in certain parts of the track. Corners with poor drainage, like long sweepers or low-point sections of a circuit, become aquaplaning hazards. The apex is often the wettest part of a turn because water flows downhill and collects there. Drivers who try to maintain dry-weather lines will lose the front or spin. Early-race rain demands patience, a wider line, and reduced throttle aggression."
+    },
+    {
+      "h3": "Mid-race: racing line advantage"
+    },
+    {
+      "p": "After 20-40 minutes of continuous running, the racing line begins to dry. Thousands of tire passes have worked the asphalt, breaking up water and generating heat. This is when the fastest drivers can begin to run closer to the traditional racing line and build pace. The gap between the racing line and the marbles widens dramatically during this phase. A driver who stayed smooth early is now faster than one who tries to suddenly attack."
+    },
+    {
+      "h3": "Late race: mixed conditions"
+    },
+    {
+      "p": "As the racing line dries further, it becomes fast enough for intermediate tires or even soft compound slicks. Meanwhile, the marbles and outside of corners remain soaked. A driver running slicks in heavy wet patches will aquaplane, but a driver on wets staying on the marbles will lose time to someone on intermediates threading through the dry racing line. This is when setup becomes critical and pit strategy determines the win."
+    },
+    {
+      "h2": "Tire pressure and setup adjustments for rain"
+    },
+    {
+      "p": "Wet tires require different pressures than slicks. High pressure in wet tires reduces the contact patch and can cause aquaplaning on standing water. Lower tire pressure increases deformation, allowing the rubber to clear water more effectively. However, too low and the tire overheats, tears, or degrades rapidly. A common baseline for full wets is 5-10% lower than slick pressures, but this varies by car and track."
+    },
+    {
+      "list": [
+        "Front wing angle: increase downforce for wet conditions to improve rotation and trail-braking stability",
+        "Brake bias: shift forward 1-3% because wet tires respond differently to braking force than slicks, and locking the rear becomes more likely",
+        "Anti-roll bars: softer settings reduce jarring on water and help the tire work in its sweet spot, but too soft introduces understeer",
+        "Differential: increase power diff slightly to help exit traction from water, where wheelspin is harder to control",
+        "Ride height: raise slightly to reduce splashing and avoid standing water catching the floor"
+      ]
+    },
+    {
+      "tip": "Do not chase dry-weather baseline setups in the rain. Even small increases in wing angle and decreases in stiffness unlock lap time faster than chasing tire pressures. Adjust pressures once the baseline setup feels planted.",
+      "tipLabel": "Setup first, pressures second"
+    },
+    {
+      "h2": "Common rain driving mistakes"
+    },
+    {
+      "olist": [
+        "Running the dry-weather line early in rain. This guarantees a spin or aquaplane. Run wider, smoother, and accept 5-10 seconds per lap until the track evolves.",
+        "Braking too late into wet corners. Wet tires lock easier than slicks, and locking destroys the contact patch. Brake earlier and lighter, then focus on a smooth throttle application.",
+        "Switching tire compound too early. Many drivers pit for intermediates or slicks as soon as one corner dries. The track is not ready. Patience saves a pit stop and time."
+      ]
+    },
+    {
+      "h2": "Reading the weather forecast and pit strategy"
+    },
+    {
+      "p": "The session info panel in iRacing displays cloud cover, wind, and precipitation intensity. Light rain is gentler and may not soak the entire track. Heavy rain creates standing water and forces everyone to run a narrow wet line. Very heavy rain can even lead to yellow flags or red flags on certain circuits if visibility or water pooling becomes dangerous."
+    },
+    {
+      "p": "Strategy in endurance rain races hinges on when to pit. Pit too early and you waste fuel or tire life sitting stationary while the track improves. Pit too late and you miss the intermediate window, running slicks on a track still too wet or wets on a drying line. Watch the gap between first and third place. If it widens during your stint, the track is still improving and you should stay out. If it stays tight, conditions are stable and pit stops are trading positions, not gaining them."
+    },
+    {
+      "tip": "Use the delta bar during rain to stay locked into the race pace. Wet conditions reward consistency and smooth inputs over aggression. If your delta stays within one second of the leader, you are racing well.",
+      "tipLabel": "Delta bar discipline"
+    },
+    {
+      "h2": "Practice in wet sessions before racing"
+    },
+    {
+      "p": "Rain races are unforgiving if you have not felt how a car behaves on a wet track. Spend at least 30 minutes in a wet practice session on the race track before entering an official race. Find where water pools, discover how your car's setup feels in the rain, and practice smooth braking and throttle application. This time is worth more than 10 qualifying laps on a dry track when conditions turn wet on race day."
+    },
+    {
+      "p": "Many drivers also benefit from running <a href=\"best-sim-racing-wheels-iracing.html\">a wheelbase with strong force feedback</a>, which communicates aquaplaning and loss of grip earlier than weaker hardware. The MOZA R9 at ~9 N·m communicates water disturbance well, giving the driver tactile warning before a lock-up or spin. With any wheel, increase your FFB gain by 5-10% in the rain to feel the asphalt through feedback, but stay below the point where oscillation becomes noise."
+    },
+    {
+      "h2": "Weather persistence across sessions"
+    },
+    {
+      "p": "In multiclass or endurance races, rain persistence settings determine whether the weather evolves naturally or stays static. Dynamic weather changes conditions over time, rewarding drivers who adapt setup and strategy throughout the race. Static rain keeps conditions constant, simplifying pit strategy but reducing the complexity of wet racing. Check the session details before the race to know what to expect."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What tire compound should I use when it starts raining?",
+      "a": "If rain is expected or begins during a session, start on full wet tires. They are designed to clear water and perform best on standing water. As the racing line dries over 30-45 minutes, intermediate tires become faster. Only switch to slicks when the racing line is visibly dry and rain has stopped; a damp line will cause aquaplaning with slicks."
+    },
+    {
+      "q": "Why does the racing line dry faster than the rest of the track?",
+      "a": "Thousands of tire passes generate friction and heat, breaking up standing water and drying the asphalt faster than areas without traffic. The marbles and outside of corners receive less heat and airflow, so water pools there longer. This creates a drying gradient that shifts throughout the race."
+    },
+    {
+      "q": "Should I run lower tire pressures in the rain?",
+      "a": "Yes, typically 5-10% lower than your slick pressures. Lower pressure increases the tire's deformation and helps clear water from the contact patch. Too low and the tire overheats and tears; too high and you aquaplane. Adjust baseline setup and wing angle first, then fine-tune pressures once the chassis feels planted."
+    },
+    {
+      "q": "How do I know if conditions are ready for intermediates?",
+      "a": "Watch the gap to other drivers and your delta bar. If the racing line is visibly drier, lap times are starting to improve, and your delta bar shows other drivers pulling away on intermediates while you are on wets, conditions are ready. Usually this happens 30-50 minutes into a rain race, depending on track size and intensity."
+    }
+  ],
+  "gearKeys": [
+    "moza-r9",
+    "monitor-1440p-120"
+  ],
+  "published": "2026-11-30",
+  "dateLabel": "November 30, 2026"
+}

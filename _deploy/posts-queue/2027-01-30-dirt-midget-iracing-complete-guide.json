@@ -1,0 +1,168 @@
+{
+  "slug": "dirt-midget-iracing-complete-guide",
+  "tag": "Car Guide · Dirt Racing",
+  "author": "Carlos Martinez",
+  "readTime": "9 min read",
+  "title": "Dirt Midget in iRacing: Setup, Driving Lines, and Race Strategy",
+  "description": "Master the dirt midget with setup fundamentals, smooth inputs, and oval racecraft. Learn throttle control, tire management, and how to gain positions on dirt.",
+  "sections": [
+    {
+      "p": "The dirt midget in iRacing sits between the legend car and the late model in complexity and speed. It has real weight, real aerodynamics, and a margin for error that shrinks fast under braking or in traffic. Unlike asphalt ovals where you can carry a small mistake into the next corner, dirt punishes rushed inputs with a loose rear or a trip into the wall. The midget teaches you smooth hands, patience with the throttle, and how to read the track as the rubber lays down and the cushion moves."
+    },
+    {
+      "p": "A season in midgets builds racecraft faster than most single-seaters because every pass, every restart, and every pit stop matters on a short track. You'll race side-by-side more often than in higher classes, which means learning to defend without blocking and to attack without desperation. This guide covers the setup choices that matter, how to drive the midget smoothly on dirt, and the race strategy that wins heat races and features on small ovals."
+    },
+    {
+      "h2": "Setup foundations for dirt midget racing"
+    },
+    {
+      "p": "Start with the iRacing baseline setup for your track. Most dirt midget setups fall into a narrow band because the car itself is so light and responsive that large changes break more than they fix. The baseline is usually faster than a driver's intuition would guess."
+    },
+    {
+      "list": [
+        "<strong>Spring rates:</strong> Stay close to the base. Softer springs help on rough tracks and when the track gets slick late in a race. Stiffer springs suit a tacky surface or when you want more turn-in bite.",
+        "<strong>Wedge (cross-weight):</strong> A small wedge increase (1 to 2 turns) helps with entry if the car feels loose, but too much wedge kills rear grip on corner exit.",
+        "<strong>Tire pressure:</strong> Lower pressure (around 11 to 12 psi depending on track) gives more grip and compliance on rough surfaces. Higher pressure (12.5 to 13 psi) sharpens turn-in and helps when the track is smooth.",
+        "<strong>Gear ratio:</strong> Pick a gear that keeps you in the middle of the rpm range on the longest straight. Too short and you're fuel-limited and rev-limited. Too long and you lack acceleration off turn 4.",
+        "<strong>Front and rear anti-roll bars:</strong> Light, smooth tracks run stiffer bars for responsiveness. Rough, slick tracks benefit from softer bars to absorb bumps and allow both wheels to stay planted."
+      ]
+    },
+    {
+      "tip": "The midget is so sensitive to brake bias that a single percentage point changes how the car rotates under braking. Set brake bias and then leave it alone for a full practice session. Only adjust if the car is consistently loose or tight under braking in one specific corner.",
+      "tipLabel": "Brake bias patience"
+    },
+    {
+      "h2": "Smooth inputs and throttle feel on dirt"
+    },
+    {
+      "p": "Dirt demands gentler inputs than asphalt. The rear tires grip less predictably, and the transition from grip to slide happens faster. Steering, brake, and throttle changes must be deliberate and gradual, especially as the track gets slicker over a long heat race."
+    },
+    {
+      "list": [
+        "<strong>Steering:</strong> Turn in with the steering wheel halfway by mid-corner, not all at once at the entry. Hold that mid-corner angle through the apex, then slowly unwind as you apply throttle. Fast steering inputs trigger a loose rear.",
+        "<strong>Braking:</strong> Build brake pressure smoothly over half a second rather than stabbing it. The midget has light brakes and will stop hard if you're abrupt, but that harsh deceleration unsettles the rear and wastes time.",
+        "<strong>Throttle modulation:</strong> At corner exit, roll throttle in stages. Apply half throttle first to establish traction, then feed in the remaining throttle as the car rotates under you. This is where the midget separates smooth drivers from jerky ones.",
+        "<strong>Momentum focus:</strong> Carry speed through the middle of the corner at the cost of a later apex. Corner speed matters more on dirt than absolute track width because a wide exit gives you a longer straightaway exit and better acceleration to the next corner."
+      ]
+    },
+    {
+      "p": "Dirt midget drivers spend half their practice session just turning smoothly at 70% pace. At 70%, the car is predictable and the grip feels stable. Once you can run 10 laps in a row without the rear stepping sideways, you can add pace by being smoother, not by being bolder."
+    },
+    {
+      "h2": "Track reading and line adjustment through a race"
+    },
+    {
+      "p": "Unlike a fixed asphalt surface, dirt changes throughout a race. The cushion (the buildup of loose material at the high side of the track) moves inward as more cars run the high line. The bottom of the track gets greasy as the rubber lays down. A line that works for lap 2 may be slow on lap 15."
+    },
+    {
+      "olist": [
+        "In the first lap or two, run the line fastest in practice. Time is worth more than experimental moves.",
+        "By lap 5 or 6, notice if the inside line or the high line is making passes. That is where grip is freshest.",
+        "In a 20-lap heat race, the groove often shifts halfway through. The cushion climbs as more cars move up. If you feel the car getting loose on the high side, drop lower and trust the grip you built in practice.",
+        "In the feature, track conditions are almost new, but the race length means you must manage tires. Run the groove that is safest for lap 1 through lap 50, not the groove that is fastest for one lap."
+      ]
+    },
+    {
+      "tip": "Take note of where fast drivers are running and where they lose time in traffic. A line that is fast on the bottom alone may fall apart when you catch lapped traffic. The best drivers run a line that stays fast both clear and in a train.",
+      "tipLabel": "Traffic line planning"
+    },
+    {
+      "h2": "Passing and defending on the midget"
+    },
+    {
+      "p": "Dirt racing close quarters teaches racecraft because there is nowhere to hide. A pass that works on the bottom of turn 1 may leave you vulnerable to a counter-pass on the high side of turn 2. Defending and attacking are symmetrical skills."
+    },
+    {
+      "list": [
+        "<strong>Passing on the bottom:</strong> Set up your dive down low two corners before the passing zone. Brake late and deep into turn 4 or turn 1, then get the nose in front before the apex. Finish the pass on the exit by outaccelerating and holding the bottom.",
+        "<strong>Passing on the high side:</strong> Run the high line through turn 3, stay off the throttle momentarily to let the other car commit to the bottom line, then trail-brake into the apex a car width up. Use the cushion grip to hold the line.",
+        "<strong>Defending the inside:</strong> When a car is diving inside, run a defensive line by carrying more mid-corner speed than usual. This makes the inside line less effective and forces the passer to make a perfect move.",
+        "<strong>Defending the high side:</strong> Hold the top line and do not drift down. A common mistake is backing up and giving the spot away. The passer must execute the pass on the cushion, which means you stay ahead if you do not flinch.",
+        "<strong>Blocking and clean racing:</strong> Do not block; that draws a penalty and ruins your race. Instead, run the racing line and make the other driver earn the position."
+      ]
+    },
+    {
+      "p": "Heat race strategy differs from feature strategy. In a heat, a point or two separates third place from fifth place, so a pass worth five-lap glory is worth the risk. In a 50-lap feature, one pass in lap 15 costs fuel and tires. Know the race format and adjust your aggression."
+    },
+    {
+      "h2": "Setup tweaks for different track types"
+    },
+    {
+      "p": "Dirt midget racing spans many ovals: quarter-mile tracks, half-mile, and even some three-eighth-mile venues. Each type rewards different setup priorities. A quarter-mile is tight, technical, and bumpy. A half-mile is fast, smooth, and demands aerodynamic balance. The baseline handles both, but minor tweaks yield easy lap time."
+    },
+    {
+      "list": [
+        "<strong>Quarter-mile tracks (Eden Hill, Lernerville, Kokomo):</strong> Run softer springs for comfort over bumps, slightly lower tire pressure for more compliance, and lighter anti-roll bars. Turn-in sharpness matters less than chassis balance over rough terrain.",
+        "<strong>Half-mile tracks (Berlin, Eldora):</strong> Use stiffer springs and higher tire pressure for stability at speed. A larger wedge increase helps maintain balance through long-radius corners. Aerodynamics matter more, so an extra turn or two of drag wing can help you stay hitched through turn 3 and turn 4.",
+        "<strong>Rubber-down vs. slick surface:</strong> Fresh, slick track demands softer setup and aggressive throttle management. Well-rubbed track late in the night tolerates stiffer springs and bolder driving. Adjust brake bias down by one or two points on a rubber-down surface because the rear has more grip."
+      ]
+    },
+    {
+      "h2": "Common midget mistakes and how to fix them"
+    },
+    {
+      "list": [
+        "<strong>Loose in exit:</strong> You are over-driving the entry or over-thinking the mid-corner angle. Slow the steering wheel input and hold less angle through the apex. Roll throttle in smaller steps.",
+        "<strong>Loose in entry:</strong> You are braking too late or too hard, or you are turning in too abruptly. Build brake pressure earlier and more gradually. Turn the wheel over a longer distance (half a second instead of quarter-second).",
+        "<strong>Tight (won't turn):</strong> Lower tire pressure by 0.3 to 0.5 psi, reduce front anti-roll bar stiffness, or increase wedge slightly. Also check if you are under-steering because of a driving error. A common cause is steering input that is too slow; this feels like tightness but it is a pedal technique issue.",
+        "<strong>Fuel consumption on longer races:</strong> Short-shifting (lifting off throttle sooner and running higher rpm in the next gear) saves fuel but loses pace on dirt because midgets lose traction if rpm drops. Run full throttle and manage by coasting into corners and running the high line, which is slower but fuel-efficient.",
+        "<strong>Tire wear in feature races:</strong> Dirt tires do not wear like asphalt; they last almost the entire race if you do not destroy them in an incident. If tires feel dead by lap 30, you are running too aggressive a driving style. Smooth out your inputs and trust that the grip will return once the track slicks up."
+      ]
+    },
+    {
+      "h2": "Race strategy across a full night"
+    },
+    {
+      "p": "A typical dirt midget night includes one or two heat races and a feature. The goal is consistent points, not one wild pass. Early qualification and a heat win put you on the inside of the front row for the feature, which is worth more than any single-pass in the feature itself."
+    },
+    {
+      "olist": [
+        "Run your best pace in qualifying. One car-length matters for feature starting position.",
+        "In the heat race, stay safe and run near the front. If a pass costs you a spin, you lose heat points and risk feature damage. Play position, not desperation.",
+        "Save tires in the heat for the feature. The feature is 50 or 100 laps; the heat is 15 or 20. Do not use your tires up.",
+        "In the feature, run your line through laps 1 to 15 and soak in the track. By lap 20, you will know where passing works and where the cushion is safest.",
+        "In the final 10 laps, make your move. If you are running fourth, hunt third place. If you are running second, go for the lead only if you have pace advantage or fuel advantage."
+      ]
+    },
+    {
+      "tip": "Many drivers lose races because they panic late. If you are down five points in the final five laps, stay smooth and finish. Chasing a last-lap pass will spin you into the wall and cost you the race and the season points. Next heat is next week.",
+      "tipLabel": "Late-race composure"
+    },
+    {
+      "h2": "Using practice sessions to build confidence"
+    },
+    {
+      "p": "Practice time before a race night is sparse. Make every lap count by focusing on one task per session. First session, nail down your line. Second session, dial in throttle modulation. Third session, work on passing and defending. This pyramid approach means you arrive at the heat confident in multiple areas."
+    },
+    {
+      "p": "Record your fastest lap and your best wheel-cam video. After the race, review the video at half-speed to see where your steering input is too abrupt or where your throttle roll-in is hesitant. Visual feedback is faster than intuitive adjustment. If you have a <a href=\"best-sim-racing-wheels-iracing.html\">direct drive wheelbase like the MOZA R9</a>, you can feel steering lag or over-correction in real-time, which trains your hands faster than a belt-drive wheel."
+    },
+    {
+      "p": "The dirt midget is a bridge class: too simple for veterans, too complex for rookies. That narrow band is where racecraft lives. Smooth hands, smart strategy, and clean passes win races. Spend a full season in the midget and you will carry those skills into legends, late models, and stock cars."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between dirt midget and legend car racing in iRacing?",
+      "a": "The legend car is simpler, lighter, and slower. It teaches racing lines and basic oval racecraft. The dirt midget is heavier, has more downforce and engine power, and punishes sloppy inputs harder. The midget is closer to real oval racing in terms of feel and strategy. If you can run clean in a midget, you can transfer those skills to late models and stock cars."
+    },
+    {
+      "q": "Should I run high line or low line in a dirt midget?",
+      "a": "Start low in practice and in the first few laps of a race. The low line is usually fastest and most forgiving for learning. As the race progresses and the track changes, the high line often becomes competitive if the cushion is good. Best drivers run both lines and pick based on where grip is freshest on that night. Watch replay of faster drivers to see which line they favor when the race tightens."
+    },
+    {
+      "q": "Why does my midget feel loose in one part of the track but tight in another?",
+      "a": "Loose in entry usually means braking too hard, turning in too abruptly, or running too much brake bias (too much front brake). Loose in exit means over-driving mid-corner angle or rolling throttle in too aggressive a step. Tight (won't turn) usually means low tire pressure, stiff springs, or not enough wedge. Run one small change at a time (0.5 psi tire pressure, one anti-roll bar notch, one wedge turn) and do three laps to feel the effect."
+    },
+    {
+      "q": "How much fuel does a dirt midget use in a 50-lap feature?",
+      "a": "A typical dirt midget burns through a full tank (20 to 25 gallons depending on track size and driving style) over a 50-lap feature. At a quarter-mile, 50 laps is roughly 12 to 15 minutes, so you use more fuel per lap than you might expect. Run full throttle when it matters and coast or lift early when you are in a safe position. Do not short-shift to save fuel on dirt; the grip loss costs more time than fuel savings."
+    }
+  ],
+  "gearKeys": [
+    "moza-r9",
+    "monitor-1440p-120"
+  ],
+  "published": "2026-11-30",
+  "dateLabel": "November 30, 2026"
+}

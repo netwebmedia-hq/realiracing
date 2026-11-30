@@ -1,0 +1,155 @@
+{
+  "slug": "iracing-graphics-settings-frame-rate-visibility",
+  "tag": "iRacing Tips · Performance",
+  "author": "Carlos Martinez",
+  "readTime": "9 min read",
+  "title": "iRacing graphics settings for higher FPS without losing track visibility",
+  "description": "Optimize iRacing's graphics pipeline to hold 120+ FPS while keeping the detail you need to brake late and read apexes.",
+  "sections": [
+    {
+      "p": "Frame rate is the foundation of responsive steering input in iRacing. A direct drive wheelbase like the MOZA R9 transmits the road surface and lock-up feedback in real time, but that signal arrives in discrete packets every frame. Drop to 80 FPS and your input lag climbs noticeably. Push to 144 FPS and micro-corrections feel instant."
+    },
+    {
+      "p": "The trap is that many drivers assume visibility requires ultra settings across the board. It does not. The human eye perceives braking zones, apex references and rival cars through a small set of rendering choices. The rest is wasted GPU cycles that eat frame rate for no lap-time gain."
+    },
+    {
+      "h2": "Start with resolution and monitor refresh rate"
+    },
+    {
+      "p": "Your monitor is your bottleneck. A 1440p 120 Hz display can display only 120 unique frames per second, so rendering 240 FPS on that screen is invisible overhead. Lock your target to slightly above your monitor's refresh rate (e.g. 130 FPS on a 120 Hz panel) using v-sync or frame rate cap in the iRacing graphics menu. That prevents tearing and frame pacing stutter."
+    },
+    {
+      "p": "Resolution scales GPU load quadratically. 1080p renders 56% fewer pixels than 1440p. If you are CPU limited (GPU usage under 95% at target frame rate), resolution change won't help. If you are GPU limited, dropping from 1440p to 1080p gains roughly 70% more frame rate, but costs depth perception on distant brake boards and apex markers. A middle ground is 1200p (found in custom resolution) or simply accepting 1440p at a lower refresh cap."
+    },
+    {
+      "h2": "Shadow quality: the highest-impact single setting"
+    },
+    {
+      "p": "Shadow resolution and draw distance are the dominant GPU cost in iRacing. Ultra shadow quality renders a separate high-res shadow map for every car and object on track, updated every frame. Medium or low shadows use a smaller map and update less often. The visual difference on a single monitor, especially at race distance, is subtle."
+    },
+    {
+      "list": [
+        "Ultra: each object casts a detailed shadow, highest GPU cost (~20-30% of frame time on modern cards at 1440p)",
+        "High: shadows are detailed but update at 2-4 frame intervals, noticeable but rare performance cost",
+        "Medium: shadow map is smaller and updates every few frames, minimal visual loss at race speed",
+        "Low: shadows are baked or very simple, used for backup visibility only, nearly free on GPU"
+      ]
+    },
+    {
+      "p": "Start at Medium. Medium shadows still show you curb definition, track surface variation and car position relative to the racing line. You lose the subtle penumbra (soft shadow edges) and far-distance shadow softness. For lap time, this matters zero. For visibility of the racing line and braking zone depth, it matters slightly, but the frame rate gain often justifies it."
+    },
+    {
+      "h2": "Object detail and draw distance"
+    },
+    {
+      "p": "Object detail controls the geometric complexity of cars, fences, grandstands and scenery. High detail renders every bolt on a car; low detail uses simplified meshes. The human eye recognizes a car's position and size in the frame instantly, regardless of bolt detail."
+    },
+    {
+      "p": "Drop object detail to High or Medium. This reduces vertex and polygon draw calls by 30-40%. On most GPU setups, this is a free 10-15 FPS without touching what you need to see: the car's size, position and approximate shape."
+    },
+    {
+      "p": "Object draw distance is separate: it sets how far away scenery and marshalling objects appear. Set it to Medium or one notch below High. Far-away grandstands and trees are invisible at 400 meters anyway, and culling them early saves GPU cycles."
+    },
+    {
+      "tip": "Turn off or minimize dynamic blur and motion blur. Both reduce perceived sharpness of braking markers and apex references without improving frame rate. They cost frame time for no lap-time gain.",
+      "tipLabel": "Visual clarity over effects"
+    },
+    {
+      "h2": "Reflections and advanced effects"
+    },
+    {
+      "p": "Reflections in puddles, car paint and curbing use screen-space reflection (SSR) or cube map techniques. These reflect the camera view onto surfaces. High reflection quality renders the full scene twice per frame into a texture, then applies it to reflective surfaces. This can halve your frame rate alone."
+    },
+    {
+      "list": [
+        "High / Ultra reflections: full scene rendered to reflection buffer, smooth and detailed",
+        "Medium: reduced resolution buffer or fewer updates per frame, smooth but slightly blurry",
+        "Low: cube map reflections only (distant environment), sharp and instant, negligible GPU cost"
+      ]
+    },
+    {
+      "p": "Set reflections to Medium or Low. You will not brake any later because the puddle reflects the apex. What you need is the apex itself, which is a painted curb. That is visible at any reflection setting."
+    },
+    {
+      "p": "Ambient occlusion (AO) darkens crevices and corners for depth. High AO is subtle and costs ~5-8 FPS. Turn it off. Low AO is free and the lap time difference is unmeasurable. Post-process anti-aliasing (FXAA) is also nearly free and helps jagged edges at distance; leave it on."
+    },
+    {
+      "h2": "Weather and particle effects"
+    },
+    {
+      "p": "Rain, snow and dust particles are expensive when detailed. High settings render hundreds of particles per frame. Low settings reduce count and LOD (level of detail). In rain or snow, visibility is already compromised by weather, so particle count has minimal impact on your ability to see the track."
+    },
+    {
+      "p": "Set weather particles to Medium or Low. The rain will still obscure the track realistically. You will still see brake lights and apex references. You gain 5-10 FPS for no loss in race-critical information."
+    },
+    {
+      "h2": "Anti-aliasing and texture filtering"
+    },
+    {
+      "p": "Anti-aliasing (AA) smooths jagged edges at screen edges and distant geometry. iRacing supports MSAA (multisample AA) at 2x, 4x and 8x. Higher MSAA is more expensive but smoother. At 1440p, the pixel density is high enough that 2x or 4x MSAA is visually sufficient. 8x MSAA costs ~15% more frame rate for marginal visual gain."
+    },
+    {
+      "p": "Use 4x MSAA. This balances visual clarity on distant brake boards and far-side curbing against frame rate cost. If you need every frame, drop to 2x."
+    },
+    {
+      "p": "Anisotropic texture filtering (AF) sharpens far textures when viewed at an angle (e.g. track surface ahead of you). Set it to 16x. It costs almost nothing on modern GPUs and significantly improves visibility of texture detail on the racing surface at distance."
+    },
+    {
+      "h2": "Example settings for target frame rates"
+    },
+    {
+      "p": "These are starting points for a modern GPU like the RTX 5060 Ti at 1440p on a 120 Hz monitor. Adjust shadow quality and object detail based on actual frame rate in the benchmark lap."
+    },
+    {
+      "olist": [
+        "Target 120 FPS: Resolution 1440p, Shadows Medium, Object Detail Medium, Reflections Low, AO Off, Weather Particles Medium, MSAA 4x, AF 16x, v-sync on (cap 125 FPS)",
+        "Target 144 FPS: Resolution 1440p, Shadows Low, Object Detail Medium, Reflections Low, AO Off, Weather Particles Low, MSAA 2x, AF 16x, frame rate cap 150 FPS",
+        "Target 100 FPS (high detail preference): Resolution 1440p, Shadows High, Object Detail High, Reflections Medium, AO On (Low), Weather Particles Medium, MSAA 4x, AF 16x, v-sync on (cap 105 FPS)"
+      ]
+    },
+    {
+      "h2": "Testing and iteration"
+    },
+    {
+      "p": "Use iRacing's graphics benchmark (press Ctrl+Alt+Shift+F in the main menu) to test a lap at your target track with current settings. The benchmark records minimum, average and maximum frame rate over a replay playback. Run the same replay twice with different settings to compare directly."
+    },
+    {
+      "p": "For racing, stability matters more than peak FPS. A locked 120 FPS feels smoother and more responsive than 100-150 FPS that varies by 30 FPS between corners. If your average FPS dips 5-10 FPS below target during heavy grid traffic, dial back one more notch (e.g. Shadows from Medium to Low) rather than chase a higher cap."
+    },
+    {
+      "p": "Also test with AI or in a practice session, not just the benchmark. The benchmark uses a replay, which does not load physics, telemetry or input buffering in real time. A practice lap loads everything and may frame time slightly different. Run a few hotlaps and confirm target frame rate holds under real load, then lock those settings and do not chase marginal gains."
+    },
+    {
+      "tip": "Consistency beats FPS number. A locked 100 FPS feels more responsive than 120-150 FPS with variance. Set a cap 10 FPS above your target refresh rate and test with AI or other drivers to confirm it holds under load.",
+      "tipLabel": "Prioritize stability"
+    },
+    {
+      "p": "Once frame rate is stable, your steering input feels instant and you can trust late braking and apex references without second-guessing the visual delay. That is when you can focus entirely on race craft and setup. The best graphics setting is the one you stop thinking about mid-corner."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does high resolution matter more than frame rate?",
+      "a": "No. Frame rate (input lag and smoothness) matters more than raw resolution for lap time. A 1080p 144 FPS setup is faster to drive than a 1440p 60 FPS setup. Resolution helps with distant visibility of brake boards and apex markers, but once you are above 1200p, further gains are marginal. Aim for your monitor's refresh rate first, then dial resolution up if you have GPU headroom."
+    },
+    {
+      "q": "Should I enable ray tracing or DLSS in iRacing?",
+      "a": "iRacing does not currently support ray tracing or DLSS natively. Those features are not available in the graphics menu. Focus instead on the settings covered here: shadows, reflections, object detail and anti-aliasing. These give you the best control over frame rate and visibility trade-offs."
+    },
+    {
+      "q": "Why do my shadows flicker or pop at high speeds?",
+      "a": "Shadow maps have a fixed resolution and update interval. At Medium or High settings, the shadow map updates every 2-4 frames to save GPU cost. High speeds can cause visible popping when you move out of the previous shadow map's coverage. Lower shadow quality (Medium or Low) uses a smaller but more frequently updated map, reducing flicker. You can also lower your speed or brake earlier if flickering is distracting."
+    },
+    {
+      "q": "Is 120 FPS enough, or should I target 144 or higher?",
+      "a": "120 FPS matches a common monitor refresh rate (120 Hz) and is a solid target for direct drive wheels. The improvement from 120 to 144 FPS is noticeable but small. If your monitor is 120 Hz, targeting 120-125 FPS locks frame rate to refresh and eliminates tearing. If your monitor is 144 Hz or higher, targeting 144-150 FPS makes sense. The key is matching your display's refresh rate and locking it with v-sync or a frame rate cap."
+    }
+  ],
+  "gearKeys": [
+    "moza-r9",
+    "monitor-1440p-120",
+    "gpu-rtx-5060-ti"
+  ],
+  "published": "2026-11-30",
+  "dateLabel": "November 30, 2026"
+}

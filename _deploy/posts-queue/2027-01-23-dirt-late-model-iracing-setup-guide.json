@@ -1,0 +1,152 @@
+{
+  "slug": "dirt-late-model-iracing-setup-guide",
+  "tag": "Car Guide · Oval Racing",
+  "author": "Carlos Martinez",
+  "readTime": "9 min read",
+  "title": "Dirt Late Model iRacing Guide: Setup, Racecraft, and Lines",
+  "description": "Master dirt late model racing in iRacing with fundamentals on suspension geometry, tire temperature management, and racing dirty ovals cleanly.",
+  "sections": [
+    {
+      "p": "Dirt late model racing sits between pure physics and pure aggression. The car is loose, the track surface changes every lap, and the racing line is negotiable. Unlike road courses where precision matters most, and unlike stock cars where aerodynamic push dominates, a dirt late model rewards drivers who read grip and adjust their inputs moment to moment. iRacing's dirt late model physics are detailed enough that small setup changes create immediate feel differences, and that sensitivity either frustrates new drivers or teaches them faster than any other discipline."
+    },
+    {
+      "p": "This guide covers the essentials: how to set up a dirt late model so it feels planted without feeling stuck, how to manage tire temperature on a track that gets faster and looser as it races, and how to find lines that work when the groove shifts under you."
+    },
+    {
+      "h2": "Suspension geometry and stagger for dirt"
+    },
+    {
+      "p": "A dirt late model's suspension is stiffer and more adjustable than a road car. Spring rates, anti-roll bars, and bumpstops all require tuning for the specific track and conditions you're racing. Start with the baseline setup for your track, then adjust from there."
+    },
+    {
+      "p": "Front spring rates typically range from 1200 to 2000 lbs per inch. If the car is loose in turns and won't hold the bottom line, raise the front spring rate. If the front digs in and prevents rotation, lower it. Rear spring rates sit higher, often 2500 to 4000 lbs per inch, because the rear carries more weight and needs compliance to maintain traction out of corners. Front and rear springs work together. A car that's loose front and rear might need a stiffer front, not a softer rear."
+    },
+    {
+      "p": "Stagger, the difference between left-side and right-side tire diameters, is unique to oval racing. A typical stagger setup uses a larger tire on the right rear and right front to help the car turn. Too much stagger makes the car unstable on straights. Too little stagger makes it loose in the corners. Start with a baseline stagger and change it in small increments, perhaps 1/16 inch at a time, until the car feels balanced through the entire lap."
+    },
+    {
+      "list": [
+        "Front anti-roll bar: controls how much the car rolls in turns. Stiffer settings reduce roll and tighten the car; looser settings allow more movement and reduce understeer but increase looseness.",
+        "Rear anti-roll bar: often stiffer than the front on dirt to prevent rear squat and unpredictable slides. Adjust carefully because rear ARB changes affect exit traction and mid-turn stability differently.",
+        "Bumpstops: prevent suspension bottoming and act as a secondary spring. Softer bumpstops allow more compliance when the track gets rough; stiffer bumpstops prevent bottoming but increase harshness.",
+        "Ride height: too low increases drag and can cause the car to bottom out on rough sections; too high makes the car bounce and lose traction. Aim for the middle of the range unless the track is unusually rough."
+      ]
+    },
+    {
+      "h2": "Tire pressure and temperature management"
+    },
+    {
+      "p": "Dirt late models run bias-ply tires, and tire pressure is one of the fastest setup changes. Lower pressure improves grip but increases heat and can cause chunking if the pressure drops too far. Higher pressure reduces rolling resistance but can make the car feel disconnected and can cause the car to slide on loose surfaces."
+    },
+    {
+      "p": "A starting point for tire pressure is 25 to 28 psi hot. Run several laps to get the tires up to temperature, then check pressure in each tire. Left and right sides should be similar on a road course, but on a dirt oval they often differ because the right side carries more load. After a practice session, let the tires cool for a few minutes, then check cold pressure. The difference between cold and hot tells you how much heat the tires are building. If hot pressure is 5 psi or more above cold, the tires are overheating. Lower tire pressure or soften the suspension to reduce load on the tires."
+    },
+    {
+      "p": "Tire temperature is harder to monitor in iRacing than pressure, but you can estimate it from the telemetry. A tire that's cold will be loose and require a smooth throttle. A tire that's too hot will slide even on entry. The goal is to keep all four tires in a narrow band of temperature, usually 90 to 110 degrees Celsius for dirt compounds."
+    },
+    {
+      "tip": "Check tire pressure after every long practice session. Tire pressure changes of just 1 psi can swing the car from planted to loose. Always let tires cool before recording cold pressure figures.",
+      "tipLabel": "Tire pressure discipline"
+    },
+    {
+      "h2": "Setup order: what to change first"
+    },
+    {
+      "p": "When a car feels wrong, most drivers reach for every adjustment at once. That approach wastes time. Work through suspension changes in a priority order."
+    },
+    {
+      "olist": [
+        "Tire pressure: adjust by 1 psi at a time and test for 3-4 laps. Pressure changes have immediate effects.",
+        "Front spring rate: if the car is loose in entry and mid-turn, raise the front spring. If the front is pushing (understeer), lower it.",
+        "Rear spring rate: if the car remains loose after adjusting the front, stiffen the rear. If the car is tight and won't rotate, soften the rear.",
+        "Front anti-roll bar: a medium-stiffness setting is usually a good starting point. Adjust only after springs are in the ballpark.",
+        "Rear anti-roll bar: usually 2 to 3 times stiffer than the front. Keep it stiff to maintain rear stability and exit traction.",
+        "Bumpstops: adjust only if the track is rough or the car bottoms out consistently."
+      ]
+    },
+    {
+      "p": "Change one thing per session. Write down the lap time, then adjust the next parameter. This discipline avoids compound confusion where multiple changes mask which adjustment actually helped."
+    },
+    {
+      "h2": "Finding your line on a changing track"
+    },
+    {
+      "p": "Dirt tracks change dramatically as the race progresses. Early laps have grip on the bottom groove. By the midpoint of a race, the rubber has built up and the racing line moves higher. Late in the race, the high line might be fastest, or the slick bottom line might have broken up and require a different approach. The best drivers adapt their line within a single race, often lap by lap."
+    },
+    {
+      "p": "In practice and qualifying, run the low line and find where the car loses traction. That's your baseline. Then try the middle lane and the high line, noting where each feels comfortable. Most drivers have a favorite line, but the fastest line changes with track temperature and rubber condition. A common mistake is committing to a single line during a race when the track evolution demands a mid-race adjustment."
+    },
+    {
+      "list": [
+        "Smooth inputs matter more on dirt than on asphalt. A hard steering correction unsettles the car instantly. Plan your turns ahead and roll into the wheel gradually.",
+        "Entry speed is secondary to mid-turn grip. Brake late only if you can roll speed through the middle. Many dirt drivers brake early and use the whole corner for acceleration.",
+        "The throttle is a steering tool. If the car is loose, reduce throttle percent slightly. If the car is tight, an earlier or harder throttle application can free it up.",
+        "Banking is usually low on dirt ovals, so grip is fragile. Avoid sudden weight transfers. Keep the car balanced and under control."
+      ]
+    },
+    {
+      "h2": "Racecraft and clean racing on dirt"
+    },
+    {
+      "p": "Dirt late model racing is contact-heavy. Fenders touch, and the aggressor often comes out ahead. iRacing's safety rating penalizes collisions equally, so clean racecraft requires discipline. Know the difference between a racing bump and a dirty move."
+    },
+    {
+      "p": "A racing bump is a touch to the rear quarter panel to help you gain exit traction or to signal your intent to pass. Ramming a competitor into the wall is a dirty move. In practice, stay off the radio and focus on smooth passes. If a driver is faster, let them through early. If you're faster, pass cleanly on the inside or outside depending on the turn. Many dirt races are decided in the last five laps, so patience pays."
+    },
+    {
+      "p": "When you're being lapped, let the leader through cleanly. Move to the outside and hold your line. The leader will appreciate it, and you'll stay in contention. Blocking a faster car is not only unsporting, it's often slower because you'll eventually get passed anyway and lose momentum."
+    },
+    {
+      "tip": "Record your replays and watch the moments when your lap times dropped. Usually it's not a single corner but a sequence: entry slip leads to mid-turn looseness leads to a poor exit. Fix the entry, and the exit often improves by itself.",
+      "tipLabel": "Replay analysis for dirt"
+    },
+    {
+      "h2": "Common setup mistakes to avoid"
+    },
+    {
+      "p": "New dirt drivers often over-stiffen the suspension, hoping to cure looseness. The result is a harsh, unpredictable car that bottoms out and snaps loose. Start with softer springs and gradually increase stiffness. A car that's slightly loose is faster than a car that's numb and unresponsive."
+    },
+    {
+      "p": "Another mistake is running the same tire pressure for every track and condition. Tire pressure must match the track surface and temperature. A slick clay surface with low grip needs higher pressure to prevent overheating. A rough, bumpy track needs lower pressure for compliance. Adjust every session."
+    },
+    {
+      "p": "Many drivers also ignore anti-roll bars and focus only on springs. Anti-roll bars control how the chassis loads during turns and have huge effects on how predictable the car feels. A proper balance of springs and anti-roll bars creates a car that rotates smoothly and maintains traction. Experiment with both."
+    },
+    {
+      "h2": "Practice session structure"
+    },
+    {
+      "p": "A focused 45-minute practice session beats aimless lapping. Divide your time into segments. Spend the first 15 minutes getting the car warmed up and baseline settled. For the next 20 minutes, make one or two deliberate setup changes and test them thoroughly. Use the final 10 minutes to simulate race conditions: attempt a qualifying lap, then run a short race stint to see how the setup holds up under fuel load and traffic."
+    },
+    {
+      "p": "Record telemetry and replay. iRacing's replay system shows input traces (steering, throttle, brake) overlaid on your onboard view. Watch a good lap and a bad lap side-by-side. Usually you'll see the difference is not the setup but the line, the braking point, or the throttle application. Focus on the fastest drivers in your series and study how they carry speed off-throttle while you're still braking."
+    },
+    {
+      "p": "Dirt late model racing rewards patience, smooth inputs, and constant attention to how the track evolves. Start with a solid baseline setup, adjust methodically, and practice consistency before chasing one-lap speed. The best drivers in iRacing are often not the fastest in qualifying but the ones who adapt their line and pressure throughout a race and manage tire temperature. That skill set comes from disciplined practice and clean racecraft."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What tire pressure should I start with on a dirt late model?",
+      "a": "A starting point is 25 to 28 psi hot (after driving). Check cold pressure after the session ends and the tires cool. The pressure rise from cold to hot should be 3 to 5 psi. If the car feels loose, lower pressure by 0.5 to 1 psi and test for several laps. If the car is tight, raise pressure slightly. Tire pressure is the fastest setup adjustment and changes feel immediately."
+    },
+    {
+      "q": "How do I know if the car is loose or tight?",
+      "a": "A loose car has the rear sliding out in turns, especially on entry and mid-turn. The car rotates quickly but can be hard to control. A tight car pushes in turns, resisting the steering input, and requires more steering angle to turn. Most dirt drivers prefer a car that's slightly loose because it rotates and allows throttle input to steer mid-turn. If the car is loose, raise front spring rate or stiffen the front anti-roll bar. If it's tight, lower front spring rate or soften the front anti-roll bar."
+    },
+    {
+      "q": "Should I run the same setup on different dirt tracks?",
+      "a": "No. Different dirt surfaces have different grip levels and roughness. A slick clay track needs stiffer springs and higher tire pressure because grip is consistent and you want to avoid overheating. A rough, bumpy track needs softer springs and lower tire pressure to absorb impacts and maintain traction. Always run practice laps on the specific track in the specific conditions and adjust from a baseline setup for that track. iRacing provides baseline setups; start there and modify, not from a setup you used elsewhere."
+    },
+    {
+      "q": "What is stagger and why does it matter?",
+      "a": "Stagger is the difference between the tire diameter on the left side and the right side of the car. A larger tire on the right rear (and sometimes right front) causes the car to turn more sharply because the outer wheel travels a longer path than the inner wheel. Too much stagger makes the car unstable on straights and unpredictable. Too little stagger makes the car loose and hard to steer. Typical stagger ranges are 0.5 to 1.5 inches. Start with a baseline and adjust in small increments (0.0625 inches at a time) until the car feels balanced."
+    }
+  ],
+  "gearKeys": [
+    "moza-r9",
+    "moza-sr-p"
+  ],
+  "published": "2026-11-30",
+  "dateLabel": "November 30, 2026"
+}

@@ -1,0 +1,146 @@
+{
+  "slug": "sk-modified-iracing-complete-guide",
+  "tag": "Car Guide · Oval Racing",
+  "author": "Carlos Martinez",
+  "readTime": "9 min read",
+  "title": "SK Modified iRacing guide: setup, racecraft, and dirty air",
+  "description": "Learn SK Modified setup, drafting lines, and how to race clean in tight oval traffic on iRacing.",
+  "sections": [
+    {
+      "p": "The SK Modified is one of iRacing's most rewarding oval cars. It is not forgiving, it rewards precision, and it teaches you how to handle heavy traffic in a way that few other series do. Unlike stock cars with power steering and built-in stability, the SK sits on a knife's edge: too much brake input and you lock the rears; too aggressive on the throttle mid-turn and the front washes out. Add twenty other drivers trying to hold the same line through turn three, and you understand why SK racing produces some of the cleanest, most tactical racing on the service."
+    },
+    {
+      "h2": "What you need to know about SK Modified physics"
+    },
+    {
+      "p": "The SK Modified is a lightweight, naturally-aspirated short-track racer built for tracks between half a mile and one mile. It has no power steering assist, real-world manual transmission behaviors, and a suspension that is far more sensitive to brake and throttle inputs than most sim racing drivers expect. The car will punish over-driving the brakes or trail-braking too deep into a corner."
+    },
+    {
+      "p": "Fuel consumption is significant over a race distance. A 40-lap feature will require discipline on the throttle and careful line choice through fuel-saving zones. Tire degradation is gradual but real: you will not suddenly lose grip, but after 20 hard laps, the tires will start to drop. This is by design. The SK teaches you to manage resources and think three laps ahead."
+    },
+    {
+      "list": [
+        "No power steering means steering inputs must be smooth and deliberate. Jerky or aggressive inputs destabilize the rear.",
+        "Brake balance is critical. Too much rear brake and the car locks and spins. Too much front brake and you push the nose into the wall.",
+        "The manual transmission means you will be downshifting on entry and upshifting on exit. Learn the rhythm early.",
+        "Fuel consumption dictates pit strategy. Plan your stop time and fuel load before the race, then execute.",
+        "Tire wear is progressive, not cliff-like. Adapt your line and brake points as the tires wear across a stint."
+      ]
+    },
+    {
+      "h2": "Baseline setup and adjustments"
+    },
+    {
+      "p": "Start with the iRacing baseline setup for your track. It is designed for mid-pack pace and will not spin you out the first time you apply throttle. From there, most adjustments flow from understanding how the car communicates through the wheel. A loose car (rear sliding out) needs less rear anti-roll bar or more front. A tight car (front pushing) needs more rear downforce or softer front springs. These are qualitative changes; you are searching for the balance point, not a magic number."
+    },
+    {
+      "h3": "Common starting points"
+    },
+    {
+      "list": [
+        "Brake bias sits around 55-60% front. Start at 57% and move 1% at a time if you are locking the rears or pushing the nose.",
+        "Fuel load is a team decision. Qualifying trim often uses low fuel for one-lap pace. Race trim adds 20-30 gallons depending on track position and pit strategy.",
+        "Anti-roll bars: front is stiffer than rear on most tracks. This prevents the car from going loose on exit. If you are loose in the middle of the turn, increase front bar stiffness.",
+        "Ride height is usually set to avoid bottoming on bumps. Lower ride height gains downforce but increases risk of contact with the track."
+      ]
+    },
+    {
+      "tip": "The SK is sensitive to small changes. Move one setting by one unit, run three laps, and assess. Big jumps (5+ units) will mask other problems and waste valuable practice time.",
+      "tipLabel": "Setup discipline"
+    },
+    {
+      "h2": "Racecraft: lines, braking points, and traffic management"
+    },
+    {
+      "p": "SK racing is won on lines and throttle control, not on outright speed. The car has limited horsepower compared to late models or stock cars, so efficiency through corners matters as much as raw pace. Carry mid-corner speed, run a smooth exit, and you will be faster and more consistent than a driver who over-brakes and forces a late apex recovery."
+    },
+    {
+      "h3": "Entry and braking"
+    },
+    {
+      "p": "Brake early and trail-brake gently into the corner. The SK's light weight means it stops quickly, but it is easy to overdo it. The goal is to slow the car enough to roll speed through the apex, then accelerate out. If you are braking hard and deep, you are slowing too much. Smooth, medium braking inputs allow you to stay on the throttle longer on exit and gain time on drivers who brake hard and climb out of the corner."
+    },
+    {
+      "h3": "Apex speed and mid-corner control"
+    },
+    {
+      "p": "Many SK drivers aim to carry the highest apex speed at the cost of an early turn-in. This is a trap. A slightly later turn-in with controlled mid-corner speed allows you to accelerate harder on exit without washing the front or pushing wide. The exit is where lap time lives: a 0.1-second gain on exit translates to 0.2 seconds gained on the next straight because you have more speed down the track."
+    },
+    {
+      "h3": "Lapped traffic and dirty air"
+    },
+    {
+      "p": "SK races at tracks like Martinsville, Myrtle Beach, and South Boston have passing zones that are narrow and require patience. When you close on a lapped car, do not assume you can out-brake them into a turn. Instead, set up your move on a straightaway or a turn where the layout allows a clean pass. Use the slipstream on the straight, but do not dive to the inside of a corner where both of you have no grip."
+    },
+    {
+      "p": "Dirty air behind a leading car is real and significant in the SK. You will lose downforce and stability, especially through turns. Plan your pass for a section of track where you have clean air and a clear line. If a faster car is running you down from behind, hold your line and do not flinch. Erratic defending costs more time than a clean pass."
+    },
+    {
+      "tip": "On restarts, the SK takes time to build grip. The first lap after a caution is slippery. Do not expect track position to change much until three to five laps after the green flag.",
+      "tipLabel": "Restart strategy"
+    },
+    {
+      "h2": "Pit strategy and fuel management"
+    },
+    {
+      "p": "Unlike road racing, SK oval strategy is simple but unforgiving. You pick your fuel load before the race, calculate how many laps it will last, and decide when to pit. A common mistake is loading too much fuel to avoid a stop, then finishing two seconds slower because the car is heavy and slow. A lighter fuel load and an earlier stop often yield a faster overall time."
+    },
+    {
+      "olist": [
+        "Calculate fuel consumption: run a few laps in practice at race pace, check your fuel telemetry, and divide distance by fuel used. This tells you how many miles per gallon your fuel load will deliver.",
+        "Determine pit windows: if you have 40 laps and your fuel runs out in 20, your stops should be around lap 18-20 to avoid running out or pitting too early.",
+        "Account for cautions: extra laps from yellow flags will increase fuel consumption. Load a small buffer (1-2 gallons) to cover this uncertainty.",
+        "Plan your fuel load for practice, qualifying, and the race separately. Qualifying is one lap. The race is the distance. Do not use qualifying fuel figures to calculate race strategy."
+      ]
+    },
+    {
+      "h2": "Common mistakes and how to fix them"
+    },
+    {
+      "list": [
+        "Over-braking in qualifying: one lap is about confidence and smooth inputs. Push hard, trust the grip, and brake later on the approach to the corner, not mid-corner.",
+        "Locking the rear under braking: this is almost always too much brake balance in the rear. Drop rear brake 1-2% and trust the front to do the work.",
+        "Spinning on exit: the SK will spin if you jab the throttle. Roll on the throttle smoothly, build engine load gradually, and let the tires grip incrementally.",
+        "Tight handling in traffic: when dirty air pushes you tight and you push the nose, resist the urge to brake. Instead, ease the throttle and let the car settle. Many spin-outs come from over-correcting a tight condition.",
+        "Running out of fuel: load more fuel for the first race in a series until you have accurate consumption data. It is better to run heavy for one race than to coast to a stop three laps from the finish."
+      ]
+    },
+    {
+      "h2": "Improving your SK skills across a season"
+    },
+    {
+      "p": "The SK rewards repetition and patience. A new season brings different tracks, but the driving principles stay constant: smooth steering, controlled braking, and efficient lines. Spend your first three races focused on finishing, learning the car at each new track, and building a database of fuel consumption figures. By race four, you will be confident enough to race for position cleanly."
+    },
+    {
+      "p": "Use telemetry to compare your line to faster drivers in the series. The delta bar in replay mode shows you where you lose time. Almost always, it is on exit acceleration or on the entry where you over-brake and kill mid-corner speed. Set a goal to improve one corner per race, and your lap time will drop steadily. For more context on how to use replay tools effectively, check out how to <a href=\"how-to-review-iracing-replays-to-find-lap-time.html\">review iRacing replays to find lap time</a>."
+    },
+    {
+      "p": "SK racing is clean racing by design. The car punishes aggression and rewards precision. When you feel yourself getting frustrated, slow down, focus on smooth inputs, and trust that pace will follow. That mindset will carry you through every oval series on iRacing."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between SK Modified and Late Model in iRacing?",
+      "a": "The SK Modified is lighter, has no power steering, and requires more finesse. The Late Model has power steering, more power, and is more forgiving on inputs. SK racing teaches you precision and discipline; Late Model racing lets you drive with more aggression. Both are valuable, but the SK is harder to learn."
+    },
+    {
+      "q": "How do I know if my SK is loose or tight?",
+      "a": "Loose means the rear is sliding or on the verge of sliding, especially on exit. Tight means the front is pushing and you feel understeer through the apex. If you are loose, increase front anti-roll bar or decrease rear. If you are tight, do the opposite. Feel the car through the wheel and steer it toward balance."
+    },
+    {
+      "q": "What is the best fuel strategy for a 40-lap SK race?",
+      "a": "Run a practice stint at race pace to get fuel consumption data. Most drivers run 25-30 gallons for a 40-lap race, which means pitting around lap 18-22. Lighter fuel and an earlier stop is often faster than heavy fuel and running long. Test both strategies in practice."
+    },
+    {
+      "q": "How do I pass cleanly in SK racing without getting wrecked?",
+      "a": "Set up your pass on a straight or on a turn where the leading car has limited vision of you. Use the slipstream to close the gap, then move to the inside or outside early enough that the leading driver can see you and has time to react. Never dive to the inside of a turn where both cars have no grip. Patience on the approach pays dividends."
+    }
+  ],
+  "gearKeys": [
+    "moza-r9",
+    "moza-sr-p",
+    "monitor-1440p-120"
+  ],
+  "published": "2026-11-30",
+  "dateLabel": "November 30, 2026"
+}

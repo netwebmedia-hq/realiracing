@@ -1,0 +1,130 @@
+{
+  "slug": "iracing-pit-service-options-checkboxes-explained",
+  "tag": "iRacing Tips · Strategy",
+  "author": "Carlos Martinez",
+  "readTime": "9 min read",
+  "title": "iRacing pit service options: what each checkbox actually does",
+  "description": "Understand every pit box setting in iRacing: fuel, tires, repairs, and wedge adjustments. Know exactly what happens when you check each box.",
+  "sections": [
+    {
+      "p": "Every pit stop in iRacing starts with a simple question: which services do you want? The pit box menu presents checkboxes for fuel, tires, repairs, and wedge adjustments, but their behavior and consequences are not always obvious. Some boxes trigger mandatory actions. Others are optional. Some slow your stop more than you'd expect. Understanding what each checkbox does, and what happens when you combine them, is the difference between a 15-second stop and a 45-second disaster."
+    },
+    {
+      "p": "The pit box interface is designed around one rule: the sim enforces what your car needs, and you decide what else to add. If your tires are worn, damaged, or if fuel runs dry mid-stint, you will pit whether you planned to or not. But you have full control over the discretionary items. Knowing what ticks fast, what ticks slow, and what combinations are dangerous can save you a race."
+    },
+    {
+      "h2": "Fuel: the essential decision"
+    },
+    {
+      "p": "Fuel is the first choice most drivers face. In iRacing, you can pit with or without taking fuel. If you check the fuel box, the crew will add whatever amount you specify in the fuel amount field. If you don't check it, the stop time is reduced, but only if you have enough fuel to finish the stint."
+    },
+    {
+      "p": "The fuel stop time scales with quantity. A one-gallon splash-and-go takes ~2-3 seconds of pit time. A full tank takes much longer, often 20-30 seconds depending on the series. Some cars fuel slowly by design, matching real-world pit speeds. Others fuel at arcade speeds. The fuel pump rate is baked into each car class, so there is no universal number."
+    },
+    {
+      "p": "If you uncheck fuel but arrive at the pits on empty, iRacing forces a fuel stop anyway. The same applies to damage: unchecking repairs does not prevent you from pitting if critical damage accumulates. The sim will not let you leave the box in an unsafe state."
+    },
+    {
+      "h2": "Tires: wear, damage, and mandatory changes"
+    },
+    {
+      "p": "The tire checkbox controls whether fresh tires are mounted. This is where confusion starts. iRacing distinguishes between tire wear and tire damage. Worn tires slow lap time but are still safe. Damaged tires (cuts, blistering, flat-spots from locking or sliding) trigger a mandatory pit stop. You cannot ignore tire damage."
+    },
+    {
+      "p": "If you check the tire box, four fresh tires are installed. The stop time depends on the series. Single-seaters and sports cars often pit faster than stock cars. A tire change typically takes 8-15 seconds in top series, though some cars are slower. If you uncheck the tire box and your tires are only worn (not damaged), you will leave on the same rubber."
+    },
+    {
+      "p": "Damage complicates this. Drive over a curb, lock up exiting turn 1, or scrape a wall, and your tires will show cuts or flat-spots. The pit menu will flag this, and you will not be allowed to leave without fresh tires. Some drivers use this mechanic tactically: they pit early to prevent catastrophic damage later in the race, knowing a tire-only stop costs less time than a full service."
+    },
+    {
+      "h2": "Repairs: body damage and engine wear"
+    },
+    {
+      "p": "The repairs checkbox covers front wing, rear wing, suspension, and bodywork damage. iRacing models cumulative wear on these components. Light contact does not demand a stop. Significant damage (a smashed rear wing, a bent front end) makes the car slower and unstable. Unchecking repairs does not force a stop if damage is present, but the performance loss compounds."
+    },
+    {
+      "p": "Unlike tire damage, which iRacing forces you to address immediately, body and suspension damage can accumulate across multiple laps. Many drivers choose to run damaged until the damage is severe or until they are already pitting for another reason (fuel or tires). A repair-only stop adds 15-30 seconds depending on what needs fixing. Combining repairs with a tire change often adds less total time than pitting twice."
+    },
+    {
+      "list": [
+        "Light wing damage: minimal performance cost, may ignore for one more lap",
+        "Suspension damage (bent arm, broken link): significant handling loss, repair soon if planning to race for position",
+        "Engine damage: extremely rare in road racing, common in heavy contact or crash damage in oval racing"
+      ]
+    },
+    {
+      "h2": "Wedge and air pressure adjustments"
+    },
+    {
+      "p": "The wedge box and air pressure box are live adjustments made in the pits without changing tires. Wedge (also called anti-roll bar or ARB adjustment in some series) alters the balance between left and right sides of the car. Air pressure (tire pressure) is changed on the existing tires."
+    },
+    {
+      "p": "These are strategy tools. If the track is becoming slippery or if understeer develops mid-race, a wedge tweak can restore balance without replacing tires. The adjustment takes only 2-3 seconds. Air pressure changes are equally fast. Neither triggers a mandatory service if damage is absent. Use these when you need to adjust for track temperature changes or traffic conditions but want to stay on old tires for tire-strategy reasons."
+    },
+    {
+      "tip": "Wedge and air pressure changes are ignored if you also check the tire box. Fresh tires arrive with factory settings, so any in-pit adjustment gets overwritten. Plan your stops accordingly: tweak the setup on the existing tires, then pit for fresh rubber later.",
+      "tipLabel": "Tire changes reset setup"
+    },
+    {
+      "h2": "Combining services and pit time mathematics"
+    },
+    {
+      "p": "Pit time is not additive. The stop does not take 10 seconds for fuel plus 12 seconds for tires plus 5 seconds for wedge. iRacing runs services in parallel where possible. All four services can be performed simultaneously, but each has a base time, and the total stop time is the longest single service, plus small overlaps."
+    },
+    {
+      "p": "A fuel-only stop might take 25 seconds. A tire-only stop might take 12 seconds. A fuel-plus-tire stop does not take 37 seconds. It takes roughly 28-32 seconds because the crew fuels while changing tires. This is why full-service stops (fuel, tires, repairs, and setup) are often competitive compared to multiple single-service stops. If you need three separate stops across a stint, you lose more total time than one longer stop combining everything."
+    },
+    {
+      "h2": "The strategy angle: when to pit and what to pack"
+    },
+    {
+      "p": "Race strategy hinges on the pit menu. In a fuel-mileage race, checking fuel early and running lean later can save a stop. In a tire-degradation series, pitting early for fresh rubber before damage occurs gives an undercut advantage. In an endurance race, bundling repairs with a regular fuel-and-tire stop prevents penalty laps."
+    },
+    {
+      "p": "The checkbox grid is not a limitation. It is your toolkit. Learning exactly what each service costs in time, and how they overlap, transforms pit planning from guesswork into precision. <a href=\"pit-stop-strategy-undercut-overcut-track-position.html\">Plan your stops around track position and fuel window</a>, then use the pit menu to execute."
+    },
+    {
+      "h2": "Common pit mistakes and how to avoid them"
+    },
+    {
+      "list": [
+        "Unchecking fuel by accident when you are on empty: the sim forces a stop anyway, costing surprise time. Double-check your pit settings before entering the box.",
+        "Unchecking tires when damage is present: you will not be allowed to leave. If the pit menu shows damage in the tire section, you must check the tire box or accept a pit limiter violation.",
+        "Pitting for wedge or air pressure only when tire damage is developing: by the time you leave, the damage forces a second stop within laps. Combine the services.",
+        "Forgetting that fresh tires reset wedge and air pressure settings: adjust setup before pitting for tires if you want those changes to persist."
+      ]
+    },
+    {
+      "h2": "Practice and consistency"
+    },
+    {
+      "p": "The pit box menu is consistent across road-racing series, though oval racing and dirt racing have different rules (tire changes in some oval series require a full stop, for example). Spend a few laps in practice establishing your pit strategy: how many stints do you need, when will tire wear force a stop, what fuel load do you want to carry."
+    },
+    {
+      "p": "Create a mental checklist before each pit entry. Know what services you want before you cross the pit entry line. Hesitation in the pit box costs time. iRacing penalizes pit speeding violations heavily, so precision and planning matter more than rushing."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "If I uncheck the fuel box, will I pit anyway if I run out of fuel?",
+      "a": "Yes. iRacing forces a mandatory fuel stop if you enter the pits on empty. You cannot leave the pit box without fuel. The same applies to tire damage and critical engine damage. Unchecking a service box only works when the car is in a safe, raceable state."
+    },
+    {
+      "q": "Does a tire change also replace damaged suspension or bent front wings?",
+      "a": "No. Tire damage and body damage are separate. A tire change only replaces the four wheels. If your front wing is bent or suspension is damaged, you must check the repairs box to fix it. You can have damaged wings and healthy tires, or vice versa."
+    },
+    {
+      "q": "How long does it take to refuel compared to changing tires?",
+      "a": "Fuel time scales with volume. A small splash-and-go (1-5 gallons) takes 2-5 seconds. A full tank takes 20-30 seconds depending on the car. A tire change is typically 8-15 seconds. The two run in parallel during a combined stop, so the total time is roughly the longer of the two, not their sum."
+    },
+    {
+      "q": "Can I make wedge and air pressure adjustments without changing tires?",
+      "a": "Yes. Check the wedge and/or air pressure boxes, leave the tire box unchecked, and the crew will adjust without mounting fresh tires. These adjustments take 2-3 seconds each. If you then check the tire box, fresh tires reset those adjustments to factory specs, so plan your stop strategy accordingly."
+    }
+  ],
+  "gearKeys": [
+    "moza-r9"
+  ],
+  "published": "2026-11-30",
+  "dateLabel": "November 30, 2026"
+}
