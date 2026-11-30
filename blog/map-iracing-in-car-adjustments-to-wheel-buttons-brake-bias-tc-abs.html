@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iRacing In-Car Adjustments on Wheel Buttons: Bias, TC, ABS</title>
+  <meta name="description" content="How I bind brake bias, traction control and ABS to wheel buttons in iRacing so the layout stays the same in every car and my hands never leave the rim." />
+  <link rel="canonical" href="https://realiracing.com/blog/map-iracing-in-car-adjustments-to-wheel-buttons-brake-bias-tc-abs.html" />
+  <meta property="og:title" content="iRacing In-Car Adjustments on Wheel Buttons: Bias, TC, ABS" />
+  <meta property="og:description" content="How I bind brake bias, traction control and ABS to wheel buttons in iRacing so the layout stays the same in every car and my hands never leave the rim." />
+  <meta property="og:url" content="https://realiracing.com/blog/map-iracing-in-car-adjustments-to-wheel-buttons-brake-bias-tc-abs.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://realiracing.com/assets/photos/pedals-cover.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="563" />
+  <meta property="og:image:alt" content="Cover art: a rising series of bars" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://realiracing.com/assets/photos/pedals-cover.jpg" />
+  <link rel="stylesheet" href="blog.css?v=20261123" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "iRacing In-Car Adjustments on Wheel Buttons: Bias, TC, ABS",
+    "description": "How I bind brake bias, traction control and ABS to wheel buttons in iRacing so the layout stays the same in every car and my hands never leave the rim.",
+    "author": { "@type": "Person", "@id": "https://realiracing.com/#carlos", "name": "Carlos Martinez", "url": "https://realiracing.com/", "sameAs": ["https://www.youtube.com/@realtape","https://www.instagram.com/realiracing"] },
+    "publisher": { "@type": "Organization", "name": "RealIRacing", "url": "https://realiracing.com" },
+    "mainEntityOfPage": "https://realiracing.com/blog/map-iracing-in-car-adjustments-to-wheel-buttons-brake-bias-tc-abs.html",
+    "image": "https://realiracing.com/assets/photos/pedals-cover.jpg",
+    "datePublished": "2026-11-29",
+    "dateModified": "2026-11-29"
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realiracing.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://realiracing.com/blog/"},{"@type":"ListItem","position":3,"name":"iRacing In-Car Adjustments on Wheel Buttons: Bias, TC, ABS","item":"https://realiracing.com/blog/map-iracing-in-car-adjustments-to-wheel-buttons-brake-bias-tc-abs.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ItemList","name":"The gear in this guide","itemListElement":[{"@type":"ListItem","position":1,"name":"MOZA R9 Direct Drive Wheelbase","description":"9 N·m direct drive — the base bolted to my rig right now","url":"https://realiracing.com/blog/map-iracing-in-car-adjustments-to-wheel-buttons-brake-bias-tc-abs.html#rir-gear"},{"@type":"ListItem","position":2,"name":"MOZA CRP2 Load Cell Pedals","description":"load-cell brake, managed in the same Pit House software","url":"https://realiracing.com/blog/map-iracing-in-car-adjustments-to-wheel-buttons-brake-bias-tc-abs.html#rir-gear"},{"@type":"ListItem","position":3,"name":"Sim Racing Cockpit / Wheel Stand","description":"a rigid mount matters more than the brand — flex kills FFB detail","url":"https://realiracing.com/blog/map-iracing-in-car-adjustments-to-wheel-buttons-brake-bias-tc-abs.html#rir-gear"}]}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where do I bind brake bias in iRacing?",
+      "acceptedAnswer": { "@type": "Answer", "text": "In Options, then Controls, while sitting in a car that supports it. Brake bias has an increment and a decrement binding; click each slot and press the wheel button you want to use." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do iRacing button bindings carry over between cars?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Some do and some are car-specific. Check your bindings in a test session in each car class you race, and keep the same function on the same button everywhere." }
+    },
+    {
+      "@type": "Question",
+      "name": "Should traction control go on a button or an encoder?",
+      "acceptedAnswer": { "@type": "Answer", "text": "An encoder works well for settings with many steps, because each click is one step. Buttons are better when you want to be sure you changed only one step, as with brake bias in a close battle." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I keep my bindings after an iRacing reinstall?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Copy your iRacing settings folder to a safe place once the bindings work, and restore it after the reinstall or update." }
+    }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">
+      <svg class="nav-logo-wheel" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#e8ff00" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#2a2d35" stroke-width="7"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#e8ff00" stroke-width="2" stroke-dasharray="14 56" stroke-dashoffset="-10"/>
+        <line x1="20" y1="20" x2="7" y2="24" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="33" y2="16" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="20" y2="34" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#e8ff00"/>
+      </svg>
+      <span>Real</span>IRacing
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#media">Media</a></li>
+      <li><a href="/#content">Content</a></li>
+      <li><a class="active" href="/blog/">Blog</a></li>
+      <li><a href="/packs/">Setup Packs</a></li>
+      <li><a href="/forum/">Forum</a></li>
+      <li><a href="/gear.html">My Rig</a></li>
+      <li><a href="/#platforms">Platforms</a></li>
+      <li><a class="nav-cta" href="https://www.youtube.com/@realtape" target="_blank">Subscribe</a></li>
+    </ul>
+  </nav>
+
+  <main class="article-wrap">
+    <p class="section-label">Setup Guide · Controls</p>
+    <h1>iRacing In-Car Adjustments on Wheel Buttons: Bias, TC, ABS</h1>
+    <div class="article-meta">
+      <span class="author"><a href="https://dongaston.com/" rel="noopener" style="color:inherit">Carlos Martinez</a></span>
+      <span class="dot">·</span>
+      <span>Updated November 29, 2026</span>
+      <span class="dot">·</span>
+      <span>7 min read</span>
+      <span class="dot">·</span>
+      <a class="meta-gear" href="#rir-gear">Gear picks ↓</a>
+    </div>
+
+        <figure class="article-photo">
+          <img src="/assets/photos/pedals-cover.jpg" width="1000" height="563" alt="Cover art: a rising series of bars" srcset="/assets/photos/pedals-cover-sm.jpg 560w, /assets/photos/pedals-cover.jpg 1000w" sizes="(max-width: 760px) 100vw, 712px" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption>Illustration: RealiRacing</figcaption>
+        </figure>
+
+    <div class="article-body">
+      <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Some links on this page may earn RealIRacing a commission at no extra cost to you. Gear I personally race on is called out as such; other picks are researched recommendations.</p>
+
+      
+
+      <p class="article-lead">The race where I stopped putting this off was a GT3 stint at night. The rear started stepping out on the exits as the tyres wore, and I knew one more click of traction control would calm it down. The problem was that TC was bound to nothing. To change it I had to open the black box with an F-key, find the line, and tap a key on the keyboard sitting on a shelf beside the rig, all while trying to keep the car on the road. I did it on a straight, lost focus, and missed my braking point at the next corner.</p>
+
+      <p>After that I sat down and mapped every in-car adjustment I actually use to buttons on the wheel. It took one evening. This is how I set it up on my rig, a <a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9</a> base with <a href="https://www.amazon.com/dp/B0DSHYFW1V?tag=realiracing-20" data-aff="moza-crp2" target="_blank" rel="sponsored noopener">CRP2</a> pedals in a fixed aluminium cockpit, and the layout rules that made it stick.</p>
+
+      <h2>What in-car adjustments are</h2>
+
+      <p>In-car adjustments are the settings you can change while driving, as opposed to the garage setup you lock in before the session. Which ones you get depends on the car. A modern GT3 usually gives you brake bias, traction control and ABS. A prototype adds more. An older or simpler car may give you brake bias and nothing else.</p>
+
+      <p>iRacing shows them in the black boxes, the in-car panels you open with the F-keys. I covered those panels in <a href="iracing-black-boxes-explained-relative-fuel-tires.html">iRacing black boxes explained</a>. Binding the adjustments means you can change them without opening any panel at all.</p>
+
+      <h2>Where the bindings live</h2>
+
+      <p>Open iRacing, go to Options, then Controls. The in-car adjustments are listed there with an increment and a decrement binding for each one: brake bias forward and back, traction control up and down, ABS up and down. Click a slot, press the button on your wheel, and it is bound.</p>
+
+      <p>Two things to know before you start. First, some bindings are shared across cars and some are car-specific, so a binding you set in one car may need to be checked in another. Second, you set these up from inside a session in that car, because the list only shows what the car you are sitting in supports. I open a test session in each car class I race and bind from there.</p>
+
+      <h2>My layout and why it is the same in every car</h2>
+
+      <p>The single rule that helped most was this: the same function goes on the same button in every car. If brake bias forward is the top-left thumb button in a GT3, it is the top-left thumb button in a prototype and in a GT4. Muscle memory does not care which car you are in, and in the middle of a stint you will not remember a different layout per car.</p>
+
+      <ul>
+        <li>Brake bias forward and back: the two buttons closest to my left thumb. It is the adjustment I touch most during a stint, so it gets the easiest reach.</li>
+        <li>Traction control up and down: on a rotary encoder if the wheel has one, otherwise the two buttons closest to my right thumb.</li>
+        <li>ABS up and down: a second pair of buttons, a little further from the thumbs, because I change it far less often.</li>
+        <li>Anything else the car offers: lower buttons, out of the way, so I cannot hit them by accident.</li>
+      </ul>
+
+      <p>Cars that do not have TC or ABS simply leave those buttons doing nothing, which is fine. The point is that a button never does something different from one car to the next.</p>
+
+      <div class="tip-box">
+        <span class="box-label">Small detail</span>
+        <p>Bind increment to the button that feels like up or forward and decrement to the one that feels like down or back. If your brain has to translate, you will press the wrong one under pressure.</p>
+      </div>
+
+      <h2>Encoders versus buttons</h2>
+
+      <p>If your wheel has rotary encoders, they are excellent for settings with many steps, like traction control on cars that have a wide range. One click of the encoder is one step, and you can feel each step without looking. Buttons are better for settings you change one step at a time and want to be sure you only changed once, like brake bias in a close battle.</p>
+
+      <p>I have tried brake bias on an encoder and found I sometimes turned it two clicks when I meant one. On buttons that does not happen to me. Your mileage will vary with the wheel; try both in practice before deciding.</p>
+
+      <h2>Check that it works before you race</h2>
+
+      <p>After binding, open a practice session and drive a few laps with the black box open. Press each button and watch the value change on screen. Make sure increment goes up and decrement goes down, and that nothing is bound twice. It is much better to find a mistake in practice than to discover in a race that the button you trust does nothing.</p>
+
+      <ul>
+        <li>Press each bound button and confirm the right value moves in the black box.</li>
+        <li>Check that no button triggers two actions at once.</li>
+        <li>Drive a full lap changing brake bias and confirm you can feel the difference into the heaviest braking zone.</li>
+        <li>Repeat in every car class you race.</li>
+      </ul>
+
+      <h2>Back up the controls once they are right</h2>
+
+      <p>An evening of binding is easy to lose to a reinstall or an update that resets settings. Once everything works, copy your iRacing settings folder somewhere safe. I explained which files and how in <a href="back-up-iracing-settings-before-update-reinstall-moza-r9.html">back up your iRacing settings before an update or reinstall</a>. On the MOZA side, wheel and base settings live in Pit House, and I keep one preset per car class, which I wrote about in <a href="moza-pit-house-presets-iracing-one-per-car-class.html">MOZA Pit House presets for iRacing</a>.</p>
+
+      <h2>When a button box makes sense</h2>
+
+      <p>If your wheel has few buttons, or you race cars with many adjustments, a button box mounted on the cockpit adds more inputs within reach. I would still keep the adjustments you use most on the wheel itself, because your hands are already there. The box is for the things you set once per stint. There is more on choosing one in the <a href="button-box-guide-sim-racing.html">button box guide</a>.</p>
+
+      <h2>How to use the adjustments once they are bound</h2>
+
+      <p>Having the buttons is half the job. The other half is knowing when to press them. My own habit is to change one thing at a time and give it a couple of corners before I judge it. If the rear is loose on exit as the tyres wear, one step more TC. If the car will not turn in under braking, a step of brake bias rearward. If the fronts lock in the heaviest braking zone, a step more ABS or a step of bias rearward, depending on the car.</p>
+
+      <p>I note what I changed and when on the out lap of the next stint, so I can start from there. Over a few races you learn the range where each car feels right, and the buttons stop being a novelty and become part of driving.</p>
+
+      
+      <div class="tip-box rir-pitstop-callout">
+        <span class="box-label">From the RealiRacing shop</span>
+        <p><strong>Before your next session, free up your rig.</strong> NWM PitStop is the clean-up + stream-priority script set we run before every session &mdash; our own product, not a third-party pick. <a href="/packs/nwm-pitstop.html?utm_source=realiracing&amp;utm_medium=blog_callout&amp;utm_campaign=pitstop&amp;utm_content=map-iracing-in-car-adjustments-to-wheel-buttons-brake-bias-tc-abs">See NWM PitStop &rarr;</a></p>
+      </div>
+
+      <div id="rir-gear"><div class="gear-box">
+        <span class="box-label">The gear in this guide</span>
+        <div class="table-scroll">
+          <table class="gear-table">
+            <thead><tr><th scope="col">Pick</th><th scope="col">Why it made the list</th><th scope="col">Tested?</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9 Direct Drive Wheelbase</a></th><td>9 N·m direct drive — the base bolted to my rig right now</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/dp/B0DSHYFW1V?tag=realiracing-20" data-aff="moza-crp2" target="_blank" rel="sponsored noopener">MOZA CRP2 Load Cell Pedals</a></th><td>load-cell brake, managed in the same Pit House software</td><td><span class="rig-badge rig-badge--rec">Researched pick</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=sim+racing+cockpit+stand&amp;tag=realiracing-20" data-aff="cockpit" target="_blank" rel="sponsored noopener">Sim Racing Cockpit / Wheel Stand</a></th><td>a rigid mount matters more than the brand — flex kills FFB detail</td><td><span class="rig-badge rig-badge--rec">Researched pick</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aff-note">As an Amazon Associate I earn from qualifying purchases. Some links are affiliate links — I may earn a commission at no cost to you.</p>
+      </div></div>
+
+      <div class="cta-box">
+        <h3>Watch it, don't just read about it</h3>
+        <p>I stream and upload iRacing races on my MOZA R9 rig — real laps, real force feedback, real mistakes. See the gear from this guide working before you spend a cent.</p>
+        <a class="btn-primary" href="https://www.youtube.com/@realtape" target="_blank">▶ Subscribe on YouTube</a>
+      </div>
+      <div class="cta-box rir-pack-cta">
+        <h3>Skip the trial and error</h3>
+        <p>The force-feedback, pedal and baseline settings I actually race, written up as setup packs for MOZA, iRacing, ACC and Le Mans Ultimate. The opening section of each pack is free to read.</p>
+        <a class="btn-primary" href="/packs/">See the setup packs &rarr;</a>
+      </div>
+      <div class="cta-box rir-join-box">
+        <h3>Free FFB tuning checklist</h3>
+        <p>The order I tune force feedback in, from rig to wheelbase software to iRacing, plus the clipping check. Enter your email and the checklist opens right here. No spam, unsubscribe anytime.</p>
+        <form class="rir-join" method="post" novalidate data-api="https://netwebmedia.com/api/public/forms/submit" data-form="hub-realiracing-ffb" data-source="blog-ffb-checklist" data-campaign="ffb-checklist" data-dl="/ffb-checklist.html" data-ok="You're in. Here's your checklist:" data-bad="Enter a valid email." data-err="Something went wrong. Please try again.">
+          <div class="jr"><input id="rir-join-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@email.com" aria-label="Email address"><button class="btn-primary" type="submit">Send me the checklist</button></div>
+          <input class="hp" type="text" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="jm" role="status" aria-live="polite"></p>
+          <p class="fine">See the <a href="/privacy.html">privacy notice</a>.</p>
+        </form>
+      </div>
+
+      <h2>FAQ</h2>
+
+      <div class="faq-item">
+        <h3>Where do I bind brake bias in iRacing?</h3>
+        <p>In Options, then Controls, while sitting in a car that supports it. Brake bias has an increment and a decrement binding; click each slot and press the wheel button you want to use.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Do iRacing button bindings carry over between cars?</h3>
+        <p>Some do and some are car-specific. Check your bindings in a test session in each car class you race, and keep the same function on the same button everywhere.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Should traction control go on a button or an encoder?</h3>
+        <p>An encoder works well for settings with many steps, because each click is one step. Buttons are better when you want to be sure you changed only one step, as with brake bias in a close battle.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How do I keep my bindings after an iRacing reinstall?</h3>
+        <p>Copy your iRacing settings folder to a safe place once the bindings work, and restore it after the reinstall or update.</p>
+      </div>
+    </div>
+  </main>
+
+  <div class="related">
+    <h2>Keep reading</h2>
+    <div class="related-grid">
+      <a class="related-card" href="moza-pit-house-presets-iracing-one-per-car-class.html"><span>Setup Guide</span>MOZA Pit House Presets for iRacing: One Per Car Class</a>
+      <a class="related-card" href="trading-paints-iracing-custom-liveries-setup-guide.html"><span>Setup Guide</span>Trading Paints for iRacing: Custom Liveries Setup, Files and Performance Cost</a>
+      <a class="related-card" href="sim-rig-cable-management-guide.html"><span>Setup Guide</span>Sim Rig Cable Management: A Practical Guide</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 RealIRacing · iRacing User: <strong>Carlos Martinez9</strong></p>
+    <p style="margin-top:6px;font-size:0.78rem;">
+      <a href="/">Home</a> · <a href="/blog/">Blog</a> ·
+      <a href="https://realiracing.com/go/" target="_blank">realiracing.com/go</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/contact.html">Contact</a>
+    </p>
+    <p class="dg-credit" style="margin-top:8px;font-size:0.78rem;text-align:center">A <a href="https://dongaston.com/" rel="noopener" style="color:inherit;text-decoration:underline">Don Gast&oacute;n</a> company</p>
+  <div class="nwm-credit" style="flex:1 1 100%;width:100%;box-sizing:border-box;margin-top:14px;padding-top:10px;border-top:1px solid rgba(128,128,128,.25);font-size:12px;line-height:1.6;text-align:center;opacity:1">Made by <a href="https://netwebmedia.com/?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;text-decoration:underline">NetWebMedia</a> · est. 2006 · <a class="nwm-credit-cta" href="https://netwebmedia.com/free-audit.html?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;font-weight:600;text-decoration:underline;white-space:nowrap">Want a site like this? Get a free audit →</a></div>
+  </footer>
+
+  <script src="/js/ga4.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/affiliates.js" defer></script>
+  <script src="/js/join.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (typeof renderGearBox === 'function') {
+        renderGearBox('rir-gear', ["moza-r9","moza-crp2","cockpit"], 'The gear in this guide');
+      }
+      if (window.RIR_AFF) { RIR_AFF.hydrateLinks(); }
+    });
+  </script>
+
+</body>
+</html>

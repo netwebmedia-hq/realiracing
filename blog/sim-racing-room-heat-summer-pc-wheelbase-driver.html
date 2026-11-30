@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keeping a Sim Rig Room Cool in Summer: PC, Base, Driver</title>
+  <meta name="description" content="How I keep my sim rig room cool through a La Serena summer: PC thermals, a warm MOZA R9 base and driver comfort, with a simple checklist before long sessions." />
+  <link rel="canonical" href="https://realiracing.com/blog/sim-racing-room-heat-summer-pc-wheelbase-driver.html" />
+  <meta property="og:title" content="Keeping a Sim Rig Room Cool in Summer: PC, Base, Driver" />
+  <meta property="og:description" content="How I keep my sim rig room cool through a La Serena summer: PC thermals, a warm MOZA R9 base and driver comfort, with a simple checklist before long sessions." />
+  <meta property="og:url" content="https://realiracing.com/blog/sim-racing-room-heat-summer-pc-wheelbase-driver.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://realiracing.com/assets/photos/rig-seat.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="750" />
+  <meta property="og:image:alt" content="A racing bucket seat and harness" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://realiracing.com/assets/photos/rig-seat.jpg" />
+  <link rel="stylesheet" href="blog.css?v=20261123" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Keeping a Sim Rig Room Cool in Summer: PC, Base, Driver",
+    "description": "How I keep my sim rig room cool through a La Serena summer: PC thermals, a warm MOZA R9 base and driver comfort, with a simple checklist before long sessions.",
+    "author": { "@type": "Person", "@id": "https://realiracing.com/#carlos", "name": "Carlos Martinez", "url": "https://realiracing.com/", "sameAs": ["https://www.youtube.com/@realtape","https://www.instagram.com/realiracing"] },
+    "publisher": { "@type": "Organization", "name": "RealIRacing", "url": "https://realiracing.com" },
+    "mainEntityOfPage": "https://realiracing.com/blog/sim-racing-room-heat-summer-pc-wheelbase-driver.html",
+    "image": "https://realiracing.com/assets/photos/rig-seat.jpg",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30"
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realiracing.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://realiracing.com/blog/"},{"@type":"ListItem","position":3,"name":"Keeping a Sim Rig Room Cool in Summer: PC, Base, Driver","item":"https://realiracing.com/blog/sim-racing-room-heat-summer-pc-wheelbase-driver.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ItemList","name":"The gear in this guide","itemListElement":[{"@type":"ListItem","position":1,"name":"MOZA R9 Direct Drive Wheelbase","description":"9 N·m direct drive — the base bolted to my rig right now","url":"https://realiracing.com/blog/sim-racing-room-heat-summer-pc-wheelbase-driver.html#rir-gear"},{"@type":"ListItem","position":2,"name":"NVIDIA GeForce RTX 5060 Ti (8 GB)","description":"renders iRacing and NVENC-encodes the stream on the same chip","url":"https://realiracing.com/blog/sim-racing-room-heat-summer-pc-wheelbase-driver.html#rir-gear"},{"@type":"ListItem","position":3,"name":"Sim Racing Cockpit / Wheel Stand","description":"a rigid mount matters more than the brand — flex kills FFB detail","url":"https://realiracing.com/blog/sim-racing-room-heat-summer-pc-wheelbase-driver.html#rir-gear"},{"@type":"ListItem","position":4,"name":"WHOOP 5.0 Band","description":"a WHOOP drives the live heart-rate overlay on my streams — mine is a 4.0, but 5.0 is what you can buy now","url":"https://realiracing.com/blog/sim-racing-room-heat-summer-pc-wheelbase-driver.html#rir-gear"}]}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does a hot room really lower my frame rate in iRacing?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It can. When a GPU or CPU gets hot, it may lower its own clock speeds to protect itself, which is called thermal throttling, and that can show up as a lower or uneven frame rate. Watch clocks and temperatures with a tool such as MSI Afterburner or HWiNFO during a long session to see whether it is happening on your machine." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a direct drive wheelbase overheat?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A direct drive base gets warm on long sessions with high force, and a hot room gives it less cool air to shed heat into. MOZA Pit House shows base temperature, and the base can protect itself when it is hot. If force feels different late in a session, check the temperature and give the base time to cool." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the cheapest way to cut PC heat while racing?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A frame-rate cap in iRacing. If the game renders more frames than your monitor can show, the GPU works harder with no visible benefit. A cap near what your display uses lowers GPU load, which lowers heat and fan noise." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I stop sweaty hands from affecting wheel feel?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Keep water close, wear breathable clothing, run a fan on yourself and consider thin racing gloves. Racing in the cooler hours of the day helps too, since damp hands change the grip you rely on for small corrections." }
+    }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">
+      <svg class="nav-logo-wheel" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#e8ff00" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#2a2d35" stroke-width="7"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#e8ff00" stroke-width="2" stroke-dasharray="14 56" stroke-dashoffset="-10"/>
+        <line x1="20" y1="20" x2="7" y2="24" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="33" y2="16" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="20" y2="34" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#e8ff00"/>
+      </svg>
+      <span>Real</span>IRacing
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#media">Media</a></li>
+      <li><a href="/#content">Content</a></li>
+      <li><a class="active" href="/blog/">Blog</a></li>
+      <li><a href="/packs/">Setup Packs</a></li>
+      <li><a href="/forum/">Forum</a></li>
+      <li><a href="/gear.html">My Rig</a></li>
+      <li><a href="/#platforms">Platforms</a></li>
+      <li><a class="nav-cta" href="https://www.youtube.com/@realtape" target="_blank">Subscribe</a></li>
+    </ul>
+  </nav>
+
+  <main class="article-wrap">
+    <p class="section-label">Comfort · Rig Setup</p>
+    <h1>Keeping a Sim Rig Room Cool in Summer: PC, Base, Driver</h1>
+    <div class="article-meta">
+      <span class="author"><a href="https://dongaston.com/" rel="noopener" style="color:inherit">Carlos Martinez</a></span>
+      <span class="dot">·</span>
+      <span>Updated November 30, 2026</span>
+      <span class="dot">·</span>
+      <span>8 min read</span>
+      <span class="dot">·</span>
+      <a class="meta-gear" href="#rir-gear">Gear picks ↓</a>
+    </div>
+
+        <figure class="article-photo">
+          <img src="/assets/photos/rig-seat.jpg" width="1000" height="750" alt="A racing bucket seat and harness" srcset="/assets/photos/rig-seat-sm.jpg 560w, /assets/photos/rig-seat.jpg 1000w" sizes="(max-width: 760px) 100vw, 712px" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption>Photo: <a href="https://www.flickr.com/photos/25632349@N04" target="_blank" rel="noopener nofollow">The Car Spy</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener nofollow">CC BY 2.0</a> · Source: <a href="https://commons.wikimedia.org/wiki/File:Bucket_seat_with_Schroth_six-point_harness_in_a_2010_Porsche_997_GT3_RS_3.8.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a></figcaption>
+        </figure>
+
+    <div class="article-body">
+      <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Some links on this page may earn RealIRacing a commission at no extra cost to you. Gear I personally race on is called out as such; other picks are researched recommendations.</p>
+
+      
+
+      <p class="article-lead">The first hot week of summer in La Serena caught me out. I sat down for a long iRacing session in the afternoon, the blinds half open, the PC under full load, and about an hour in the room felt like a small oven. My shirt was damp, my palms were slick on the wheel rim, and the frame rate had started to wobble in a way it never does in winter. Nothing was broken. The room had simply stored up heat from every device in it, me included.</p>
+
+      <p>December to February is summer here, and a sim rig is a good space heater whether you want one or not. This is how I think about the heat sources in my room, what I changed, and what I now check before a long session. My rig is a <a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9</a> direct drive base (~9 Nm) with <a href="https://www.amazon.com/dp/B0DSHYFW1V?tag=realiracing-20" data-aff="moza-crp2" target="_blank" rel="sponsored noopener">CRP2</a> load-cell pedals in a fixed aluminium-profile cockpit, a PC with an RTX-class GPU and a Ryzen CPU, and a 1440p monitor.</p>
+
+      <h2>Where the heat in a sim room comes from</h2>
+
+      <p>Four things warm the room, and they are not equal.</p>
+
+      <ol>
+        <li>The PC. The GPU under load is the biggest single source. A modern graphics card can draw a few hundred watts in a demanding session, and every watt ends up as heat in the room.</li>
+        <li>The monitor. It is a smaller source, but it sits right at face level and runs for the whole session.</li>
+        <li>The wheelbase. The motor and its power supply warm up during long sessions with high force, and the base sits a short distance from your hands and knees.</li>
+        <li>You. A person at rest gives off a surprising amount of heat, and a driver who is concentrating and gripping a wheel gives off more.</li>
+      </ol>
+
+      <p>Seeing the list this way changed what I tried first. I used to point a single fan at my face and call it done. Now I treat it as three separate jobs: keep the PC from throttling, keep the base from heating up, and keep my own body comfortable enough that my hands behave.</p>
+
+      <h2>The PC: throttling is the real cost of a hot room</h2>
+
+      <p>Heat does more than make the room unpleasant. When a GPU or CPU gets hot enough, it lowers its own clock speeds to protect itself, and that is called thermal throttling. In a sim, the result is a frame rate that sags or becomes uneven partway through a session, usually when the room has been warming for a while. If you have ever had a car feel smooth for twenty minutes and then slightly off, throttling is one thing worth ruling out.</p>
+
+      <p>I watch temperatures with MSI Afterburner and HWiNFO. Both can show GPU and CPU temperatures and clock speeds in an overlay or a sensor window while you drive. I do not memorise a magic number. I look at the trend. If clocks drop while temperatures climb during a session, the machine is telling me it is struggling. If you want to see how load and frame rate interact first, I explain that side in <a href="cpu-gpu-bottlenecks-iracing-performance.html">CPU and GPU bottlenecks in iRacing</a>.</p>
+
+      <h3>Airflow and dust</h3>
+
+      <ul>
+        <li>Keep the PC off carpet. Carpet fibres feed dust into the intake and block airflow under the case.</li>
+        <li>Leave a gap between the case and the wall. Exhaust fans need somewhere to push air, and a case pressed to a wall recirculates its own hot air.</li>
+        <li>Clean the dust filters. I check mine on a schedule through summer, because a clogged filter quietly raises temperatures over weeks.</li>
+      </ul>
+
+      <p>None of this costs much. I cannot promise a specific temperature drop for your build, because every case, cooler and room is different.</p>
+
+      <h3>Cap the frame rate</h3>
+
+      <p>The cheapest heat reduction I found is a frame-rate cap in iRacing. If the game renders far more frames than my monitor can show, the GPU works harder for no visible benefit. Setting a cap near what my display and my eyes use cuts GPU load, which cuts heat and fan noise at the same time. I now cap during summer and leave it uncapped only for testing. If you are weighing a bigger hardware change instead, my notes in the <a href="gpu-upgrade-guide-sim-racing-frame-rates.html">GPU upgrade guide for sim racing frame rates</a> cover when a new card is worth it.</p>
+
+      <div class="tip-box">
+        <span class="box-label">Quick check</span>
+        <p>Before a long session, open HWiNFO or Afterburner on a second screen or an overlay and glance at GPU temperature and clocks at the start, at the thirty minute mark, and near the end. Three glances are enough to see whether the room is slowly cooking the machine.</p>
+      </div>
+
+      <h2>The wheelbase: warm bases protect themselves</h2>
+
+      <p>A direct drive base is a motor, and motors make heat when they work hard. In my case the R9 gets warm on long sessions with strong force settings, especially in a hot room where it has less cool air to shed heat into. MOZA Pit House shows the temperature of the base, and the base is designed to protect itself when it gets too hot. I will not quote thresholds because I have not verified them for every firmware version, but the behaviour is worth knowing: if force suddenly softens or the wheel feels different late in a session, heat is one possible reason.</p>
+
+      <p>What I do about it is simple.</p>
+
+      <ul>
+        <li>Give the base breathing room. I keep the area around the base clear of towels, jackets and cables piled against it. If your cables are a tangle near the mount, my <a href="sim-rig-cable-management-guide.html">sim rig cable management guide</a> shows how I tidied mine so air can move.</li>
+        <li>Check Pit House at the start of a long session and again halfway. It takes a few seconds and tells me whether the base is warming faster than usual.</li>
+        <li>Back the force off a little in the hottest part of the day. I can often find a setting that still feels detailed with less peak load on the motor.</li>
+        <li>Keep the power supply for the base out of a closed cupboard or under a pile of things.</li>
+      </ul>
+
+      <h2>The room: time, shade and air</h2>
+
+      <p>The best cooling I have found costs nothing: race when the room is coolest. In La Serena that means the morning or late evening. The afternoon sun on a sun-facing window can warm the room for hours, and then the PC has to work against a room that was already hot.</p>
+
+      <ul>
+        <li>Close the blinds on any window that gets direct sun, before the room heats up and early in the day.</li>
+        <li>Air the room between sessions. Opening a window or door for a few minutes while the PC is idle lets the stored heat leave.</li>
+        <li>Aim a fan at yourself. Some rigs use a fan as a wind simulation, and even a simple one in front of the cockpit makes a long stint much more comfortable.</li>
+        <li>Do not stack extra hardware near the PC.</li>
+      </ul>
+
+      <h2>The driver: you are a heat source too</h2>
+
+      <p>This part surprised me most. When I get hot, my hands get damp. Damp hands change how the wheel rim feels, and the grip I use becomes a little different from the one I trained with. My small corrections get less precise, and I start to fight the wheel instead of feeling it.</p>
+
+      <p>What helps me:</p>
+
+      <ul>
+        <li>Hydration. I keep water within reach of the cockpit and drink before I feel thirsty.</li>
+        <li>Breathable clothing. A light cotton shirt and shorts beat a thick hoodie, even if the hoodie is comfortable in winter.</li>
+        <li>Gloves. A thin pair of racing gloves keeps the rim from getting slippery, and they absorb some of the moisture.</li>
+        <li>Breaks. In a long endurance session, a pit stop is a good excuse to stand up, drink and let the cockpit cool.</li>
+        <li>Screen comfort. Heat makes eye strain worse for me, so I keep the screen at a sensible distance, as I describe in <a href="eye-strain-screen-distance-long-sim-racing-sessions.html">my notes on eye strain and screen distance</a>.</li>
+      </ul>
+
+      <p>I also use a <a href="https://www.amazon.com/s?k=WHOOP+5.0+band&amp;tag=realiracing-20" data-aff="whoop" target="_blank" rel="sponsored noopener">WHOOP</a> band to keep an eye on strain and recovery. In a hot week, it is a useful reminder that a long hot session costs my body something even when I am sitting down. It is optional, and the habits above matter more than any tracker.</p>
+
+      <p>None of these steps is complicated, and together they have kept my summer sessions steady and comfortable. Your room, case and base will behave differently from mine, so watch your own numbers for a week and adjust. If something looks wrong, such as clocks falling or the base running hotter than usual, stop and cool the room before pushing on.</p>
+
+      
+      <div class="tip-box rir-pitstop-callout">
+        <span class="box-label">From the RealiRacing shop</span>
+        <p><strong>Before your next session, free up your rig.</strong> NWM PitStop is the clean-up + stream-priority script set we run before every session &mdash; our own product, not a third-party pick. <a href="/packs/nwm-pitstop.html?utm_source=realiracing&amp;utm_medium=blog_callout&amp;utm_campaign=pitstop&amp;utm_content=sim-racing-room-heat-summer-pc-wheelbase-driver">See NWM PitStop &rarr;</a></p>
+      </div>
+
+      <div id="rir-gear"><div class="gear-box">
+        <span class="box-label">The gear in this guide</span>
+        <div class="table-scroll">
+          <table class="gear-table">
+            <thead><tr><th scope="col">Pick</th><th scope="col">Why it made the list</th><th scope="col">Tested?</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9 Direct Drive Wheelbase</a></th><td>9 N·m direct drive — the base bolted to my rig right now</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=RTX+5060+Ti+8GB+graphics+card&amp;tag=realiracing-20" data-aff="gpu-rtx-5060-ti" target="_blank" rel="sponsored noopener">NVIDIA GeForce RTX 5060 Ti (8 GB)</a></th><td>renders iRacing and NVENC-encodes the stream on the same chip</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=sim+racing+cockpit+stand&amp;tag=realiracing-20" data-aff="cockpit" target="_blank" rel="sponsored noopener">Sim Racing Cockpit / Wheel Stand</a></th><td>a rigid mount matters more than the brand — flex kills FFB detail</td><td><span class="rig-badge rig-badge--rec">Researched pick</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=WHOOP+5.0+band&amp;tag=realiracing-20" data-aff="whoop" target="_blank" rel="sponsored noopener">WHOOP 5.0 Band</a></th><td>a WHOOP drives the live heart-rate overlay on my streams — mine is a 4.0, but 5.0 is what you can buy now</td><td><span class="rig-badge rig-badge--rec">Researched pick</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aff-note">As an Amazon Associate I earn from qualifying purchases. Some links are affiliate links — I may earn a commission at no cost to you.</p>
+      </div></div>
+
+      <div class="cta-box">
+        <h3>Watch it, don't just read about it</h3>
+        <p>I stream and upload iRacing races on my MOZA R9 rig — real laps, real force feedback, real mistakes. See the gear from this guide working before you spend a cent.</p>
+        <a class="btn-primary" href="https://www.youtube.com/@realtape" target="_blank">▶ Subscribe on YouTube</a>
+      </div>
+      <div class="cta-box rir-pack-cta">
+        <h3>Skip the trial and error</h3>
+        <p>The force-feedback, pedal and baseline settings I actually race, written up as setup packs for MOZA, iRacing, ACC and Le Mans Ultimate. The opening section of each pack is free to read.</p>
+        <a class="btn-primary" href="/packs/">See the setup packs &rarr;</a>
+      </div>
+      <div class="cta-box rir-join-box">
+        <h3>Free FFB tuning checklist</h3>
+        <p>The order I tune force feedback in, from rig to wheelbase software to iRacing, plus the clipping check. Enter your email and the checklist opens right here. No spam, unsubscribe anytime.</p>
+        <form class="rir-join" method="post" novalidate data-api="https://netwebmedia.com/api/public/forms/submit" data-form="hub-realiracing-ffb" data-source="blog-ffb-checklist" data-campaign="ffb-checklist" data-dl="/ffb-checklist.html" data-ok="You're in. Here's your checklist:" data-bad="Enter a valid email." data-err="Something went wrong. Please try again.">
+          <div class="jr"><input id="rir-join-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@email.com" aria-label="Email address"><button class="btn-primary" type="submit">Send me the checklist</button></div>
+          <input class="hp" type="text" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="jm" role="status" aria-live="polite"></p>
+          <p class="fine">See the <a href="/privacy.html">privacy notice</a>.</p>
+        </form>
+      </div>
+
+      <h2>FAQ</h2>
+
+      <div class="faq-item">
+        <h3>Does a hot room really lower my frame rate in iRacing?</h3>
+        <p>It can. When a GPU or CPU gets hot, it may lower its own clock speeds to protect itself, which is called thermal throttling, and that can show up as a lower or uneven frame rate. Watch clocks and temperatures with a tool such as MSI Afterburner or HWiNFO during a long session to see whether it is happening on your machine.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can a direct drive wheelbase overheat?</h3>
+        <p>A direct drive base gets warm on long sessions with high force, and a hot room gives it less cool air to shed heat into. MOZA Pit House shows base temperature, and the base can protect itself when it is hot. If force feels different late in a session, check the temperature and give the base time to cool.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What is the cheapest way to cut PC heat while racing?</h3>
+        <p>A frame-rate cap in iRacing. If the game renders more frames than your monitor can show, the GPU works harder with no visible benefit. A cap near what your display uses lowers GPU load, which lowers heat and fan noise.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How do I stop sweaty hands from affecting wheel feel?</h3>
+        <p>Keep water close, wear breathable clothing, run a fan on yourself and consider thin racing gloves. Racing in the cooler hours of the day helps too, since damp hands change the grip you rely on for small corrections.</p>
+      </div>
+    </div>
+  </main>
+
+  <div class="related">
+    <h2>Keep reading</h2>
+    <div class="related-grid">
+      <a class="related-card" href="darlington-raceway-iracing-guide.html"><span>Track Guides</span>Darlington Raceway iRacing Guide: Lines, Setup, Aggression</a>
+      <a class="related-card" href="dirt-late-model-iracing-complete-guide.html"><span>Car Guide</span>Dirt Late Model iRacing Guide: Setup, Throttle Control, Track Feel</a>
+      <a class="related-card" href="meta-quest-3-vr-vs-triple-monitors-iracing-buying-guide.html"><span>Buyer's Guide</span>Meta Quest 3 VR vs Triple Monitors for iRacing: Which to Buy First</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 RealIRacing · iRacing User: <strong>Carlos Martinez9</strong></p>
+    <p style="margin-top:6px;font-size:0.78rem;">
+      <a href="/">Home</a> · <a href="/blog/">Blog</a> ·
+      <a href="https://realiracing.com/go/" target="_blank">realiracing.com/go</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/contact.html">Contact</a>
+    </p>
+    <p class="dg-credit" style="margin-top:8px;font-size:0.78rem;text-align:center">A <a href="https://dongaston.com/" rel="noopener" style="color:inherit;text-decoration:underline">Don Gast&oacute;n</a> company</p>
+  <div class="nwm-credit" style="flex:1 1 100%;width:100%;box-sizing:border-box;margin-top:14px;padding-top:10px;border-top:1px solid rgba(128,128,128,.25);font-size:12px;line-height:1.6;text-align:center;opacity:1">Made by <a href="https://netwebmedia.com/?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;text-decoration:underline">NetWebMedia</a> · est. 2006 · <a class="nwm-credit-cta" href="https://netwebmedia.com/free-audit.html?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;font-weight:600;text-decoration:underline;white-space:nowrap">Want a site like this? Get a free audit →</a></div>
+  </footer>
+
+  <script src="/js/ga4.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/affiliates.js" defer></script>
+  <script src="/js/join.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (typeof renderGearBox === 'function') {
+        renderGearBox('rir-gear', ["moza-r9","gpu-rtx-5060-ti","cockpit","whoop"], 'The gear in this guide');
+      }
+      if (window.RIR_AFF) { RIR_AFF.hydrateLinks(); }
+    });
+  </script>
+
+</body>
+</html>
