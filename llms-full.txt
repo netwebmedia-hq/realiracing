@@ -18,6 +18,7 @@
 
 ## All blog posts (newest first)
 
+- [Sim racing logbook: what to write after sessions](https://realiracing.com/blog/sim-racing-logbook-what-to-write-after-each-session.html): How I log iRacing sessions on my MOZA R9 rig so setups, wheel settings and lessons stop disappearing between races.
 - [Keeping a Sim Rig Room Cool in Summer: PC, Base, Driver](https://realiracing.com/blog/sim-racing-room-heat-summer-pc-wheelbase-driver.html): How I keep my sim rig room cool through a La Serena summer: PC thermals, a warm MOZA R9 base and driver comfort, with a simple checklist before long sessions.
 - [iRacing In-Car Adjustments on Wheel Buttons: Bias, TC, ABS](https://realiracing.com/blog/map-iracing-in-car-adjustments-to-wheel-buttons-brake-bias-tc-abs.html): How I bind brake bias, traction control and ABS to wheel buttons in iRacing so the layout stays the same in every car and my hands never leave the rim.
 - [Trading Paints for iRacing: Custom Liveries Setup, Files and Performance Cost](https://realiracing.com/blog/trading-paints-iracing-custom-liveries-setup-guide.html): How I install Trading Paints for iRacing, where the paint files live, what custom liveries cost in loading time and VRAM, and why a clean car helps on stream.
@@ -47,7 +48,6 @@
 - [Nashville Superspeedway iRacing Guide: Drafting, Tire Wear, Setup](https://realiracing.com/blog/nashville-superspeedway-iracing-racing-guide.html): Learn Nashville's high-speed banking, tire management strategy, and how to use the draft effectively in iRacing oval racing.
 - [Servo vs Direct Drive Wheelbase: What the Terminology Actually Means](https://realiracing.com/blog/servo-vs-direct-drive-wheelbase-terminology-2026.html): Clarify servo and direct drive motor types in sim racing. Understand the technical difference, why it matters for FFB, and how it affects your lap times.
 - [Hydraulic vs Load Cell Pedals for iRacing: Which Stops Faster](https://realiracing.com/blog/hydraulic-vs-load-cell-pedals-iracing.html): Load cell and hydraulic brake pedals feel different and perform differently in iRacing. Learn which suits your car, your rig, and your budget.
-- [Circuit Paul Ricard iRacing guide: chicane choice and Mistral straight](https://realiracing.com/blog/circuit-paul-ricard-iracing-chicane-mistral-guide.html): Master Paul Ricard's variable chicane and high-speed Mistral section. Learn when to take each line and how to maximize exit speed for the longest straight.
 
 ## More
 - Sitemap: https://realiracing.com/sitemap.xml
