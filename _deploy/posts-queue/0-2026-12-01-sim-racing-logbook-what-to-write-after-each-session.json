@@ -1,0 +1,156 @@
+{
+  "slug": "sim-racing-logbook-what-to-write-after-each-session",
+  "tag": "Technique · Practice",
+  "author": "Carlos Martinez",
+  "readTime": "6 min read",
+  "title": "Sim racing logbook: what to write after sessions",
+  "description": "How I log iRacing sessions on my MOZA R9 rig so setups, wheel settings and lessons stop disappearing between races.",
+  "published": "2026-12-01",
+  "dateLabel": "December 1, 2026",
+  "gearKeys": [
+    "moza-r9",
+    "moza-crp2",
+    "cockpit"
+  ],
+  "sections": [
+    {
+      "p": "Ever load a setup that you know felt great and have no idea why? Was it the rear wing, the brake bias, or just a good night? The file name tells you nothing, and memory has already rewritten the session. That is the moment a sim racing logbook starts paying off."
+    },
+    {
+      "p": "It does not need to be clever. On my rig, a MOZA R9 (~9 N·m at the base), CRP2 pedals and a fixed aluminium cockpit, the hardware stays put between sessions. What drifts is everything I change in software, and the reasons I changed it. A few lines after each run keep that from evaporating."
+    },
+    {
+      "h2": "Why memory fails you after a stint"
+    },
+    {
+      "p": "Right after a session you remember the last couple of laps and the worst incident. Everything from the middle blurs together. If you tweaked force feedback, then pressures, then your seat position, you will tend to blame or credit whichever one you touched last."
+    },
+    {
+      "p": "Writing it down while the car is still fresh in your head fixes the order of events. You can go back weeks later and see what you knew at the time, instead of what you now assume."
+    },
+    {
+      "p": "It also takes the sting out of a bad night. A rough race written down becomes a list of causes you can work on. Left in your head, it turns into a vague feeling that you are slow at that track, and that feeling follows you into the next visit."
+    },
+    {
+      "h2": "The fields worth keeping"
+    },
+    {
+      "p": "Keep the list short or you will stop filling it in. These are the ones I find useful."
+    },
+    {
+      "list": [
+        "Date, car and track",
+        "Session type: practice, qualifying or race",
+        "Setup file name, exactly as saved",
+        "The one change made and how it felt",
+        "Wheel or pedal settings altered",
+        "Where you think time was lost",
+        "Incidents and their cause, in plain words",
+        "One thing to try next time"
+      ]
+    },
+    {
+      "p": "That last line is the most valuable. It turns a record into a plan, so the next session starts with a job instead of aimless laps."
+    },
+    {
+      "p": "Add a conditions note when it matters, such as a hot track, a night start or a damp surface. A setup that felt perfect in cool air can feel loose later, and without that note you will think the setup changed."
+    },
+    {
+      "h2": "One change at a time"
+    },
+    {
+      "p": "If you change several things between runs, your notes cannot tell you which one mattered. Pick a single variable, drive enough clean laps to feel it, write down the result, then decide whether to keep it."
+    },
+    {
+      "p": "Be honest about sensations. \"Rear felt nervous on entry to the slow corners\" is useful. \"Car was bad\" is not. Name the corner, the phase (braking, entry, mid-corner, exit) and what your hands or feet did to cope."
+    },
+    {
+      "p": "If you cannot feel a difference, write that too. A change with no clear effect is a real result, and recording it stops you testing the same thing again next month."
+    },
+    {
+      "h2": "Name your setup files properly"
+    },
+    {
+      "p": "A logbook only works if you can find the file again. I suggest a pattern like car, track, purpose and a short tag, so a race trim and a qualifying trim never get confused. When a change sticks, save a new copy instead of overwriting the old one. Rolling back then takes a moment."
+    },
+    {
+      "p": "Put the same tag in the log entry. When you search for it later, the file and the story behind it come up together."
+    },
+    {
+      "h2": "Log the rig, too"
+    },
+    {
+      "p": "Settings outside the car matter as much as the setup. Note wheel strength, damping, any in-game force feedback adjustment, and brake pedal calibration whenever you touch them. If you swap rims or move the pedal plate, write that down as well."
+    },
+    {
+      "p": "On a fixed cockpit the physical position tends to stay consistent, which is a real advantage: when the feel changes, the log usually points to a software edit or a driver update. Record driver and firmware updates in a single line with the date."
+    },
+    {
+      "tip": "Before you update wheel software, copy your current values into the log. If the feel changes afterwards, you have something to compare against.",
+      "tipLabel": "Rig tip"
+    },
+    {
+      "h2": "Use replays to fill the gaps"
+    },
+    {
+      "p": "Your impression of where you lost time is a guess until you look. Open the replay, watch the corner you flagged and add what you actually saw. Notes get noticeably sharper this way, and the process is covered in <a href=\"how-to-review-iracing-replays-to-find-lap-time.html\">how to review iRacing replays</a>."
+    },
+    {
+      "p": "If you want the log to steer your sessions as well as describe them, pair it with a <a href=\"iracing-practice-session-plan-45-minutes.html\">structured practice session plan</a>. The \"try next\" line becomes the opening block of the following run."
+    },
+    {
+      "h2": "Paper, notes app or spreadsheet"
+    },
+    {
+      "p": "All three work. Paper sits on the desk and asks nothing of your PC. A notes app is quick to search. A spreadsheet lets you filter by car or track when you return to a circuit months later."
+    },
+    {
+      "p": "Choose the one you will open while tired. A perfect template you avoid is worth less than a scruffy page you fill in every time. If typing feels like a chore after a race, record a short voice memo and transcribe the key line later."
+    },
+    {
+      "h2": "Read it before you drive"
+    },
+    {
+      "p": "The habit has two halves. Before loading a track, scan your last entry for that car and circuit. Remind yourself of the reference points that worked, the mistake that repeated and the change you wanted to test."
+    },
+    {
+      "p": "Every few weeks, skim the whole thing and look for patterns. If incidents keep happening on cold tyres or in the opening corners, that is a driving habit, and no setup change will cure it. If the same handling complaint follows you across different tracks, look at your technique before the garage."
+    },
+    {
+      "p": "Look at what went well, as well. Entries that describe a calm, tidy race often share something: enough practice beforehand, a familiar setup, or a sensible first lap. Those are worth repeating on purpose."
+    },
+    {
+      "h2": "Copy this starter template"
+    },
+    {
+      "p": "If a blank page stalls you, paste these headings into whatever tool you picked and fill them in order: session, setup file, one change, feel, settings touched, time lost, incidents, next test. Leave a field empty when there is nothing to say. An honest blank is better than filler you will have to read past later."
+    },
+    {
+      "p": "After a handful of sessions, delete any field you never use and add the one you keep scribbling in the margins."
+    },
+    {
+      "h2": "Start with one entry"
+    },
+    {
+      "p": "Do not backfill months of history. After your next session, write a few lines and stop. Do the same the time after. Soon you will have something your memory could never give you: a straight account of what you changed, why, and what happened."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long should a logbook entry take?",
+      "a": "A couple of minutes right after the session is enough if you keep the fields short and fixed."
+    },
+    {
+      "q": "What is the most important thing to record?",
+      "a": "The one change you made, how it felt, and what you plan to try next."
+    },
+    {
+      "q": "Should I keep a separate log for each car?",
+      "a": "Not necessary. One log works if every entry names the car and track so you can search or filter it."
+    },
+    {
+      "q": "Do I need telemetry software to keep a logbook?",
+      "a": "No. Plain notes and replay review are enough to start, and telemetry can add detail later."
+    }
+  ]
+}
