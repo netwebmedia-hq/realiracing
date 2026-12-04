@@ -1,0 +1,185 @@
+{
+  "slug": "thirty-minute-iracing-session-plan-when-time-is-short",
+  "tag": "Technique · Practice",
+  "author": "Carlos Martinez",
+  "readTime": "7 min read",
+  "title": "30-minute iRacing session plan for short evenings",
+  "description": "A fixed 30-minute plan for iRacing on my MOZA R9 rig: boot, out-laps, one goal, a clean run and one logbook line, with no wasted time.",
+  "published": "2026-12-04",
+  "dateLabel": "December 4, 2026",
+  "gearKeys": [
+    "moza-r9",
+    "moza-crp2",
+    "cockpit"
+  ],
+  "sections": [
+    {
+      "p": "It is 9:40 on a weeknight and I have half an hour before I need to be in bed. The old me would have opened a race, seen ten minutes left on the clock, and driven badly into a lobby that was never going to wait. The new plan is simpler: sit down, run the same short routine, and leave with one useful line in the logbook."
+    },
+    {
+      "p": "This is how I use 30 minutes on my rig. It is a MOZA R9 wheelbase (~9 N·m at the base), CRP2 pedals and a fixed aluminium cockpit. The hardware stays in place, which is the first reason short sessions work at all."
+    },
+    {
+      "h2": "The plan at a glance"
+    },
+    {
+      "p": "Half an hour sounds small, but it divides into five clear blocks. The numbers below are approximate, and I let them slide by a minute when something needs it."
+    },
+    {
+      "olist": [
+        "About 3 minutes: boot the sim, check the wheel and pedals.",
+        "About 5 minutes: out-laps on one car and one track.",
+        "About 15 minutes: work on one named goal.",
+        "About 5 minutes: a clean run, with the goal in mind.",
+        "About 2 minutes: write one line in the logbook."
+      ]
+    },
+    {
+      "p": "That adds up to 30. If you only have 25, trim the clean run. If you only have 20, shorten the goal block and keep the rest. The structure matters more than the exact clock."
+    },
+    {
+      "h2": "Block one: boot and check, about 3 minutes"
+    },
+    {
+      "p": "Turn on the wheelbase and pedals, start the sim and load the session. While it loads, I look at what the hardware is doing. Does the wheel centre properly? Does each pedal register its full travel in the device screen? A pedal that shows a stuck value will ruin the next 25 minutes, and it is easier to find in the first minute than in the last lap."
+    },
+    {
+      "p": "This block is also where I do nothing else. No browsing for a new livery, no scrolling through news. The check is for the rig only."
+    },
+    {
+      "h2": "Block two: out-laps, about 5 minutes"
+    },
+    {
+      "p": "Out-laps are easy laps that bring your hands and eyes back. Drive at a pace you could hold all night. Brake in the same places, turn in at the same points and ignore the lap time."
+    },
+    {
+      "p": "I use one car and one track for the whole session. Switching either one costs minutes of re-learning, and minutes are what you do not have. If you want the longer version of this idea, my post on a <a href=\"iracing-practice-week-structured-improvement.html\">structured practice week</a> covers how to spread it across several evenings."
+    },
+    {
+      "h2": "Why one car and one track per week"
+    },
+    {
+      "p": "Short sessions add up only if they repeat. If Monday is one car at one circuit and Tuesday is another car elsewhere, each night starts from zero. Keeping the same combination for a week means Tuesday starts where Monday stopped."
+    },
+    {
+      "p": "Pick on Sunday and write it on a sticky note on the monitor. Then the question \"what shall I drive?\" never eats your 30 minutes. You can change the combination next week."
+    },
+    {
+      "h2": "Block three: one named goal, about 15 minutes"
+    },
+    {
+      "p": "This is the heart of the session. Choose a goal small enough to finish and specific enough to name. Two examples that work well for me:"
+    },
+    {
+      "list": [
+        "One corner: the same braking point and the same line, lap after lap",
+        "Consistency: five laps in a row within a narrow window of each other, whatever the pace"
+      ]
+    },
+    {
+      "p": "For a single corner, I try to repeat it without driving the full lap. The <a href=\"iracing-active-reset-practise-one-corner-on-repeat.html\">active reset method</a> suits this, because it drops you back before the corner so you spend your time on the part you want. For consistency, I count the laps out loud and write nothing down until the end."
+    },
+    {
+      "p": "Say the goal before you start, in one sentence. \"Brake at the same marker into turn one\" is a goal. \"Get faster\" is not something you can finish in fifteen minutes."
+    },
+    {
+      "tip": "If you catch yourself changing the goal halfway through, finish the current attempt first. Switching goals every few laps leaves you with nothing to write in the logbook.",
+      "tipLabel": "Session tip"
+    },
+    {
+      "h2": "Block four: a clean run, about 5 minutes"
+    },
+    {
+      "p": "Now drive normally, carrying the goal with you. Do not chase a lap time. A clean run means tidy laps with no big mistakes, and the point is to see whether the habit from block three holds when you stop concentrating on it."
+    },
+    {
+      "p": "If it holds, good. If it falls apart, that is also useful information, and it goes in the log."
+    },
+    {
+      "h2": "Block five: the logbook, about 2 minutes"
+    },
+    {
+      "p": "Write one line and stop there. What was the goal, what happened, and what will you try next? That is enough. The longer method is in my post on <a href=\"sim-racing-logbook-what-to-write-after-each-session.html\">what to write after each session</a>, but on a tight night one honest line is plenty."
+    },
+    {
+      "p": "The line is also tomorrow's goal. When I sit down next time, I read it, and the first block has already been decided."
+    },
+    {
+      "h2": "Why not join an official race with ten minutes left"
+    },
+    {
+      "p": "Official races run on a schedule, and the grid often fills with drivers who have set aside the whole evening. A race can take longer than you think once you add the lobby, qualifying and the grid. If you leave early, you may hurt your own standing and leave a mess for the people around you."
+    },
+    {
+      "p": "There is also the rushed mood. You drive worse when you watch the clock, and a bad result teaches you very little. A short session spent on one corner teaches you something every time."
+    },
+    {
+      "p": "Save official races for evenings with room to spare. On those nights, you will thank the short sessions that got you ready."
+    },
+    {
+      "h2": "When a short AI race or a time trial fits"
+    },
+    {
+      "p": "Sometimes you want a bit of racing in a short evening. An AI race with a short length can fit in under half an hour, and it lets you practise starts, passing and defending without a lobby. I have written about using <a href=\"iracing-ai-races-practice-racecraft.html\">AI races to practise racecraft</a>, and the same ideas apply here."
+    },
+    {
+      "p": "A time trial suits nights when you want to chase pace alone. It gives you the track to yourself, with no traffic and no waiting. The post on <a href=\"time-trials-time-attack-racing-yourself.html\">time attack and racing yourself</a> explains how I use it."
+    },
+    {
+      "p": "Either one can replace blocks three and four on a night when you want something lighter. Keep the boot check and the logbook line either way."
+    },
+    {
+      "h2": "What to skip"
+    },
+    {
+      "p": "Short sessions are easy to waste on things that feel productive. These are the ones I leave out."
+    },
+    {
+      "list": [
+        "Setup changes: you cannot judge them in 30 minutes, and a change mixed in with a goal ruins both",
+        "Livery work: it is fun, and it belongs to a different evening",
+        "Wandering through settings menus: if a setting needs a change, write it in the logbook and do it later",
+        "Switching cars or tracks: see above"
+      ]
+    },
+    {
+      "p": "If an urge to tweak shows up, write it on the logbook line as something for a longer evening. That keeps the idea and protects the session."
+    },
+    {
+      "h2": "Keep the rig ready"
+    },
+    {
+      "p": "Boot time is mostly physical. On a fixed cockpit, the seat, pedals and wheel are where I left them, so I sit and drive. A MOZA CRP2 pedal set that stays put keeps its feel between nights, and the R9 needs nothing more than power and a connection."
+    },
+    {
+      "p": "A few habits help. I leave the cable runs tidy so nothing snags. I keep the logbook open or the notebook on the desk. I keep the sim on my chosen car and track from the last session, so loading takes one click. I also keep a drink nearby, so I do not leave mid-session."
+    },
+    {
+      "p": "If your rig is a folding one that needs setting up each time, the first block will eat more of your half hour. A fixed spot is a real advantage for short sessions."
+    },
+    {
+      "h2": "Try it for a week"
+    },
+    {
+      "p": "Pick a car and a track. Write the goal for the first night. Run the five blocks and write one line. Do the same tomorrow. By the end of the week you will have seven lines of notes to read back before you choose next week's car and track."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is 30 minutes enough to improve at iRacing?",
+      "a": "Yes, if you use it on one named goal with one car and one track. Repeating the same combination across several evenings adds up."
+    },
+    {
+      "q": "Should I join an official race with only a few minutes left?",
+      "a": "No. Races take longer than the clock suggests, and leaving early can hurt your own standing and the drivers around you. Save races for evenings with room."
+    },
+    {
+      "q": "What can I do in a short session besides practice?",
+      "a": "A short AI race suits racecraft, and a time trial suits chasing pace alone. Either can replace the goal and clean-run blocks."
+    },
+    {
+      "q": "What should I skip when time is short?",
+      "a": "Setup changes, livery work, long trips through settings menus and switching cars or tracks. Note them for a longer evening instead."
+    }
+  ]
+}
