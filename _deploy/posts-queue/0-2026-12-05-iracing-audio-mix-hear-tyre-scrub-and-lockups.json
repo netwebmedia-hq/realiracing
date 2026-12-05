@@ -1,0 +1,67 @@
+{
+  "slug": "iracing-audio-mix-hear-tyre-scrub-and-lockups",
+  "tag": "Settings · Audio",
+  "author": "Carlos Martinez",
+  "readTime": "7 min read",
+  "title": "iRacing audio mix: hear tyre scrub and lockups first",
+  "description": "How I set iRacing's sound sliders on my MOZA R9 rig so tyre noise, lockups and the spotter come through clearly over engine and wind.",
+  "published": "2026-12-05",
+  "dateLabel": "December 5, 2026",
+  "gearKeys": ["moza-r9", "moza-crp2", "cockpit"],
+  "sections": [
+    {"p": "For my first months in iRacing I drove with the sound exactly as the sim shipped it. The engine was loud, the wind was loud, and somewhere under all of it the tyres were trying to tell me something. I only noticed when I borrowed a friend's headset for a week and realised I could hear the front tyres start to scrub a moment before the wheel went light. That moment was there all along. My audio mix was hiding it."},
+    {"p": "This guide is how I set up iRacing's sound today on my rig: a MOZA R9 base (~9 N·m), CRP2 load-cell pedals and a fixed aluminium cockpit. The goal is simple. Sound should be a second channel of information next to force feedback, with tyres and the spotter on top and everything decorative underneath."},
+    {"h2": "Why sound matters when you already have force feedback"},
+    {"p": "Force feedback tells you a lot about the front axle. It is weaker on the rear and almost silent on what each individual tyre is doing under braking. Sound fills those gaps. A front tyre locking under trail braking makes a sharp, rising squeal before you feel the wheel go numb. A rear stepping out on corner exit makes a lower, longer scrub. If you can hear those cues you can react a fraction earlier, and that is often the difference between a save and a spin."},
+    {"p": "If you are still working out what the wheel is telling you, read <a href=\"iracing-force-feedback-explained.html\">iRacing force feedback explained</a> first. Sound works best as a partner to a sensible FFB setup, not as a replacement."},
+    {"h2": "Where the sound settings live"},
+    {"p": "iRacing keeps its audio controls in the options menu, on the sound tab. You get a master level plus separate sliders for your own car and for other cars, split into engine, tyres and wind, with further controls for the spotter and voice chat. The exact names have shifted a little between builds, so match the idea rather than the label if yours looks different."},
+    {"tip": "Change one slider at a time, then drive five laps before touching the next. If you move four sliders at once you will not know which change helped.", "tipLabel": "Setup tip"},
+    {"h2": "My order of priority"},
+    {"p": "I set the mix in layers, from the most useful sound to the least. Everything below the first two layers exists to support them."},
+    {"olist": [
+      "Own tyres: the loudest thing in the mix. This is where lockups and scrub live.",
+      "Spotter: clear and slightly above the cars around you, so a call is never buried.",
+      "Own engine: loud enough to judge shift points and wheelspin, never louder than the tyres.",
+      "Other cars: present enough to place them by ear, quieter than your own car.",
+      "Wind: low. It adds speed sensation and almost no information."
+    ]},
+    {"h3": "Tyres first"},
+    {"p": "Start by raising your own car's tyre slider until, on a lap where you brake a touch too late into a slow corner, the squeal is impossible to miss. Then back it off slightly so normal cornering is not a constant hiss. On my headset that leaves tyres clearly above engine. Your ideal level depends on headphones, volume and taste, so treat the order as the rule and the numbers as personal."},
+    {"h3": "Engine second"},
+    {"p": "With tyres set, bring the engine up until you can hear revs climb clearly through each gear, especially at the limiter. On cars without a shift light you will use your ears for upshifts, so it has to be readable. If the engine starts to mask the tyres when you are at full throttle, it is too loud."},
+    {"h3": "Spotter and voice"},
+    {"p": "The spotter is safety information. I keep it a little louder than the other cars and well above the wind. If you use an external spotter app instead, the same rule applies. I cover the calls themselves in <a href=\"spotter-calls-what-to-listen-for.html\">spotter calls and what to listen for</a>, and the free alternative in <a href=\"crew-chief-free-spotter-iracing.html\">Crew Chief as a free spotter</a>."},
+    {"h3": "Other cars and wind"},
+    {"p": "Other cars matter in traffic: you want to hear someone arriving in your blind spot. Set them low enough that a pack around you does not drown your own tyres. Wind I keep near the bottom. In open-wheel cars at high speed it gets loud quickly and covers exactly the frequencies where tyre noise lives."},
+    {"h2": "Headphones or speakers"},
+    {"p": "Speakers on a desk can work, and they are more comfortable on long stints. Headphones separate left and right much better, which helps you place a car alongside and hear which side of the car is losing grip. I race on headphones and keep the volume moderate. Loud is not clearer: past a certain level everything blends and your ears tire faster. I go through the hardware side in <a href=\"best-sim-racing-headset-audio.html\">sim racing headsets and audio</a>."},
+    {"h2": "How to test the mix in ten minutes"},
+    {"olist": [
+      "Pick a car you know and a track with at least one heavy braking zone into a slow corner.",
+      "Drive three laps braking where you normally do. Listen to the tyres at turn-in.",
+      "Drive two laps braking deliberately a few metres late. You should clearly hear the front tyres protest before you feel the wheel go light.",
+      "Drive two laps with clumsy throttle on exit of a slow corner. You should hear the rear scrub before the car rotates.",
+      "Join a busy practice session and check you can still hear your own tyres with cars around you."
+    ]},
+    {"p": "If step three or four sounds the same as a normal lap, raise the tyre slider or lower engine and wind, then repeat."},
+    {"h2": "Bass shakers and wheel vibration"},
+    {"p": "Some drivers add tactile transducers to the seat or pedals, which turn engine and road noise into vibration. That is a different channel, and it can be great for immersion. If you run them, check that the audio you send to them is not just adding engine rumble that competes with the tyre cues. Whatever tactile setup you run, keep it subtle enough that it supports what you hear rather than replacing it."},
+    {"h2": "Common mistakes I made"},
+    {"list": [
+      "Leaving the engine louder than the tyres because it sounded more exciting.",
+      "Running wind high in open-wheel cars and wondering why I could not hear lockups.",
+      "Turning the master volume up instead of fixing the balance between sliders.",
+      "Changing the mix every session, so my ears never learned what normal sounded like.",
+      "Keeping voice chat louder than the spotter in league races."
+    ]},
+    {"p": "Once the mix is right, leave it alone for a few weeks. The point is that your ears learn what a normal lap sounds like, so the abnormal sound jumps out. That only happens with a stable mix. If you also run per-car wheel profiles, my <a href=\"moza-r9-iracing-settings.html\">MOZA R9 iRacing settings</a> post covers how I keep those consistent."},
+    {"p": "Sound is free lap time in the sense that it costs nothing to set up. It will not make you faster on its own, but it will tell you sooner when you are about to be slower."}
+  ],
+  "faqs": [
+    {"q": "What sound settings should I use in iRacing?", "a": "Put your own tyres loudest, then the spotter, then your engine, with other cars quieter and wind near the bottom. Adjust the exact levels to your headphones."},
+    {"q": "Why can I not hear my tyres locking up in iRacing?", "a": "Usually the engine or wind is louder than the tyre slider. Raise your own tyre sound or lower engine and wind until a late braking lap clearly squeals."},
+    {"q": "Are headphones better than speakers for sim racing?", "a": "Headphones separate left and right better, which helps place other cars and hear which side is losing grip. Speakers are more comfortable on long sessions."},
+    {"q": "Does audio help more than force feedback?", "a": "No, they work together. Force feedback covers the front axle well, and sound adds cues about each tyre and the rear of the car that the wheel shows less clearly."}
+  ]
+}
