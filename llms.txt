@@ -18,6 +18,7 @@
 
 ## Latest blog posts (newest first)
 
+- [iRacing audio mix: hear tyre scrub and lockups first](https://realiracing.com/blog/iracing-audio-mix-hear-tyre-scrub-and-lockups.html): How I set iRacing's sound sliders on my MOZA R9 rig so tyre noise, lockups and the spotter come through clearly over engine and wind.
 - [30-minute iRacing session plan for short evenings](https://realiracing.com/blog/thirty-minute-iracing-session-plan-when-time-is-short.html): A fixed 30-minute plan for iRacing on my MOZA R9 rig: boot, out-laps, one goal, a clean run and one logbook line, with no wasted time.
 - [Sim racing logbook: what to write after sessions](https://realiracing.com/blog/sim-racing-logbook-what-to-write-after-each-session.html): How I log iRacing sessions on my MOZA R9 rig so setups, wheel settings and lessons stop disappearing between races.
 - [Keeping a Sim Rig Room Cool in Summer: PC, Base, Driver](https://realiracing.com/blog/sim-racing-room-heat-summer-pc-wheelbase-driver.html): How I keep my sim rig room cool through a La Serena summer: PC thermals, a warm MOZA R9 base and driver comfort, with a simple checklist before long sessions.
@@ -37,7 +38,6 @@
 - [iRacing Tow and Fast Repairs: Reset or Save the Repair?](https://realiracing.com/blog/iracing-tow-fast-repair-reset-or-save.html): What an iRacing tow actually does, how fast repairs work, and how to decide before the green flag whether to reset or keep limping home after a crash.
 - [iRacing Min Force: Fixing a Dead Centre on Direct Drive](https://realiracing.com/blog/iracing-min-force-dead-centre-direct-drive.html): What iRacing's Min Force does, why direct-drive owners leave it at zero, when it helps weaker bases, and a one-change test you can run in an evening.
 - [iRacing Button Mapping: What I Bind to My Wheel Buttons First](https://realiracing.com/blog/iracing-button-mapping-wheel-buttons-first-binds.html): A rim only has a handful of buttons. Here is which iRacing controls I put under my thumbs first, and which ones I leave on the keyboard.
-- [iRacing Virtual Mirror and Look Left/Right: Seeing the Cars Beside You on One Screen](https://realiracing.com/blog/iracing-virtual-mirror-look-left-right-single-screen.html): How I combine the iRacing virtual mirror, look left/right buttons, the Relative and the spotter to avoid side contact on a single monitor.
 
 ## More
 - Every post, one line each: https://realiracing.com/llms-full.txt
