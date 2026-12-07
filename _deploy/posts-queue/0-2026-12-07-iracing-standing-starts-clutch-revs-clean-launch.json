@@ -1,0 +1,147 @@
+{
+  "slug": "iracing-standing-starts-clutch-revs-clean-launch",
+  "tag": "Technique · Starts",
+  "author": "Carlos Martinez",
+  "readTime": "8 min read",
+  "title": "iRacing standing starts: clutch, revs, clean launch",
+  "description": "How I handle standing starts in iRacing on my MOZA R9 rig: clutch, rev window, throttle feed and how to avoid a jump start penalty.",
+  "published": "2026-12-07",
+  "dateLabel": "December 7, 2026",
+  "gearKeys": [
+    "moza-r9",
+    "moza-crp2",
+    "cockpit"
+  ],
+  "sections": [
+    {
+      "p": "The first time I sat on a standing-start grid in iRacing, I held the throttle flat, dumped the clutch when the lights changed and watched the car light up its rear tyres while three cars drove past me. By the first corner I was ninth instead of fourth. It took me a handful of practice sessions to work out that the start is a small skill of its own, with a few moving parts that you can rehearse until they become routine."
+    },
+    {
+      "p": "This is how I approach it on my rig: a MOZA R9 base (~9 N·m), CRP2 load-cell pedals and a fixed aluminium cockpit. The rig matters less than you would think for a start, but a rigid cockpit does make one thing easier: your foot stays in the same place on the clutch every time, so the release feels repeatable."
+    },
+    {
+      "h2": "Which races actually use standing starts"
+    },
+    {
+      "p": "Most iRacing road races use rolling starts, so you may go weeks without needing any of this. Standing starts show up in some series and cars, with some open-wheel and Formula classes being the usual examples, and hosted sessions can switch to a standing start on request. Check the session info before you join, because the grid procedure is different and you do not want to learn it with a field of cars around you."
+    },
+    {
+      "h2": "The sequence on the grid"
+    },
+    {
+      "p": "For a car with a clutch, the routine is the same every time. If you build the routine into muscle memory, you stop thinking about it and can watch the lights instead."
+    },
+    {
+      "olist": [
+        "Press the clutch pedal fully down (or hold the paddle clutch, if your wheel has one) before the cars are released.",
+        "Select first gear and confirm it on the dash or the gear indicator.",
+        "Bring the revs to your target window and hold them steady with a small, constant throttle input.",
+        "Watch the start lights, not the tachometer. Your revs should already be stable by then.",
+        "Release the clutch smoothly as the lights go out while feeding the throttle in progressively."
+      ]
+    },
+    {
+      "p": "The word that matters in that list is smoothly. A clutch release that is too quick drops the revs and bogs the car. A release that is too slow wastes the first second of the race, and the cars behind you will not wait."
+    },
+    {
+      "h2": "Finding the rev window"
+    },
+    {
+      "p": "Every car has a different sweet spot, and I do not trust any number I read in a forum without testing it. The pattern is consistent, though. Too few revs and the engine bogs or stalls as the clutch comes up. Too many and the rear tyres spin, the car goes sideways or simply fails to accelerate, and you lose time to the cars that launched cleanly."
+    },
+    {
+      "p": "To find your window, pick a starting rev figure for the car, run a few launches, and move it a little up or down after each one. Write the number down. I keep a note per car, which fits well with the habit I describe in <a href=\"sim-racing-logbook-what-to-write-after-each-session.html\">sim racing logbook: what to write after each session</a>. After two or three sessions the note stops changing and you have a number you trust."
+    },
+    {
+      "tip": "Change one thing per launch: either the revs or the release speed, never both. Otherwise you cannot tell which change made the difference.",
+      "tipLabel": "Practice tip"
+    },
+    {
+      "h2": "Throttle feed and wheelspin"
+    },
+    {
+      "p": "Once the clutch is fully released, the car is still in a fragile moment. The tyres are cold or only lightly warmed, the weight is moving to the rear and the grip is limited. Stabbing the throttle here makes wheelspin. A progressive feed, adding throttle as the car starts to move and as the rear squats, keeps the tyres hooked up."
+    },
+    {
+      "p": "This is where pedal quality helps. The CRP2 throttle gives me a fairly long, controllable travel, so I can hold a small input and add to it. A pedal with a very short or spongy throttle makes this harder, and the <a href=\"best-sim-racing-pedals-iracing-2026.html\">best sim racing pedals for iRacing in 2026</a> guide goes into what to look for. If you are already using a load-cell brake like the one on the CRP2 (~a load cell measures the force you apply), the same idea applies: you train a pressure and the pedal reads it."
+    },
+    {
+      "h3": "What wheelspin tells you"
+    },
+    {
+      "p": "If the rear steps out or the car shudders in the first metres, you gave it too much throttle too early, or your revs were above the window. If the engine sags and the car crawls, the revs were too low or the clutch came up too fast. Treat each symptom as feedback. It will tell you which of your two variables to change next."
+    },
+    {
+      "h2": "Auto-clutch, anti-stall and launch help"
+    },
+    {
+      "p": "Some cars in iRacing can use an auto-clutch option in the settings, and some have anti-stall behaviour. This varies by car, so do not assume the car you race has either. I try the car with the aids off first so I understand its behaviour, then decide whether I want the help. There is nothing wrong with using it. It just changes what you practice, because the aid may handle the clutch while you still have to manage the throttle and the rev window."
+    },
+    {
+      "p": "If you rely on an aid, run a few launches with it on and a few with it off, and compare the replays. In some cars the difference is small. In others the aid is clearly more consistent than my own clutch release, and I leave it on."
+    },
+    {
+      "h2": "How I practise starts without wasting a race"
+    },
+    {
+      "p": "A real race gives you one start per session at best, so I do not use races to learn this. Two options work well for me."
+    },
+    {
+      "list": [
+        "A test or hosted session set to a standing start, where I can restart the session as often as I like.",
+        "A practice session where I stop at the pit exit line and launch from standstill, which copies the clutch and throttle routine, although it lacks the other cars."
+      ]
+    },
+    {
+      "p": "After each launch I save the replay and watch it back from outside the car. The replay and the telemetry make wheelspin easy to spot: you can see the rear tyres spinning against the car's actual speed. If you also work through shorter sessions, my <a href=\"thirty-minute-iracing-session-plan-when-time-is-short.html\">thirty-minute iRacing session plan</a> has room for a block of launch practice."
+    },
+    {
+      "h2": "Avoiding a jump start"
+    },
+    {
+      "p": "iRacing penalises cars that move before the green, and the penalty can be a drive-through or a black flag depending on the series. The temptation is to anticipate the lights and release the clutch a hair early. Do not do it. A clean start that is a few tenths slower beats a penalty that costs a lap. Hold the car still until the lights tell you to go, and let your preparation do the work."
+    },
+    {
+      "p": "I also keep my hand off the paddles and the shifter until I am ready to launch, because an accidental input in the last second is a common way to roll forward. My cockpit is fixed, so there is no flex or sliding to blame: if the car moved, it was me."
+    },
+    {
+      "h2": "Force feedback and the first few metres"
+    },
+    {
+      "p": "Force feedback during a launch is mostly quiet. As the car accelerates, the wheel will go light if the front axle unloads, and you may feel the rear snap if the tyres break away. If you want a refresher on what those signals mean, <a href=\"iracing-force-feedback-explained.html\">iRacing force feedback explained</a> covers how to read the wheel. For the settings I run on the R9 itself, see my <a href=\"moza-r9-iracing-settings.html\">MOZA R9 iRacing settings</a> post."
+    },
+    {
+      "h2": "A short checklist before the lights"
+    },
+    {
+      "list": [
+        "Clutch fully pressed, first gear selected.",
+        "Revs held steady in the window I noted for this car.",
+        "Eyes on the lights, foot still, hands relaxed.",
+        "Smooth clutch release, throttle added progressively.",
+        "Replay saved so I can check for wheelspin afterwards."
+      ]
+    },
+    {
+      "p": "I run through this list silently on every standing start. It takes a few seconds, it keeps me from fixating on the cars next to me, and over time it turns a stressful moment into one I recognise. The start still has surprises, but fewer of them than it used to, and the surprises that remain are the ones that make racing interesting."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does iRacing use standing starts?",
+      "a": "Most road races use rolling starts, but some series and cars use standing starts, and hosted sessions can be set to start from a standstill. Check the session details before you join."
+    },
+    {
+      "q": "How do I stop wheelspin on an iRacing standing start?",
+      "a": "Lower your launch revs a little and feed the throttle in progressively as the clutch comes up. Wheelspin usually means too many revs or too much throttle too early."
+    },
+    {
+      "q": "How can I practise standing starts in iRacing?",
+      "a": "Use a test or hosted session set to a standing start so you can repeat launches, or stop at the pit exit and launch from standstill. Save the replay and watch for rear wheelspin."
+    },
+    {
+      "q": "What happens if I jump the start in iRacing?",
+      "a": "You can get a penalty such as a drive-through or a black flag, depending on the series. Stay still until the green and let your routine handle the launch."
+    }
+  ]
+}
