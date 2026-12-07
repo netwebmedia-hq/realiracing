@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iRacing standing starts: clutch, revs, clean launch</title>
+  <meta name="description" content="How I handle standing starts in iRacing on my MOZA R9 rig: clutch, rev window, throttle feed and how to avoid a jump start penalty." />
+  <link rel="canonical" href="https://realiracing.com/blog/iracing-standing-starts-clutch-revs-clean-launch.html" />
+  <meta property="og:title" content="iRacing standing starts: clutch, revs, clean launch" />
+  <meta property="og:description" content="How I handle standing starts in iRacing on my MOZA R9 rig: clutch, rev window, throttle feed and how to avoid a jump start penalty." />
+  <meta property="og:url" content="https://realiracing.com/blog/iracing-standing-starts-clutch-revs-clean-launch.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://realiracing.com/assets/photos/pedals-cover.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="563" />
+  <meta property="og:image:alt" content="Cover art: a rising series of bars" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://realiracing.com/assets/photos/pedals-cover.jpg" />
+  <link rel="stylesheet" href="blog.css?v=20261123" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "iRacing standing starts: clutch, revs, clean launch",
+    "description": "How I handle standing starts in iRacing on my MOZA R9 rig: clutch, rev window, throttle feed and how to avoid a jump start penalty.",
+    "author": { "@type": "Person", "@id": "https://realiracing.com/#carlos", "name": "Carlos Martinez", "url": "https://realiracing.com/", "sameAs": ["https://www.youtube.com/@realtape","https://www.instagram.com/realiracing"] },
+    "publisher": { "@type": "Organization", "name": "RealIRacing", "url": "https://realiracing.com" },
+    "mainEntityOfPage": "https://realiracing.com/blog/iracing-standing-starts-clutch-revs-clean-launch.html",
+    "image": "https://realiracing.com/assets/photos/pedals-cover.jpg",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07"
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realiracing.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://realiracing.com/blog/"},{"@type":"ListItem","position":3,"name":"iRacing standing starts: clutch, revs, clean launch","item":"https://realiracing.com/blog/iracing-standing-starts-clutch-revs-clean-launch.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ItemList","name":"The gear in this guide","itemListElement":[{"@type":"ListItem","position":1,"name":"MOZA R9 Direct Drive Wheelbase","description":"9 N·m direct drive — the base bolted to my rig right now","url":"https://realiracing.com/blog/iracing-standing-starts-clutch-revs-clean-launch.html#rir-gear"},{"@type":"ListItem","position":2,"name":"MOZA CRP2 Load Cell Pedals","description":"load-cell brake, managed in the same Pit House software","url":"https://realiracing.com/blog/iracing-standing-starts-clutch-revs-clean-launch.html#rir-gear"},{"@type":"ListItem","position":3,"name":"Sim Racing Cockpit / Wheel Stand","description":"a rigid mount matters more than the brand — flex kills FFB detail","url":"https://realiracing.com/blog/iracing-standing-starts-clutch-revs-clean-launch.html#rir-gear"}]}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does iRacing use standing starts?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Most road races use rolling starts, but some series and cars use standing starts, and hosted sessions can be set to start from a standstill. Check the session details before you join." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I stop wheelspin on an iRacing standing start?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Lower your launch revs a little and feed the throttle in progressively as the clutch comes up. Wheelspin usually means too many revs or too much throttle too early." }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I practise standing starts in iRacing?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Use a test or hosted session set to a standing start so you can repeat launches, or stop at the pit exit and launch from standstill. Save the replay and watch for rear wheelspin." }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if I jump the start in iRacing?",
+      "acceptedAnswer": { "@type": "Answer", "text": "You can get a penalty such as a drive-through or a black flag, depending on the series. Stay still until the green and let your routine handle the launch." }
+    }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">
+      <svg class="nav-logo-wheel" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#e8ff00" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#2a2d35" stroke-width="7"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#e8ff00" stroke-width="2" stroke-dasharray="14 56" stroke-dashoffset="-10"/>
+        <line x1="20" y1="20" x2="7" y2="24" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="33" y2="16" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="20" y2="34" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#e8ff00"/>
+      </svg>
+      <span>Real</span>IRacing
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#media">Media</a></li>
+      <li><a href="/#content">Content</a></li>
+      <li><a class="active" href="/blog/">Blog</a></li>
+      <li><a href="/packs/">Setup Packs</a></li>
+      <li><a href="/forum/">Forum</a></li>
+      <li><a href="/gear.html">My Rig</a></li>
+      <li><a href="/#platforms">Platforms</a></li>
+      <li><a class="nav-cta" href="https://www.youtube.com/@realtape" target="_blank">Subscribe</a></li>
+    </ul>
+  </nav>
+
+  <main class="article-wrap">
+    <p class="section-label">Technique · Starts</p>
+    <h1>iRacing standing starts: clutch, revs, clean launch</h1>
+    <div class="article-meta">
+      <span class="author"><a href="https://dongaston.com/" rel="noopener" style="color:inherit">Carlos Martinez</a></span>
+      <span class="dot">·</span>
+      <span>Updated December 7, 2026</span>
+      <span class="dot">·</span>
+      <span>8 min read</span>
+      <span class="dot">·</span>
+      <a class="meta-gear" href="#rir-gear">Gear picks ↓</a>
+    </div>
+
+        <figure class="article-photo">
+          <img src="/assets/photos/pedals-cover.jpg" width="1000" height="563" alt="Cover art: a rising series of bars" srcset="/assets/photos/pedals-cover-sm.jpg 560w, /assets/photos/pedals-cover.jpg 1000w" sizes="(max-width: 760px) 100vw, 712px" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption>Illustration: RealiRacing</figcaption>
+        </figure>
+
+    <div class="article-body">
+      <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Some links on this page may earn RealIRacing a commission at no extra cost to you. Gear I personally race on is called out as such; other picks are researched recommendations.</p>
+
+      
+
+      <p class="article-lead">The first time I sat on a standing-start grid in iRacing, I held the throttle flat, dumped the clutch when the lights changed and watched the car light up its rear tyres while three cars drove past me. By the first corner I was ninth instead of fourth. It took me a handful of practice sessions to work out that the start is a small skill of its own, with a few moving parts that you can rehearse until they become routine.</p>
+
+      <p>This is how I approach it on my rig: a <a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9</a> base (~9 N·m), <a href="https://www.amazon.com/dp/B0DSHYFW1V?tag=realiracing-20" data-aff="moza-crp2" target="_blank" rel="sponsored noopener">CRP2</a> load-cell pedals and a fixed aluminium cockpit. The rig matters less than you would think for a start, but a rigid cockpit does make one thing easier: your foot stays in the same place on the clutch every time, so the release feels repeatable.</p>
+
+      <h2>Which races actually use standing starts</h2>
+
+      <p>Most iRacing road races use rolling starts, so you may go weeks without needing any of this. Standing starts show up in some series and cars, with some open-wheel and Formula classes being the usual examples, and hosted sessions can switch to a standing start on request. Check the session info before you join, because the grid procedure is different and you do not want to learn it with a field of cars around you.</p>
+
+      <h2>The sequence on the grid</h2>
+
+      <p>For a car with a clutch, the routine is the same every time. If you build the routine into muscle memory, you stop thinking about it and can watch the lights instead.</p>
+
+      <ol>
+        <li>Press the clutch pedal fully down (or hold the paddle clutch, if your wheel has one) before the cars are released.</li>
+        <li>Select first gear and confirm it on the dash or the gear indicator.</li>
+        <li>Bring the revs to your target window and hold them steady with a small, constant throttle input.</li>
+        <li>Watch the start lights, not the tachometer. Your revs should already be stable by then.</li>
+        <li>Release the clutch smoothly as the lights go out while feeding the throttle in progressively.</li>
+      </ol>
+
+      <p>The word that matters in that list is smoothly. A clutch release that is too quick drops the revs and bogs the car. A release that is too slow wastes the first second of the race, and the cars behind you will not wait.</p>
+
+      <h2>Finding the rev window</h2>
+
+      <p>Every car has a different sweet spot, and I do not trust any number I read in a forum without testing it. The pattern is consistent, though. Too few revs and the engine bogs or stalls as the clutch comes up. Too many and the rear tyres spin, the car goes sideways or simply fails to accelerate, and you lose time to the cars that launched cleanly.</p>
+
+      <p>To find your window, pick a starting rev figure for the car, run a few launches, and move it a little up or down after each one. Write the number down. I keep a note per car, which fits well with the habit I describe in <a href="sim-racing-logbook-what-to-write-after-each-session.html">sim racing logbook: what to write after each session</a>. After two or three sessions the note stops changing and you have a number you trust.</p>
+
+      <div class="tip-box">
+        <span class="box-label">Practice tip</span>
+        <p>Change one thing per launch: either the revs or the release speed, never both. Otherwise you cannot tell which change made the difference.</p>
+      </div>
+
+      <h2>Throttle feed and wheelspin</h2>
+
+      <p>Once the clutch is fully released, the car is still in a fragile moment. The tyres are cold or only lightly warmed, the weight is moving to the rear and the grip is limited. Stabbing the throttle here makes wheelspin. A progressive feed, adding throttle as the car starts to move and as the rear squats, keeps the tyres hooked up.</p>
+
+      <p>This is where pedal quality helps. The CRP2 throttle gives me a fairly long, controllable travel, so I can hold a small input and add to it. A pedal with a very short or spongy throttle makes this harder, and the <a href="best-sim-racing-pedals-iracing-2026.html">best sim racing pedals for iRacing in 2026</a> guide goes into what to look for. If you are already using a load-cell brake like the one on the CRP2 (~a load cell measures the force you apply), the same idea applies: you train a pressure and the pedal reads it.</p>
+
+      <h3>What wheelspin tells you</h3>
+
+      <p>If the rear steps out or the car shudders in the first metres, you gave it too much throttle too early, or your revs were above the window. If the engine sags and the car crawls, the revs were too low or the clutch came up too fast. Treat each symptom as feedback. It will tell you which of your two variables to change next.</p>
+
+      <h2>Auto-clutch, anti-stall and launch help</h2>
+
+      <p>Some cars in iRacing can use an auto-clutch option in the settings, and some have anti-stall behaviour. This varies by car, so do not assume the car you race has either. I try the car with the aids off first so I understand its behaviour, then decide whether I want the help. There is nothing wrong with using it. It just changes what you practice, because the aid may handle the clutch while you still have to manage the throttle and the rev window.</p>
+
+      <p>If you rely on an aid, run a few launches with it on and a few with it off, and compare the replays. In some cars the difference is small. In others the aid is clearly more consistent than my own clutch release, and I leave it on.</p>
+
+      <h2>How I practise starts without wasting a race</h2>
+
+      <p>A real race gives you one start per session at best, so I do not use races to learn this. Two options work well for me.</p>
+
+      <ul>
+        <li>A test or hosted session set to a standing start, where I can restart the session as often as I like.</li>
+        <li>A practice session where I stop at the pit exit line and launch from standstill, which copies the clutch and throttle routine, although it lacks the other cars.</li>
+      </ul>
+
+      <p>After each launch I save the replay and watch it back from outside the car. The replay and the telemetry make wheelspin easy to spot: you can see the rear tyres spinning against the car's actual speed. If you also work through shorter sessions, my <a href="thirty-minute-iracing-session-plan-when-time-is-short.html">thirty-minute iRacing session plan</a> has room for a block of launch practice.</p>
+
+      <h2>Avoiding a jump start</h2>
+
+      <p>iRacing penalises cars that move before the green, and the penalty can be a drive-through or a black flag depending on the series. The temptation is to anticipate the lights and release the clutch a hair early. Do not do it. A clean start that is a few tenths slower beats a penalty that costs a lap. Hold the car still until the lights tell you to go, and let your preparation do the work.</p>
+
+      <p>I also keep my hand off the paddles and the shifter until I am ready to launch, because an accidental input in the last second is a common way to roll forward. My cockpit is fixed, so there is no flex or sliding to blame: if the car moved, it was me.</p>
+
+      <h2>Force feedback and the first few metres</h2>
+
+      <p>Force feedback during a launch is mostly quiet. As the car accelerates, the wheel will go light if the front axle unloads, and you may feel the rear snap if the tyres break away. If you want a refresher on what those signals mean, <a href="iracing-force-feedback-explained.html">iRacing force feedback explained</a> covers how to read the wheel. For the settings I run on the R9 itself, see my <a href="moza-r9-iracing-settings.html">MOZA R9 iRacing settings</a> post.</p>
+
+      <h2>A short checklist before the lights</h2>
+
+      <ul>
+        <li>Clutch fully pressed, first gear selected.</li>
+        <li>Revs held steady in the window I noted for this car.</li>
+        <li>Eyes on the lights, foot still, hands relaxed.</li>
+        <li>Smooth clutch release, throttle added progressively.</li>
+        <li>Replay saved so I can check for wheelspin afterwards.</li>
+      </ul>
+
+      <p>I run through this list silently on every standing start. It takes a few seconds, it keeps me from fixating on the cars next to me, and over time it turns a stressful moment into one I recognise. The start still has surprises, but fewer of them than it used to, and the surprises that remain are the ones that make racing interesting.</p>
+
+      
+      <div class="tip-box rir-pitstop-callout">
+        <span class="box-label">From the RealiRacing shop</span>
+        <p><strong>Before your next session, free up your rig.</strong> NWM PitStop is the clean-up + stream-priority script set we run before every session &mdash; our own product, not a third-party pick. <a href="/packs/nwm-pitstop.html?utm_source=realiracing&amp;utm_medium=blog_callout&amp;utm_campaign=pitstop&amp;utm_content=iracing-standing-starts-clutch-revs-clean-launch">See NWM PitStop &rarr;</a></p>
+      </div>
+
+      <div id="rir-gear"><div class="gear-box">
+        <span class="box-label">The gear in this guide</span>
+        <div class="table-scroll">
+          <table class="gear-table">
+            <thead><tr><th scope="col">Pick</th><th scope="col">Why it made the list</th><th scope="col">Tested?</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9 Direct Drive Wheelbase</a></th><td>9 N·m direct drive — the base bolted to my rig right now</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/dp/B0DSHYFW1V?tag=realiracing-20" data-aff="moza-crp2" target="_blank" rel="sponsored noopener">MOZA CRP2 Load Cell Pedals</a></th><td>load-cell brake, managed in the same Pit House software</td><td><span class="rig-badge rig-badge--rec">Researched pick</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=sim+racing+cockpit+stand&amp;tag=realiracing-20" data-aff="cockpit" target="_blank" rel="sponsored noopener">Sim Racing Cockpit / Wheel Stand</a></th><td>a rigid mount matters more than the brand — flex kills FFB detail</td><td><span class="rig-badge rig-badge--rec">Researched pick</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aff-note">As an Amazon Associate I earn from qualifying purchases. Some links are affiliate links — I may earn a commission at no cost to you.</p>
+      </div></div>
+
+      <div class="cta-box">
+        <h3>Watch it, don't just read about it</h3>
+        <p>I stream and upload iRacing races on my MOZA R9 rig — real laps, real force feedback, real mistakes. See the gear from this guide working before you spend a cent.</p>
+        <a class="btn-primary" href="https://www.youtube.com/@realtape" target="_blank">▶ Subscribe on YouTube</a>
+      </div>
+      <div class="cta-box rir-pack-cta">
+        <h3>Skip the trial and error</h3>
+        <p>The force-feedback, pedal and baseline settings I actually race, written up as setup packs for MOZA, iRacing, ACC and Le Mans Ultimate. The opening section of each pack is free to read.</p>
+        <a class="btn-primary" href="/packs/">See the setup packs &rarr;</a>
+      </div>
+      <div class="cta-box rir-join-box">
+        <h3>Free FFB tuning checklist</h3>
+        <p>The order I tune force feedback in, from rig to wheelbase software to iRacing, plus the clipping check. Enter your email and the checklist opens right here. No spam, unsubscribe anytime.</p>
+        <form class="rir-join" method="post" novalidate data-api="https://netwebmedia.com/api/public/forms/submit" data-form="hub-realiracing-ffb" data-source="blog-ffb-checklist" data-campaign="ffb-checklist" data-dl="/ffb-checklist.html" data-ok="You're in. Here's your checklist:" data-bad="Enter a valid email." data-err="Something went wrong. Please try again.">
+          <div class="jr"><input id="rir-join-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@email.com" aria-label="Email address"><button class="btn-primary" type="submit">Send me the checklist</button></div>
+          <input class="hp" type="text" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="jm" role="status" aria-live="polite"></p>
+          <p class="fine">See the <a href="/privacy.html">privacy notice</a>.</p>
+        </form>
+      </div>
+
+      <h2>FAQ</h2>
+
+      <div class="faq-item">
+        <h3>Does iRacing use standing starts?</h3>
+        <p>Most road races use rolling starts, but some series and cars use standing starts, and hosted sessions can be set to start from a standstill. Check the session details before you join.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How do I stop wheelspin on an iRacing standing start?</h3>
+        <p>Lower your launch revs a little and feed the throttle in progressively as the clutch comes up. Wheelspin usually means too many revs or too much throttle too early.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How can I practise standing starts in iRacing?</h3>
+        <p>Use a test or hosted session set to a standing start so you can repeat launches, or stop at the pit exit and launch from standstill. Save the replay and watch for rear wheelspin.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What happens if I jump the start in iRacing?</h3>
+        <p>You can get a penalty such as a drive-through or a black flag, depending on the series. Stay still until the green and let your routine handle the launch.</p>
+      </div>
+    </div>
+  </main>
+
+  <div class="related">
+    <h2>Keep reading</h2>
+    <div class="related-grid">
+      <a class="related-card" href="endurance-racing-driver-swaps-iracing.html"><span>Technique</span>Endurance Racing and Driver Swaps on iRacing: A Practical Guide</a>
+      <a class="related-card" href="fuel-saving-technique-iracing.html"><span>Technique</span>Fuel Saving Technique on iRacing: Stretching a Stint Without Losing the Race</a>
+      <a class="related-card" href="iracing-practice-session-plan-45-minutes.html"><span>Technique</span>A 45-Minute iRacing Practice Plan That Actually Sticks</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 RealIRacing · iRacing User: <strong>Carlos Martinez9</strong></p>
+    <p style="margin-top:6px;font-size:0.78rem;">
+      <a href="/">Home</a> · <a href="/blog/">Blog</a> ·
+      <a href="https://realiracing.com/go/" target="_blank">realiracing.com/go</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/contact.html">Contact</a>
+    </p>
+    <p class="dg-credit" style="margin-top:8px;font-size:0.78rem;text-align:center">A <a href="https://dongaston.com/" rel="noopener" style="color:inherit;text-decoration:underline">Don Gast&oacute;n</a> company</p>
+  <div class="nwm-credit" style="flex:1 1 100%;width:100%;box-sizing:border-box;margin-top:14px;padding-top:10px;border-top:1px solid rgba(128,128,128,.25);font-size:12px;line-height:1.6;text-align:center;opacity:1">Made by <a href="https://netwebmedia.com/?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;text-decoration:underline">NetWebMedia</a> · est. 2006 · <a class="nwm-credit-cta" href="https://netwebmedia.com/free-audit.html?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;font-weight:600;text-decoration:underline;white-space:nowrap">Want a site like this? Get a free audit →</a></div>
+  </footer>
+
+  <script src="/js/ga4.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/affiliates.js" defer></script>
+  <script src="/js/join.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (typeof renderGearBox === 'function') {
+        renderGearBox('rir-gear', ["moza-r9","moza-crp2","cockpit"], 'The gear in this guide');
+      }
+      if (window.RIR_AFF) { RIR_AFF.hydrateLinks(); }
+    });
+  </script>
+
+</body>
+</html>
