@@ -1,0 +1,146 @@
+{
+  "slug": "iracing-cold-tyres-out-lap-first-lap",
+  "tag": "Technique · Racecraft",
+  "author": "Carlos Martinez",
+  "readTime": "7 min read",
+  "title": "Cold tyres in iRacing: driving the out lap and lap one",
+  "description": "Why cold tyres bite in iRacing and how I drive the out lap, turn one on lap one and the lap after a pit stop without throwing it away.",
+  "published": "2026-12-08",
+  "dateLabel": "December 8, 2026",
+  "gearKeys": [
+    "moza-r9",
+    "moza-crp2"
+  ],
+  "sections": [
+    {
+      "p": "You leave the pits in an MX-5, see a clear track and brake for the first slow corner exactly where you braked ten minutes ago on a warm set. The front tyres do not have it yet. The car pushes straight on, you come off the brake out of reflex, and the session is over before it started. Most of us have done some version of this, and almost always on the out lap rather than a hot lap."
+    },
+    {
+      "p": "Cold tyres are the least glamorous part of sim racing and one of the most expensive in incident points. iRacing models tyre temperature, so every time you leave the pits or start a race, you are driving on rubber that has not reached its working window. This guide is how I approach those first laps on my rig: a MOZA R9 (~9 N·m) direct drive base, MOZA CRP2 load-cell pedals and a fixed aluminium-profile cockpit."
+    },
+    {
+      "h2": "Why cold tyres bite"
+    },
+    {
+      "p": "Grip comes from the tyre working in a temperature range. Below it, the rubber is harder and slides earlier, so the same brake pressure and the same steering angle that worked on a warm set now ask for more grip than the tyre can give. Pressures also start lower and rise as the carcass heats up, which changes how the tyre sits on the road over the first lap or two."
+    },
+    {
+      "p": "The tricky part is that nothing on screen tells you this in the moment. The track looks the same, the car sounds the same, and your braking markers are still there. Only the tyre is different. If you want the basics of what temperatures and pressures mean in the garage, start with <a href=\"iracing-tyre-temps-and-pressures-basic-setup.html\">iRacing tyre temps and pressures</a>."
+    },
+    {
+      "tip": "Treat the first lap out of the pits as a different car. Same track, same markers, less grip.",
+      "tipLabel": "Rule of thumb"
+    },
+    {
+      "h2": "The out lap routine I use"
+    },
+    {
+      "p": "My out lap is boring on purpose. The goal is to arrive at the start line of the first flying lap with tyres closer to their window and zero incident points, not to save half a second."
+    },
+    {
+      "olist": [
+        "Leave the pit exit, merge cleanly and check the relative for faster cars before doing anything else.",
+        "Brake early and progressively for every corner, building pressure over a longer distance instead of a sharp stab. On load-cell pedals this is easy to feel: I press less hard, for longer.",
+        "Load the tyres in corners at moderate speed. Cornering and braking put far more energy into the tyre than anything else you can do.",
+        "Accelerate smoothly out of slow corners. Cold rear tyres spin up easily, especially in high-torque cars.",
+        "Keep the last third of the lap clean and steady so the first flying lap starts from a stable car."
+      ]
+    },
+    {
+      "h2": "What weaving does and does not do"
+    },
+    {
+      "p": "Everyone weaves on the straights behind the safety car, and it is not useless, but it does far less than people think. A gentle side-to-side motion puts a little load through the tyre. Real braking and real cornering put much more. On an out lap, a few firm, early braking zones do more for tyre temperature than a whole straight of weaving."
+    },
+    {
+      "p": "Weaving also has a cost online. On a crowded out lap or a pace lap, sudden lateral moves are how people get collected. If there are cars around, I drive straight and do my warming in the braking zones."
+    },
+    {
+      "h2": "Braking margin on cold tyres"
+    },
+    {
+      "p": "The most common cold-tyre mistake is braking at the hot-lap marker with hot-lap pressure. Two things help. Move your braking point earlier, and do not hit peak pressure straight away. Build into it. On my CRP2 I aim for a smooth ramp rather than the spike I would use on a qualifying lap."
+    },
+    {
+      "p": "Also watch for front lock-ups. A cold front tyre locks earlier, and a lock-up flat-spots it before it has even warmed up. If your wheelbase is set to give you a clear sense of the front going light, you will feel it before the tyre smokes. My force feedback baseline is in <a href=\"moza-r9-iracing-settings.html\">MOZA R9 settings for iRacing</a>."
+    },
+    {
+      "h2": "Turn one, lap one"
+    },
+    {
+      "p": "At a race start, every car on the grid is on cold tyres at the same time, heading into the same corner. Some drivers brake as if it were a qualifying lap. That is why turn one on lap one is the corner where most avoidable incidents happen in my races."
+    },
+    {
+      "list": [
+        "Brake earlier than your normal marker and expect the car in front to brake even earlier than that.",
+        "Leave space on the inside and outside. A cold car that understeers goes wide; one that oversteers swaps ends.",
+        "Do not plan a pass into turn one unless it is handed to you. Positions are easier to win on lap three, when tyres are working and the field has spread out.",
+        "After turn one, give the tyres the rest of the lap before you lean on them fully."
+      ]
+    },
+    {
+      "p": "Qualifying is a different story because you usually get an out lap before the timed laps. I wrote about building that lap in <a href=\"iracing-qualifying-best-practices-pace.html\">iRacing qualifying best practices</a>."
+    },
+    {
+      "h2": "Reading tyre temperatures in the car"
+    },
+    {
+      "p": "iRacing shows tyre information in the black boxes and in the garage after a run. During a session I check the tyre page in the pits after a few laps to see whether the temperatures across the tread look even and whether the pressures have risen to where the setup expects them. I do not stare at numbers on track. The useful lesson is how many corners it takes before the car feels normal again, and that number is different for every car and track."
+    },
+    {
+      "p": "Track temperature matters too. A cool morning session and a hot afternoon one will not warm your tyres at the same speed, and iRacing's dynamic track changes grip over a session as well. If the grip feels different from yesterday, read <a href=\"iracing-dynamic-track-rubber-marbles-track-temperature.html\">dynamic track, rubber and temperature</a> before you blame the setup."
+    },
+    {
+      "h2": "Cold tyres after a pit stop"
+    },
+    {
+      "p": "The same rule applies in the middle of a race. Fresh tyres after a stop are cold, even if your old set was perfectly warm two minutes ago. The out lap after a stop is where people throw away the time they gained in the pits. Drive it like the first out lap of the session: early, progressive braking and smooth exits, then build back up."
+    },
+    {
+      "tip": "Count corners, not laps. Note how many corners it takes before the car feels normal on fresh tyres, and use that number as your patience budget next time.",
+      "tipLabel": "Practice drill"
+    },
+    {
+      "h2": "A short checklist before you leave the pits"
+    },
+    {
+      "p": "Most cold-tyre incidents are decided before the car even moves, by the plan you take out of the pit box. Before I press the clutch and pull away, I run through a few questions in my head. They take a few seconds and save a lot of resets."
+    },
+    {
+      "list": [
+        "Is this an out lap, a race start or a stop? Each one has its own risk, and the race start is the busiest.",
+        "Where are the first two heavy braking zones? Those are the places to brake early and build heat.",
+        "Is the track cooler than last session? Expect the tyres to take longer to come in.",
+        "Who is around me on the relative? If the track is busy, drive straight and skip the weaving.",
+        "How many corners did this car need last time before it felt normal? That is how long to stay patient."
+      ]
+    },
+    {
+      "p": "None of this needs a spreadsheet. After a few sessions in the same car, the answers become automatic and the out lap stops being the lap where things go wrong."
+    },
+    {
+      "h2": "Hardware that helps you feel it"
+    },
+    {
+      "p": "You do not need expensive gear to drive cold tyres well, but two things make it easier. Load-cell pedals let you control brake pressure by force instead of pedal travel, which makes building pressure progressively much more repeatable. A direct drive wheelbase gives you clearer detail when the front tyres start to slide. Neither replaces the habit of braking early on the first lap."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does iRacing simulate cold tyres?",
+      "a": "Yes. iRacing models tyre temperature, so tyres leave the pits cold and grip builds as they warm up over the first lap or so. Pressures also rise as the tyres heat."
+    },
+    {
+      "q": "Does weaving warm up tyres in iRacing?",
+      "a": "A little, but braking and cornering put much more energy into the tyres. On an out lap, firm early braking zones do more than weaving, and weaving near other cars adds risk."
+    },
+    {
+      "q": "How do I avoid crashing in turn one on lap one?",
+      "a": "Brake earlier than your normal marker, expect the car in front to brake even earlier, leave space on both sides and save passing for later laps when tyres are working."
+    },
+    {
+      "q": "Are fresh tyres after a pit stop cold?",
+      "a": "Yes. New tyres fitted at a stop start cold, so drive the out lap after the stop with early, progressive braking and smooth exits until the car feels normal again."
+    }
+  ]
+}
