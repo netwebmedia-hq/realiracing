@@ -1,0 +1,131 @@
+{
+  "slug": "sim-racing-summer-heat-keep-rig-and-driver-cool",
+  "tag": "Rig Setup · Comfort",
+  "author": "Carlos Martinez",
+  "readTime": "7 min read",
+  "title": "Sim racing in summer heat: keeping your rig and you cool",
+  "description": "Hot room, warm wheelbase, sweaty hands. How I keep a MOZA R9 rig, the PC and myself working through long iRacing stints in summer.",
+  "published": "2026-12-09",
+  "dateLabel": "December 9, 2026",
+  "gearKeys": [
+    "moza-r9",
+    "moza-crp2",
+    "cockpit"
+  ],
+  "sections": [
+    {
+      "p": "December here in the Southern Hemisphere means summer, and the first properly hot evening of the season always teaches me the same lesson. Forty minutes into an iRacing race the wheel rim feels slick, my shirt is stuck to the seat, the PC fans are louder than the engine note and, on one memorable night, the force feedback felt a little softer in the last ten laps than it did at the start. None of that is a hardware fault. It is heat, and a sim rig in a small room collects a lot of it."
+    },
+    {
+      "p": "This is what I do on my own rig, a MOZA R9 wheelbase at ~9 N·m, CRP2 pedals and a fixed aluminium profile cockpit, to keep the base, the PC and the driver working when the room gets warm. Nothing here is exotic. Most of it costs nothing."
+    },
+    {
+      "h2": "Why heat matters more on a sim rig than at a desk"
+    },
+    {
+      "p": "A normal desk setup has one heat source: the PC. A sim rig adds a direct drive motor that works hard for the whole race, plus a driver who is physically busy, braking hard into every corner and holding the wheel against the force feedback. Put all three in a small room with the door closed so the family does not hear the engine sounds, and the temperature climbs steadily through a long stint."
+    },
+    {
+      "p": "That shows up in three places: the wheelbase, the computer and you. Each one has its own fix."
+    },
+    {
+      "h2": "The wheelbase: watch the temperature, keep the vents clear"
+    },
+    {
+      "p": "Direct drive bases get warm in long sessions. That is normal. The motor is producing torque continuously, and the stronger your force feedback settings, the more it works. MOZA Pit House shows the base temperature, and I keep it open on the second screen for the first hot races of the season just to learn how my base behaves in my room. Like most direct drive bases, the R9 has protection that can reduce torque if it gets too hot, which is exactly what you want from a safety point of view and exactly what you do not want on the final lap."
+    },
+    {
+      "list": [
+        "Keep the vents clear. Check that no cable bundle, towel or bracket is sitting against the base housing. I re-routed mine when I tidied the rig; the <a href=\"sim-rig-cable-management-guide.html\">cable management guide</a> covers how.",
+        "Give it air. A small desk fan pointed loosely at the rig moves enough air around the base to help, and it helps you too.",
+        "Lower the strength a little for long stints. Dropping overall force feedback by a few percent for an endurance race reduces the work the motor does. You lose almost nothing in feel. My baseline settings are in <a href=\"moza-r9-iracing-settings.html\">MOZA R9 iRacing settings</a>.",
+        "Avoid clipping. Force feedback that is clipping all the time makes the base work hard while giving you less information. If you are not sure what clipping is, read <a href=\"iracing-force-feedback-explained.html\">iRacing force feedback explained</a>."
+      ]
+    },
+    {
+      "tip": "Run one practice session of ~45 minutes on a hot evening with Pit House open and note how warm the base gets. That single test tells you more about your room than any general advice.",
+      "tipLabel": "Rig tip"
+    },
+    {
+      "h2": "The PC: the bigger heat source in the room"
+    },
+    {
+      "p": "In my experience the computer heats the room more than the wheelbase does. A graphics card pushing high frame rates on a triple screen or a high refresh monitor turns a lot of electricity into warm air, and that air goes straight into the same small room you are sitting in."
+    },
+    {
+      "list": [
+        "Clean the dust filters before summer starts. It takes five minutes and the fans run quieter afterwards.",
+        "Cap the frame rate to what your monitor can show. Rendering frames you never see just makes heat.",
+        "Keep the PC case off the carpet and away from the wall so it can breathe.",
+        "If the PC sits right next to the seat, point its exhaust away from you."
+      ]
+    },
+    {
+      "h2": "The driver: grip, sweat and focus"
+    },
+    {
+      "p": "This is the part people forget. Your hands are the interface between you and the car. When they sweat, grip on the rim changes, you squeeze harder to compensate, and your forearms get tired sooner. Heat also costs concentration, and concentration is what keeps you off the wall in the last stint of a race."
+    },
+    {
+      "list": [
+        "Wear gloves. Thin sim racing or cycling gloves keep the grip consistent from the first lap to the last, and they protect the rim from sweat.",
+        "Put a fan on yourself. Aimed at your face and chest, even a cheap fan makes a long race feel noticeably easier.",
+        "Keep water within reach, in a bottle with a lid. Spills and electronics do not mix.",
+        "Dress for it. Light clothing, and nothing that traps heat against the seat.",
+        "Ventilate the room between races. Open the window or the door for a few minutes while you look at the results."
+      ]
+    },
+    {
+      "h2": "Pedals and cockpit: small checks after a hot week"
+    },
+    {
+      "p": "Heat does not usually cause problems for the pedals or the frame, but a hot spell is a good moment for a quick look, because you will be spending more time in the seat than usual. On my CRP2 set I check that the pedal plate bolts are still tight, since long braking-heavy sessions can work things loose, and I wipe the pedal faces if I have been racing in socks. On the aluminium cockpit I check the seat bolts and the wheelbase mount. A rig that flexes makes you grip harder, and gripping harder in the heat is the exact problem you are trying to avoid."
+    },
+    {
+      "h2": "A simple routine before a hot race"
+    },
+    {
+      "p": "Over a couple of summers this has settled into a short routine I run before any race longer than half an hour on a warm evening. It takes about two minutes and it has saved me from at least one fade in the closing laps."
+    },
+    {
+      "olist": [
+        "Open the window or door for a few minutes before the session to let the warm air out.",
+        "Switch on the fan and aim it at the seat, not at the monitors.",
+        "Glance at the base vents and the PC intake to make sure nothing is blocking them.",
+        "Load the lighter force feedback profile if the race is long, and the normal one for sprints.",
+        "Fill the water bottle, put the gloves on and close the lid on anything that could spill.",
+        "Open Pit House on the second screen if it is the first hot race of the season."
+      ]
+    },
+    {
+      "p": "The point of a routine is that you do not have to think about it when the grid is forming. Heat creeps up slowly over a race, and by the time you notice it in your hands or in the wheel, you are already in the part of the race where mistakes cost the most. Doing the boring checks before the green flag means the only thing you have to manage after it is the car."
+    },
+    {
+      "h2": "Planning longer races in summer"
+    },
+    {
+      "p": "If you are entering an endurance event in the hot months, plan for the heat the same way a real team plans for a hot track. Practise at the same time of day as the race, so the room temperature matches. Agree with your teammates on stint lengths that leave room to step away, drink something and let the rig breathe. And run your final setup test on a warm evening, not on the cool night when everything works perfectly."
+    },
+    {
+      "p": "None of this takes much effort. A fan, a pair of gloves, clear vents and a slightly softer force feedback setting for long races are enough to keep my rig, my PC and me consistent all summer. The pace you have on a cool night is still there on a hot one, as long as the heat is not taking it away from you lap by lap."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do direct drive wheelbases overheat in summer?",
+      "a": "Direct drive bases get warm during long sessions, especially in a hot room with strong force feedback settings. Most have protection that can reduce torque if they get too hot. Keeping the vents clear, adding a fan and lowering strength slightly for long stints helps."
+    },
+    {
+      "q": "How can I check my MOZA wheelbase temperature?",
+      "a": "MOZA Pit House shows the base temperature. Keep it open on a second screen during a long practice session on a hot evening to learn how your base behaves in your room."
+    },
+    {
+      "q": "Should I wear gloves for sim racing?",
+      "a": "Gloves keep your grip on the rim consistent when your hands sweat, which means you squeeze less and your forearms tire later. They also protect the rim from sweat."
+    },
+    {
+      "q": "Does my gaming PC make the sim racing room hotter?",
+      "a": "Yes. A PC rendering high frame rates turns a lot of power into heat. Capping the frame rate to what your monitor shows, cleaning dust filters and giving the case room to breathe all reduce the heat it adds to the room."
+    }
+  ]
+}
