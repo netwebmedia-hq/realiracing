@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAM and Storage for iRacing: How much do you actually need?</title>
+  <meta name="description" content="Cut through the confusion: real iRacing RAM and storage needs, what overkill looks like, and how to spend smart on PC memory." />
+  <link rel="canonical" href="https://realiracing.com/blog/ram-storage-iracing-system-requirements.html" />
+  <meta property="og:title" content="RAM and Storage for iRacing: How much do you actually need?" />
+  <meta property="og:description" content="Cut through the confusion: real iRacing RAM and storage needs, what overkill looks like, and how to spend smart on PC memory." />
+  <meta property="og:url" content="https://realiracing.com/blog/ram-storage-iracing-system-requirements.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://realiracing.com/assets/photos/track-pitlane.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="562" />
+  <meta property="og:image:alt" content="Crew working in the pit lane" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://realiracing.com/assets/photos/track-pitlane.jpg" />
+  <link rel="stylesheet" href="blog.css?v=20261123" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "RAM and Storage for iRacing: How much do you actually need?",
+    "description": "Cut through the confusion: real iRacing RAM and storage needs, what overkill looks like, and how to spend smart on PC memory.",
+    "author": { "@type": "Person", "@id": "https://realiracing.com/#carlos", "name": "Carlos Martinez", "url": "https://realiracing.com/", "sameAs": ["https://www.youtube.com/@realtape","https://www.instagram.com/realiracing"] },
+    "publisher": { "@type": "Organization", "name": "RealIRacing", "url": "https://realiracing.com" },
+    "mainEntityOfPage": "https://realiracing.com/blog/ram-storage-iracing-system-requirements.html",
+    "image": "https://realiracing.com/assets/photos/track-pitlane.jpg",
+    "datePublished": "2026-11-09",
+    "dateModified": "2026-11-09"
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realiracing.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://realiracing.com/blog/"},{"@type":"ListItem","position":3,"name":"RAM and Storage for iRacing: How much do you actually need?","item":"https://realiracing.com/blog/ram-storage-iracing-system-requirements.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ItemList","name":"The gear in this guide","itemListElement":[{"@type":"ListItem","position":1,"name":"NVIDIA GeForce RTX 5060 Ti (8 GB)","description":"renders iRacing and NVENC-encodes the stream on the same chip","url":"https://realiracing.com/blog/ram-storage-iracing-system-requirements.html#rir-gear"},{"@type":"ListItem","position":2,"name":"AMD Ryzen 7 5700","description":"8 cores — plenty for iRacing plus OBS on one PC","url":"https://realiracing.com/blog/ram-storage-iracing-system-requirements.html#rir-gear"},{"@type":"ListItem","position":3,"name":"1440p 120 Hz+ G-SYNC Compatible Gaming Monitor","description":"my single-screen setup — high refresh matters more than size","url":"https://realiracing.com/blog/ram-storage-iracing-system-requirements.html#rir-gear"}]}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I run iRacing on 8 GB RAM?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, iRacing alone runs on 8 GB. But if you stream, record, or keep other applications open, 8 GB becomes limiting. A clean single-race session works. Background tasks and streaming will cause slowdowns and memory pressure. 16 GB is the practical minimum for most active iRacing setups." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does iRacing use fast RAM or slow RAM?",
+      "acceptedAnswer": { "@type": "Answer", "text": "iRacing is not memory-bandwidth sensitive on a single 1440p monitor. Standard-speed DDR4 3200 MHz CAS 16 or DDR5 5600 MHz meets its needs. Fast RAM (4000+ MHz) shows no measurable frame rate difference on single-monitor setups. Only high-end multi-monitor or 4K builds benefit from premium RAM speed." }
+    },
+    {
+      "@type": "Question",
+      "name": "How much storage do I need if I record every race?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A 1 TB SSD is practical if you record and keep 1-2 months of video on internal drive. Most content creators back up older files to external USB 3.1 drives to preserve internal drive speed and free space. Budget 3-6 GB per hour of recorded racing depending on resolution and bitrate." }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I upgrade RAM or GPU first for better iRacing performance?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Upgrade GPU first. An RTX 5060 Ti with 16 GB RAM will deliver higher frame rates and better graphics than an RTX 4060 with 32 GB. RAM only affects performance once you hit memory pressure, which is rare during racing. CPU matters more than RAM for frame rate stability." }
+    }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">
+      <svg class="nav-logo-wheel" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#e8ff00" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#2a2d35" stroke-width="7"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#e8ff00" stroke-width="2" stroke-dasharray="14 56" stroke-dashoffset="-10"/>
+        <line x1="20" y1="20" x2="7" y2="24" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="33" y2="16" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="20" y2="34" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#e8ff00"/>
+      </svg>
+      <span>Real</span>IRacing
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#media">Media</a></li>
+      <li><a href="/#content">Content</a></li>
+      <li><a class="active" href="/blog/">Blog</a></li>
+      <li><a href="/packs/">Setup Packs</a></li>
+      <li><a href="/forum/">Forum</a></li>
+      <li><a href="/gear.html">My Rig</a></li>
+      <li><a href="/#platforms">Platforms</a></li>
+      <li><a class="nav-cta" href="https://www.youtube.com/@realtape" target="_blank">Subscribe</a></li>
+    </ul>
+  </nav>
+
+  <main class="article-wrap">
+    <p class="section-label">Hardware · PC Setup</p>
+    <h1>RAM and Storage for iRacing: How much do you actually need?</h1>
+    <div class="article-meta">
+      <span class="author"><a href="https://dongaston.com/" rel="noopener" style="color:inherit">Carlos Martinez</a></span>
+      <span class="dot">·</span>
+      <span>Updated November 9, 2026</span>
+      <span class="dot">·</span>
+      <span>6 min read</span>
+      <span class="dot">·</span>
+      <a class="meta-gear" href="#rir-gear">Gear picks ↓</a>
+    </div>
+
+        <figure class="article-photo">
+          <img src="/assets/photos/track-pitlane.jpg" width="1000" height="562" alt="Crew working in the pit lane" srcset="/assets/photos/track-pitlane-sm.jpg 560w, /assets/photos/track-pitlane.jpg 1000w" sizes="(max-width: 760px) 100vw, 712px" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/User:Just_a_Man" target="_blank" rel="noopener nofollow">Just a Man</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener nofollow">CC BY 4.0</a> · Source: <a href="https://commons.wikimedia.org/wiki/File:TC_Gran_Premio_Coronaci%C3%B3n_2025._Domingo._Post_Carrera_-_37.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a></figcaption>
+        </figure>
+
+    <div class="article-body">
+      <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Some links on this page may earn RealIRacing a commission at no extra cost to you. Gear I personally race on is called out as such; other picks are researched recommendations.</p>
+
+      
+
+      <p class="article-lead">Every PC builder encounters the same question when planning an iRacing rig: how much RAM do I need, and how much storage should I budget for? The honest answer sits between marketing hype and false economy. iRacing is not a memory-intensive sim relative to modern games. A single-monitor, single-race session has modest requirements. But the sim's library of tracks and cars, plus streaming and recording, pushes real systems into territory where 32 GB RAM and 1 TB storage start to make sense for most drivers. This post walks through the actual numbers.</p>
+
+      <h2>Minimum versus practical RAM for iRacing alone</h2>
+
+      <p>iRacing's official minimum is 8 GB RAM. That figure is real. A clean 8 GB system running iRacing on a single 1440p monitor with no streaming, no streaming overlays beyond the delta bar, and a modest FFB setup will not hit a memory ceiling during a race. The sim typically holds 2-3 GB resident memory during load and race. Pageout (spill to disk) is rare on a fresh boot.</p>
+
+      <p>The catch appears when you add secondary tools. A Discord overlay, a web browser with three tabs, Spotify, or even a second monitor with static content can push active memory use to 6-7 GB before iRacing launches. When you add OBS with a 1080p 60 fps stream encoding, expect 8-12 GB total system memory in use during a broadcast race, depending on scene complexity and bitrate. At that point, 8 GB total becomes tight. A system that started with spare headroom shrinks. The first stutter often occurs mid-stream on lap 15 when background tasks compete for cache.</p>
+
+      <div class="tip-box">
+        <span class="box-label">Real-world baseline</span>
+        <p>16 GB RAM is the practical floor for most iRacing drivers, especially those who stream or run overlays. It buys you breathing room and removes the need to close every other application.</p>
+      </div>
+
+      <h2>When 32 GB makes sense and when it doesn't</h2>
+
+      <p>32 GB RAM is popular in iRacing builds. It is also often unnecessary. A single-monitor, non-streaming driver racing clean iRacing sessions will see zero performance gain between 16 GB and 32 GB. Modern Windows 11 with a solid-state drive (SSD) manages memory pressure well. Pageout is predictable and fast on an NVMe drive. Performance degradation from memory pressure is much more obvious on a 5400 RPM hard drive than on any modern SSD.</p>
+
+      <p>The case for 32 GB builds when you also stream, record video in parallel, run multiple monitors with live browser content, or keep a second PC-heavy application open during racing. Streamers who run complex OBS scenes with multiple video filters, motion graphics, chat overlays, or background music sources can consume 10-14 GB during a 2-hour endurance race. At that consumption rate, 16 GB total system memory forces the OS into cache pressure. Race performance stays stable, but your PC feels sluggish on purpose, and alt-tabbing mid-stream becomes a slowdown risk.</p>
+
+      <p>If you race clean, single-monitor, and stream via a dedicated second PC or a hardware encoder, stick with 16 GB. If you stream from one PC with everything open, 32 GB removes a source of second-guessing and gives you room to add new software later.</p>
+
+      <h2>Storage: track library and video files</h2>
+
+      <p>iRacing itself occupies roughly 30-35 GB on disk after a full installation and cache of all active content. That is not the storage bottleneck. The bottleneck is video recording. A single 1-hour iRacing session recorded at 1440p 60 fps using a modern codec (H.264 or H.265) will produce 3-6 GB per hour depending on bitrate and quality settings. An evening of two or three races fills 10-15 GB. A week of streaming clips or race saves adds 50-100 GB. A month of content reaches 200-300 GB. Archiving a single season of endurance racing or competitive league races can exceed 500 GB.</p>
+
+      <p>A 256 GB SSD is barely adequate if iRacing is the only game on the drive. A 512 GB drive leaves you ~450 GB free space after OS and iRacing, which covers 1-2 weeks of recording if you are selective. A 1 TB drive is practical for most streamers and content creators. A 2 TB drive removes the need to manage video files monthly.</p>
+
+      <ul>
+        <li>256 GB SSD: iRacing only, no video recording or selective archive to external drive</li>
+        <li>512 GB SSD: iRacing plus 1-2 weeks of video clips before external backup required</li>
+        <li>1 TB SSD: iRacing, monthly video archive, comfortable margin for OS and other software</li>
+        <li>2 TB SSD: iRacing plus a full season of recorded content on internal drive</li>
+      </ul>
+
+      <div class="tip-box">
+        <span class="box-label">Storage strategy</span>
+        <p>Store long-term video archives on an external USB 3.1 or Thunderbolt drive to keep your iRacing drive from becoming a media vault. Reserve your fast SSD for OS, software, and active work.</p>
+      </div>
+
+      <h2>The GPU and CPU bottleneck is more real than RAM</h2>
+
+      <p>Most iRacing performance gains come from GPU and CPU choice, not memory size. A system with a GPU (like an <a href="https://www.amazon.com/s?k=RTX+5060+Ti+8GB+graphics+card&amp;tag=realiracing-20" data-aff="gpu-rtx-5060-ti" target="_blank" rel="sponsored noopener">RTX 5060 Ti</a> or better) and a modern multi-core CPU (<a href="https://www.amazon.com/s?k=AMD+Ryzen+7+5700+processor&amp;rh=p_89%3AAMD&amp;tag=realiracing-20" data-aff="cpu-ryzen-7-5700" target="_blank" rel="sponsored noopener">Ryzen 7 5700</a> or newer) will hold smooth frame rates at high graphics settings on a single 1440p monitor at 120 Hz with 16 GB RAM. Adding another 16 GB of RAM does not increase frame rate. The same build at 8 GB RAM will drop frames only if memory pressure triggers page swaps during load or if secondary applications consume more than 5 GB during a race. That is rare on a clean system.</p>
+
+      <p>The scenario where RAM speed or latency becomes visible is high-refresh multi-monitor setups. A driver running iRacing at 4K or across triple 1440p monitors on a budget CPU can benefit from faster RAM (3600 MHz CAS 16 or better) because memory bandwidth compounds with GPU stress. For single-monitor racing, standard-speed RAM (3200 MHz) is sufficient.</p>
+
+      <h2>A practical spec checklist</h2>
+
+      <ol>
+        <li>Choose 16 GB RAM as your baseline. Verify your motherboard supports your target speed (3200 MHz or higher).</li>
+        <li>If you stream from one PC, upgrade to 32 GB. If you use a second PC for streaming or encoding, 16 GB is enough.</li>
+        <li>Install iRacing on a 1 TB NVMe SSD and store video archives on an external USB 3.1 drive to keep the internal drive responsive.</li>
+        <li>Prioritize GPU and CPU upgrade over RAM. An RTX 5060 Ti with 16 GB RAM will deliver better iRacing performance than an RTX 4060 with 32 GB.</li>
+        <li>Leave 10-15% free space on your SSD to prevent OS cache pressure and maintain maximum read-write speed.</li>
+      </ol>
+
+      <p>RAM and storage specs matter, but they matter less than frame rate targets and graphics settings. A system tuned for responsive gameplay and clean recording will outperform a system with twice the memory and poor GPU-CPU balance. Budget $60-100 for 16 GB RAM and $80-150 for a 1 TB NVMe SSD. That leaves more to spend on the wheelbase, pedals, or that <a href="best-sim-racing-cockpit-2026.html">cockpit frame</a> that will have a larger effect on lap times.</p>
+
+      
+      <div class="tip-box rir-pitstop-callout">
+        <span class="box-label">From the RealiRacing shop</span>
+        <p><strong>Before your next session, free up your rig.</strong> NWM PitStop is the clean-up + stream-priority script set we run before every session &mdash; our own product, not a third-party pick. <a href="/packs/nwm-pitstop.html?utm_source=realiracing&amp;utm_medium=blog_callout&amp;utm_campaign=pitstop&amp;utm_content=ram-storage-iracing-system-requirements">See NWM PitStop &rarr;</a></p>
+      </div>
+
+      <div id="rir-gear"><div class="gear-box">
+        <span class="box-label">The gear in this guide</span>
+        <div class="table-scroll">
+          <table class="gear-table">
+            <thead><tr><th scope="col">Pick</th><th scope="col">Why it made the list</th><th scope="col">Tested?</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=RTX+5060+Ti+8GB+graphics+card&amp;tag=realiracing-20" data-aff="gpu-rtx-5060-ti" target="_blank" rel="sponsored noopener">NVIDIA GeForce RTX 5060 Ti (8 GB)</a></th><td>renders iRacing and NVENC-encodes the stream on the same chip</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=AMD+Ryzen+7+5700+processor&amp;rh=p_89%3AAMD&amp;tag=realiracing-20" data-aff="cpu-ryzen-7-5700" target="_blank" rel="sponsored noopener">AMD Ryzen 7 5700</a></th><td>8 cores — plenty for iRacing plus OBS on one PC</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=1440p+144hz+g-sync+compatible+gaming+monitor&amp;tag=realiracing-20" data-aff="monitor-1440p-120" target="_blank" rel="sponsored noopener">1440p 120 Hz+ G-SYNC Compatible Gaming Monitor</a></th><td>my single-screen setup — high refresh matters more than size</td><td><span class="rig-badge">Raced on</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aff-note">As an Amazon Associate I earn from qualifying purchases. Some links are affiliate links — I may earn a commission at no cost to you.</p>
+      </div></div>
+
+      <div class="cta-box">
+        <h3>Watch it, don't just read about it</h3>
+        <p>I stream and upload iRacing races on my MOZA R9 rig — real laps, real force feedback, real mistakes. See the gear from this guide working before you spend a cent.</p>
+        <a class="btn-primary" href="https://www.youtube.com/@realtape" target="_blank">▶ Subscribe on YouTube</a>
+      </div>
+      <div class="cta-box rir-pack-cta">
+        <h3>Skip the trial and error</h3>
+        <p>The force-feedback, pedal and baseline settings I actually race, written up as setup packs for MOZA, iRacing, ACC and Le Mans Ultimate. The opening section of each pack is free to read.</p>
+        <a class="btn-primary" href="/packs/">See the setup packs &rarr;</a>
+      </div>
+      <div class="cta-box rir-join-box">
+        <h3>Free FFB tuning checklist</h3>
+        <p>The order I tune force feedback in, from rig to wheelbase software to iRacing, plus the clipping check. Enter your email and the checklist opens right here. No spam, unsubscribe anytime.</p>
+        <form class="rir-join" method="post" novalidate data-api="https://netwebmedia.com/api/public/forms/submit" data-form="hub-realiracing-ffb" data-source="blog-ffb-checklist" data-campaign="ffb-checklist" data-dl="/ffb-checklist.html" data-ok="You're in. Here's your checklist:" data-bad="Enter a valid email." data-err="Something went wrong. Please try again.">
+          <div class="jr"><input id="rir-join-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@email.com" aria-label="Email address"><button class="btn-primary" type="submit">Send me the checklist</button></div>
+          <input class="hp" type="text" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="jm" role="status" aria-live="polite"></p>
+          <p class="fine">See the <a href="/privacy.html">privacy notice</a>.</p>
+        </form>
+      </div>
+
+      <h2>FAQ</h2>
+
+      <div class="faq-item">
+        <h3>Can I run iRacing on 8 GB RAM?</h3>
+        <p>Yes, iRacing alone runs on 8 GB. But if you stream, record, or keep other applications open, 8 GB becomes limiting. A clean single-race session works. Background tasks and streaming will cause slowdowns and memory pressure. 16 GB is the practical minimum for most active iRacing setups.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Does iRacing use fast RAM or slow RAM?</h3>
+        <p>iRacing is not memory-bandwidth sensitive on a single 1440p monitor. Standard-speed DDR4 3200 MHz CAS 16 or DDR5 5600 MHz meets its needs. Fast RAM (4000+ MHz) shows no measurable frame rate difference on single-monitor setups. Only high-end multi-monitor or 4K builds benefit from premium RAM speed.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How much storage do I need if I record every race?</h3>
+        <p>A 1 TB SSD is practical if you record and keep 1-2 months of video on internal drive. Most content creators back up older files to external USB 3.1 drives to preserve internal drive speed and free space. Budget 3-6 GB per hour of recorded racing depending on resolution and bitrate.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Should I upgrade RAM or GPU first for better iRacing performance?</h3>
+        <p>Upgrade GPU first. An RTX 5060 Ti with 16 GB RAM will deliver higher frame rates and better graphics than an RTX 4060 with 32 GB. RAM only affects performance once you hit memory pressure, which is rare during racing. CPU matters more than RAM for frame rate stability.</p>
+      </div>
+    </div>
+  </main>
+
+  <div class="related">
+    <h2>Keep reading</h2>
+    <div class="related-grid">
+      <a class="related-card" href="moza-crp2-brake-calibration-pressure-curves.html"><span>Hardware</span>MOZA CRP2 brake calibration: pressure curves and threshold tuning for iRacing</a>
+      <a class="related-card" href="button-box-handbrake-rally-drift-setup.html"><span>Hardware</span>Button Box and Handbrake for Rally and Drift in iRacing</a>
+      <a class="related-card" href="bass-shakers-tactile-feedback-worth-it.html"><span>Hardware</span>Bass Shakers and Tactile Feedback: Real Benefit or Expensive Gimmick?</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 RealIRacing · iRacing User: <strong>Carlos Martinez9</strong></p>
+    <p style="margin-top:6px;font-size:0.78rem;">
+      <a href="/">Home</a> · <a href="/blog/">Blog</a> ·
+      <a href="https://realiracing.com/go/" target="_blank">realiracing.com/go</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/contact.html">Contact</a>
+    </p>
+    <p class="dg-credit" style="margin-top:8px;font-size:0.78rem;text-align:center">A <a href="https://dongaston.com/" rel="noopener" style="color:inherit;text-decoration:underline">Don Gast&oacute;n</a> company</p>
+  <div class="nwm-credit" style="flex:1 1 100%;width:100%;box-sizing:border-box;margin-top:14px;padding-top:10px;border-top:1px solid rgba(128,128,128,.25);font-size:12px;line-height:1.6;text-align:center;opacity:1">Made by <a href="https://netwebmedia.com/?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;text-decoration:underline">NetWebMedia</a> · est. 2006 · <a class="nwm-credit-cta" href="https://netwebmedia.com/free-audit.html?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;font-weight:600;text-decoration:underline;white-space:nowrap">Want a site like this? Get a free audit →</a></div>
+  </footer>
+
+  <script src="/js/ga4.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/affiliates.js" defer></script>
+  <script src="/js/join.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (typeof renderGearBox === 'function') {
+        renderGearBox('rir-gear', ["gpu-rtx-5060-ti","cpu-ryzen-7-5700","monitor-1440p-120"], 'The gear in this guide');
+      }
+      if (window.RIR_AFF) { RIR_AFF.hydrateLinks(); }
+    });
+  </script>
+
+</body>
+</html>

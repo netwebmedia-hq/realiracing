@@ -18,6 +18,7 @@
 
 ## Latest blog posts (newest first)
 
+- [Cold tyres in iRacing: driving the out lap and lap one](https://realiracing.com/blog/iracing-cold-tyres-out-lap-first-lap.html): Why cold tyres bite in iRacing and how I drive the out lap, turn one on lap one and the lap after a pit stop without throwing it away.
 - [iRacing standing starts: clutch, revs, clean launch](https://realiracing.com/blog/iracing-standing-starts-clutch-revs-clean-launch.html): How I handle standing starts in iRacing on my MOZA R9 rig: clutch, rev window, throttle feed and how to avoid a jump start penalty.
 - [iRacing audio mix: hear tyre scrub and lockups first](https://realiracing.com/blog/iracing-audio-mix-hear-tyre-scrub-and-lockups.html): How I set iRacing's sound sliders on my MOZA R9 rig so tyre noise, lockups and the spotter come through clearly over engine and wind.
 - [30-minute iRacing session plan for short evenings](https://realiracing.com/blog/thirty-minute-iracing-session-plan-when-time-is-short.html): A fixed 30-minute plan for iRacing on my MOZA R9 rig: boot, out-laps, one goal, a clean run and one logbook line, with no wasted time.
@@ -37,7 +38,6 @@
 - [GTA 6 Driving: A Sim Racer's First Hours on Xbox Series X](https://realiracing.com/blog/gta-6-driving-sim-racers-first-hours-xbox-series-x.html): A sim racer's first hours of GTA 6 driving on Xbox Series X with a controller: the vehicles, five driving moments, and how the stream was set up without a capture card.
 - [iRacing Fixed vs Open Setup Series: Which to Race First](https://realiracing.com/blog/iracing-fixed-vs-open-setup-series-which-first.html): Fixed setup or open setup in iRacing? What each format locks, what it leaves to you, and how I decide which series to race on a given week.
 - [iRacing Tow and Fast Repairs: Reset or Save the Repair?](https://realiracing.com/blog/iracing-tow-fast-repair-reset-or-save.html): What an iRacing tow actually does, how fast repairs work, and how to decide before the green flag whether to reset or keep limping home after a crash.
-- [iRacing Min Force: Fixing a Dead Centre on Direct Drive](https://realiracing.com/blog/iracing-min-force-dead-centre-direct-drive.html): What iRacing's Min Force does, why direct-drive owners leave it at zero, when it helps weaker bases, and a one-change test you can run in an evening.
 
 ## More
 - Every post, one line each: https://realiracing.com/llms-full.txt
