@@ -82,8 +82,12 @@ jobs:
             echo "present=1" >> "$GITHUB_OUTPUT"
           fi
 
+      # continue-on-error (2026-12-09): the org disabled deploy keys, so this checkout
+      # fails and used to block every publish. Posts ship; only the hub rebuild skips.
       - name: Check out the hub generator (sparse, read-only)
+        id: hubco
         if: steps.hubkey.outputs.present == '1'
+        continue-on-error: true
         uses: actions/checkout@v4
         with:
           repository: netwebmedia-hq/netwebmedia
@@ -97,7 +101,7 @@ jobs:
 
       - name: Rebuild the link-in-bio hub
         id: hub
-        if: steps.hubkey.outputs.present == '1'
+        if: steps.hubkey.outputs.present == '1' && steps.hubco.outcome == 'success'
         run: |
           set -e
           python3 -m pip install -q pillow segno   # pillow: hub thumbnails + og card (build-linkinbio.py)
