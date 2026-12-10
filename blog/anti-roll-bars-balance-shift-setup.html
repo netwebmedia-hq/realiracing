@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anti-Roll Bars and Balance: How ARB Changes Weight Transfer</title>
+  <meta name="description" content="Learn how anti-roll bar stiffness shifts understeer and oversteer. Adjust ARB to dial in the balance your driving style needs." />
+  <link rel="canonical" href="https://realiracing.com/blog/anti-roll-bars-balance-shift-setup.html" />
+  <meta property="og:title" content="Anti-Roll Bars and Balance: How ARB Changes Weight Transfer" />
+  <meta property="og:description" content="Learn how anti-roll bar stiffness shifts understeer and oversteer. Adjust ARB to dial in the balance your driving style needs." />
+  <meta property="og:url" content="https://realiracing.com/blog/anti-roll-bars-balance-shift-setup.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://realiracing.com/assets/photos/track-cover.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="563" />
+  <meta property="og:image:alt" content="Cover art: a circuit traced as a route with marked points" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://realiracing.com/assets/photos/track-cover.jpg" />
+  <link rel="stylesheet" href="blog.css?v=20261123" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Anti-Roll Bars and Balance: How ARB Changes Weight Transfer",
+    "description": "Learn how anti-roll bar stiffness shifts understeer and oversteer. Adjust ARB to dial in the balance your driving style needs.",
+    "author": { "@type": "Person", "@id": "https://realiracing.com/#carlos", "name": "Carlos Martinez", "url": "https://realiracing.com/", "sameAs": ["https://www.youtube.com/@realtape","https://www.instagram.com/realiracing"] },
+    "publisher": { "@type": "Organization", "name": "RealIRacing", "url": "https://realiracing.com" },
+    "mainEntityOfPage": "https://realiracing.com/blog/anti-roll-bars-balance-shift-setup.html",
+    "image": "https://realiracing.com/assets/photos/track-cover.jpg",
+    "datePublished": "2026-11-09",
+    "dateModified": "2026-11-09"
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realiracing.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://realiracing.com/blog/"},{"@type":"ListItem","position":3,"name":"Anti-Roll Bars and Balance: How ARB Changes Weight Transfer","item":"https://realiracing.com/blog/anti-roll-bars-balance-shift-setup.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ItemList","name":"The gear in this guide","itemListElement":[{"@type":"ListItem","position":1,"name":"MOZA R9 Direct Drive Wheelbase","description":"9 N·m direct drive — the base bolted to my rig right now","url":"https://realiracing.com/blog/anti-roll-bars-balance-shift-setup.html#rir-gear"},{"@type":"ListItem","position":2,"name":"1440p 120 Hz+ G-SYNC Compatible Gaming Monitor","description":"my single-screen setup — high refresh matters more than size","url":"https://realiracing.com/blog/anti-roll-bars-balance-shift-setup.html#rir-gear"}]}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Should I change front or rear ARB first if the car understeers?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Stiffen the front ARB first. Front understeer is usually caused by the front rolling and concentrating load on the outside tire. Stiffening the front ARB keeps load distributed more evenly across both front tires, which restores grip. If front understeer persists, soften the rear ARB as a second step to further bias the balance toward the front. Change one thing at a time and record a lap between each change." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can ARB alone fix balance, or do I need to adjust suspension geometry too?",
+      "acceptedAnswer": { "@type": "Answer", "text": "ARB can fix most balance issues for a given setup and driving style. However, if your car understeers severely even with a very stiff front ARB, the problem might be insufficient front wing angle, too much brake bias bias bias toward the rear, or a geometry issue like too much front camber loss. Start with ARB and wing angle, then explore other areas if the balance still feels wrong after two or three focused tweaks." }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does ARB affect tire wear?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A very soft ARB concentrates load on the outside tires during cornering, which can accelerate wear on those edges. A stiffer ARB distributes load more evenly, which generally spreads wear across the tire more uniformly and can extend tire life in a race stint. However, the effect is smaller than brake bias or driving smoothness. ARB tuning for balance usually also improves tire longevity as a side benefit." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there an ARB setting that works for all cars and tracks?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Each car, track, and driver combination will have a different optimal ARB range. A light formula car and a heavy GT3 respond very differently to the same ARB stiffness. A baseline of front ARB around 60-70 percent and rear ARB around 50-60 percent works for many road-racing cars as a starting point, but always adjust based on how the car feels. Bumpy tracks favor slightly softer ARB, while high-speed circuits favor stiffer settings." }
+    }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">
+      <svg class="nav-logo-wheel" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#e8ff00" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#2a2d35" stroke-width="7"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#e8ff00" stroke-width="2" stroke-dasharray="14 56" stroke-dashoffset="-10"/>
+        <line x1="20" y1="20" x2="7" y2="24" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="33" y2="16" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="20" y2="34" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#e8ff00"/>
+      </svg>
+      <span>Real</span>IRacing
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#media">Media</a></li>
+      <li><a href="/#content">Content</a></li>
+      <li><a class="active" href="/blog/">Blog</a></li>
+      <li><a href="/packs/">Setup Packs</a></li>
+      <li><a href="/forum/">Forum</a></li>
+      <li><a href="/gear.html">My Rig</a></li>
+      <li><a href="/#platforms">Platforms</a></li>
+      <li><a class="nav-cta" href="https://www.youtube.com/@realtape" target="_blank">Subscribe</a></li>
+    </ul>
+  </nav>
+
+  <main class="article-wrap">
+    <p class="section-label">Setup Guides · Tuning</p>
+    <h1>Anti-Roll Bars and Balance: How ARB Changes Weight Transfer</h1>
+    <div class="article-meta">
+      <span class="author"><a href="https://dongaston.com/" rel="noopener" style="color:inherit">Carlos Martinez</a></span>
+      <span class="dot">·</span>
+      <span>Updated November 9, 2026</span>
+      <span class="dot">·</span>
+      <span>9 min read</span>
+      <span class="dot">·</span>
+      <a class="meta-gear" href="#rir-gear">Gear picks ↓</a>
+    </div>
+
+        <figure class="article-photo">
+          <img src="/assets/photos/track-cover.jpg" width="1000" height="563" alt="Cover art: a circuit traced as a route with marked points" srcset="/assets/photos/track-cover-sm.jpg 560w, /assets/photos/track-cover.jpg 1000w" sizes="(max-width: 760px) 100vw, 712px" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption>Illustration: RealiRacing</figcaption>
+        </figure>
+
+    <div class="article-body">
+      <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Some links on this page may earn RealIRacing a commission at no extra cost to you. Gear I personally race on is called out as such; other picks are researched recommendations.</p>
+
+      
+
+      <p class="article-lead">An anti-roll bar (ARB) does one job: resist the chassis roll that happens when a car corners. Stiffer ARB means less body roll. But the real story is what that roll resistance does to tire grip and weight transfer. Change your ARB and you move the car's balance from understeer to oversteer, or the reverse. It is one of the most direct ways to shift how a car behaves mid-corner without touching your setup baseline.</p>
+
+      <p>Understanding ARB tuning separates drivers who are guessing from those who are methodical. A quarter-turn adjustment can be the difference between a car that pushes the front into the apex and one that pivots predictably. The mechanism is simple physics, but the effect on your lap time is real.</p>
+
+      <h2>How anti-roll bars work</h2>
+
+      <p>When you turn the wheel, centripetal force pushes the chassis toward the outside of the corner. The suspension compresses on the outside wheel and extends on the inside wheel. An ARB is a torsional spring connecting the left and right suspension. When one side compresses more than the other, the ARB twists and resists that imbalance.</p>
+
+      <p>A stiffer ARB resists roll more aggressively. The chassis stays flatter. A softer ARB allows more roll, and the chassis leans into the corner. This roll does not happen uniformly on both axles. Front roll and rear roll are controlled separately by front and rear ARBs. That separation is where balance tuning happens.</p>
+
+      <ul>
+        <li>Stiffer front ARB: reduces front roll, keeps front tires loaded more evenly, reduces understeer.</li>
+        <li>Softer front ARB: allows more front roll, concentrates load on the outside front tire, increases understeer.</li>
+        <li>Stiffer rear ARB: reduces rear roll, keeps rear tires loaded more evenly, reduces oversteer.</li>
+        <li>Softer rear ARB: allows more rear roll, concentrates load on the outside rear tire, increases oversteer.</li>
+      </ul>
+
+      <div class="tip-box">
+        <span class="box-label">Why ARB is so immediate</span>
+        <p>ARB changes the moment the car enters the corner. Unlike spring rates, which affect the absolute ride height and compliance over bumps, ARB is purely about how roll resistance shifts grip between inside and outside tires. This makes ARB one of the fastest levers for tuning balance.</p>
+      </div>
+
+      <h2>The understeer/oversteer balance</h2>
+
+      <p>Understeer means the front tires lose grip before the rear. The car pushes wide at the apex. Oversteer means the rear loses grip first. The tail slides. Your ARB tuning pulls the balance one way or the other.</p>
+
+      <p>A common baseline is to tune front and rear ARB to achieve a neutral balance: the car understeers slightly on entry, then pivots mid-corner, and feels neutral on exit. But neutral is a starting point, not a law. Some drivers prefer a car that oversteers slightly because it feels more responsive to steering input. Others prefer a stable, slightly understeering car because it is more forgiving in traffic and over bumps.</p>
+
+      <p>To shift the balance toward more oversteer, stiffen the rear ARB or soften the front. To shift toward more understeer, stiffen the front ARB or soften the rear. A one-step change on the rear ARB dial can swing the balance noticeably, especially on high-downforce cars where roll is less pronounced.</p>
+
+      <h2>Reading your balance and knowing what to change</h2>
+
+      <p>The diagnostic is the lap. You need to identify whether the car is understeering or oversteering at a specific point in the corner, then trace that back to an ARB adjustment.</p>
+
+      <p>On corner entry (turn-in), if the car feels like it is fighting the steering input and the nose is not dropping into the line, you have understeer. This usually means the front is rolling excessively and loading up the outside tire too much. Stiffen the front ARB or soften the rear ARB.</p>
+
+      <p>Mid-corner (apex), if the rear is sliding and the car feels twitchy or like it might spin, you have oversteer. This usually means the rear is rolling too much or the front is too stiff. Soften the rear ARB or stiffen the front ARB. Soften the rear is the faster tweak if you need immediate response.</p>
+
+      <p>On exit, if the car understeers and does not track cleanly off the apex, the front is not loaded. Stiffen the front ARB. If the car oversteers and the rear steps out as you feed in throttle, soften the rear ARB or stiffen the front.</p>
+
+      <ol>
+        <li>Record a lap and watch the replay. Note the specific corner and phase (entry, mid, exit) where the balance felt wrong.</li>
+        <li>Identify understeer or oversteer by how the car responded to steering input.</li>
+        <li>Make one ARB change: stiffen or soften front or rear by one step (usually a 2 to 5 percent change on the dial, depending on the car).</li>
+        <li>Record another lap at the same car and fuel load. Do not try to drive harder; match your input and speed as closely as possible.</li>
+        <li>If the change helped, repeat it one more time in the same direction. If it made it worse, reverse the change and try the opposite axle.</li>
+      </ol>
+
+      <div class="tip-box">
+        <span class="box-label">Isolate ARB first</span>
+        <p>Do not chase balance through a whole setup list. Change ARB first, because it is the fastest tuning lever and will give you clear feedback. Only move to springs, bars, or geometry if ARB alone cannot solve the problem.</p>
+      </div>
+
+      <h2>ARB and tire temperature</h2>
+
+      <p>A stiffer ARB keeps tire load more evenly distributed between inside and outside tires during a corner. This means all four tires operate closer to their optimum load and temperature window. A softer ARB concentrates load onto the outside tire, which can cause that tire to overheat while the inside tire stays cool and underutilized.</p>
+
+      <p>Over a long stint, tire temperature consistency matters. If your outside front tire is cooking and your inside front tire is cold, the car will feel unstable and inconsistent. A slightly stiffer front ARB can smooth out that temperature spread and improve consistency without making the car feel nervous.</p>
+
+      <p>In qualifying or a single-lap shootout, concentrating all the load onto the outside tire can produce one peak-grip moment. That is a valid strategy if you are chasing a single fast lap. Over a race stint, ARB stiffness that keeps tires in a narrower temperature band will be faster.</p>
+
+      <h2>Setting ARB as part of a baseline</h2>
+
+      <p>A common starting point for most road-racing cars in iRacing is to set front and rear ARB to a moderate position, usually around 50-60 percent on the slider, then tune balance through front and rear wing angle, brake bias, or throttle map before moving to ARB. This gives you a responsive car that is not overly sensitive to small changes.</p>
+
+      <p>If you are inheriting a setup or building from scratch, leave ARB in the middle and drive the car as-is for three or four laps. Note where the balance breaks. Then make one targeted ARB change. This method prevents you from chasing multiple variables at once and losing sight of the baseline.</p>
+
+      <p>For high-downforce cars (GT3, GTP), ARB changes are smaller in effect because the aero load flattens the chassis. You might need larger swings in ARB to notice a change. For low-downforce cars (formula, roadsters), even a small ARB tweak is obvious.</p>
+
+      <h2>Track-specific ARB tuning</h2>
+
+      <p>Fast, high-speed corners demand a stiffer ARB to keep the chassis flat and tires loaded predictably. A soft ARB can feel wallowy and unpredictable at speed. Tracks like Spa or Daytona favor stiffer front ARB.</p>
+
+      <p>Technical, low-speed corners with heavy braking favor a softer ARB because the car is not rolling as much anyway. The extra compliance can help traction out of a slow corner. Tracks like Sebring or Monaco benefit from a softer rear ARB to help the rear maintain grip through tight transitions.</p>
+
+      <p>Bumpy tracks require care. A very stiff ARB can make the car harsh over curbs and bumps because the ARB forces both suspension sides to resist roll together, which amplifies bumps. A moderate ARB setting with softer springs or a bump stop is usually better on rough pavement. If you find yourself needing a very stiff ARB at a bumpy track, consider whether the problem is actually springs or ride height instead.</p>
+
+      <div class="tip-box">
+        <span class="box-label">Transferable baseline</span>
+        <p>When switching tracks, adjust ARB by one or two steps from your baseline and drive three laps to gauge feel. Do not overthink it. Most tracks work well with a front ARB at 60-70 percent and rear at 50-60 percent. Let the car talk to you before tuning further.</p>
+      </div>
+
+      
+      <div class="tip-box rir-pitstop-callout">
+        <span class="box-label">From the RealiRacing shop</span>
+        <p><strong>Before your next session, free up your rig.</strong> NWM PitStop is the clean-up + stream-priority script set we run before every session &mdash; our own product, not a third-party pick. <a href="/packs/nwm-pitstop.html?utm_source=realiracing&amp;utm_medium=blog_callout&amp;utm_campaign=pitstop&amp;utm_content=anti-roll-bars-balance-shift-setup">See NWM PitStop &rarr;</a></p>
+      </div>
+
+      <div id="rir-gear"><div class="gear-box">
+        <span class="box-label">The gear in this guide</span>
+        <div class="table-scroll">
+          <table class="gear-table">
+            <thead><tr><th scope="col">Pick</th><th scope="col">Why it made the list</th><th scope="col">Tested?</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9 Direct Drive Wheelbase</a></th><td>9 N·m direct drive — the base bolted to my rig right now</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=1440p+144hz+g-sync+compatible+gaming+monitor&amp;tag=realiracing-20" data-aff="monitor-1440p-120" target="_blank" rel="sponsored noopener">1440p 120 Hz+ G-SYNC Compatible Gaming Monitor</a></th><td>my single-screen setup — high refresh matters more than size</td><td><span class="rig-badge">Raced on</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aff-note">As an Amazon Associate I earn from qualifying purchases. Some links are affiliate links — I may earn a commission at no cost to you.</p>
+      </div></div>
+
+      <div class="cta-box">
+        <h3>Watch it, don't just read about it</h3>
+        <p>I stream and upload iRacing races on my MOZA R9 rig — real laps, real force feedback, real mistakes. See the gear from this guide working before you spend a cent.</p>
+        <a class="btn-primary" href="https://www.youtube.com/@realtape" target="_blank">▶ Subscribe on YouTube</a>
+      </div>
+      <div class="cta-box rir-pack-cta">
+        <h3>Skip the trial and error</h3>
+        <p>The force-feedback, pedal and baseline settings I actually race, written up as setup packs for MOZA, iRacing, ACC and Le Mans Ultimate. The opening section of each pack is free to read.</p>
+        <a class="btn-primary" href="/packs/">See the setup packs &rarr;</a>
+      </div>
+      <div class="cta-box rir-join-box">
+        <h3>Free FFB tuning checklist</h3>
+        <p>The order I tune force feedback in, from rig to wheelbase software to iRacing, plus the clipping check. Enter your email and the checklist opens right here. No spam, unsubscribe anytime.</p>
+        <form class="rir-join" method="post" novalidate data-api="https://netwebmedia.com/api/public/forms/submit" data-form="hub-realiracing-ffb" data-source="blog-ffb-checklist" data-campaign="ffb-checklist" data-dl="/ffb-checklist.html" data-ok="You're in. Here's your checklist:" data-bad="Enter a valid email." data-err="Something went wrong. Please try again.">
+          <div class="jr"><input id="rir-join-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@email.com" aria-label="Email address"><button class="btn-primary" type="submit">Send me the checklist</button></div>
+          <input class="hp" type="text" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="jm" role="status" aria-live="polite"></p>
+          <p class="fine">See the <a href="/privacy.html">privacy notice</a>.</p>
+        </form>
+      </div>
+
+      <h2>FAQ</h2>
+
+      <div class="faq-item">
+        <h3>Should I change front or rear ARB first if the car understeers?</h3>
+        <p>Stiffen the front ARB first. Front understeer is usually caused by the front rolling and concentrating load on the outside tire. Stiffening the front ARB keeps load distributed more evenly across both front tires, which restores grip. If front understeer persists, soften the rear ARB as a second step to further bias the balance toward the front. Change one thing at a time and record a lap between each change.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can ARB alone fix balance, or do I need to adjust suspension geometry too?</h3>
+        <p>ARB can fix most balance issues for a given setup and driving style. However, if your car understeers severely even with a very stiff front ARB, the problem might be insufficient front wing angle, too much brake bias bias bias toward the rear, or a geometry issue like too much front camber loss. Start with ARB and wing angle, then explore other areas if the balance still feels wrong after two or three focused tweaks.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How much does ARB affect tire wear?</h3>
+        <p>A very soft ARB concentrates load on the outside tires during cornering, which can accelerate wear on those edges. A stiffer ARB distributes load more evenly, which generally spreads wear across the tire more uniformly and can extend tire life in a race stint. However, the effect is smaller than brake bias or driving smoothness. ARB tuning for balance usually also improves tire longevity as a side benefit.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is there an ARB setting that works for all cars and tracks?</h3>
+        <p>No. Each car, track, and driver combination will have a different optimal ARB range. A light formula car and a heavy GT3 respond very differently to the same ARB stiffness. A baseline of front ARB around 60-70 percent and rear ARB around 50-60 percent works for many road-racing cars as a starting point, but always adjust based on how the car feels. Bumpy tracks favor slightly softer ARB, while high-speed circuits favor stiffer settings.</p>
+      </div>
+    </div>
+  </main>
+
+  <div class="related">
+    <h2>Keep reading</h2>
+    <div class="related-grid">
+      <a class="related-card" href="differential-settings-corner-entry-exit.html"><span>Setup Guides</span>Differential settings for corner entry and exit grip</a>
+      <a class="related-card" href="building-custom-setup-iracing-baseline-guide.html"><span>Setup Guides</span>Building Your Own Setup from iRacing Baseline: A Practical Guide</a>
+      <a class="related-card" href="oval-tape-grille-settings-cooling-speed-tradeoff.html"><span>Setup Guides</span>Oval tape and grille settings: cooling versus top-end speed</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 RealIRacing · iRacing User: <strong>Carlos Martinez9</strong></p>
+    <p style="margin-top:6px;font-size:0.78rem;">
+      <a href="/">Home</a> · <a href="/blog/">Blog</a> ·
+      <a href="https://realiracing.com/go/" target="_blank">realiracing.com/go</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/contact.html">Contact</a>
+    </p>
+    <p class="dg-credit" style="margin-top:8px;font-size:0.78rem;text-align:center">A <a href="https://dongaston.com/" rel="noopener" style="color:inherit;text-decoration:underline">Don Gast&oacute;n</a> company</p>
+  <div class="nwm-credit" style="flex:1 1 100%;width:100%;box-sizing:border-box;margin-top:14px;padding-top:10px;border-top:1px solid rgba(128,128,128,.25);font-size:12px;line-height:1.6;text-align:center;opacity:1">Made by <a href="https://netwebmedia.com/?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;text-decoration:underline">NetWebMedia</a> · est. 2006 · <a class="nwm-credit-cta" href="https://netwebmedia.com/free-audit.html?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;font-weight:600;text-decoration:underline;white-space:nowrap">Want a site like this? Get a free audit →</a></div>
+  </footer>
+
+  <script src="/js/ga4.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/affiliates.js" defer></script>
+  <script src="/js/join.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (typeof renderGearBox === 'function') {
+        renderGearBox('rir-gear', ["moza-r9","monitor-1440p-120"], 'The gear in this guide');
+      }
+      if (window.RIR_AFF) { RIR_AFF.hydrateLinks(); }
+    });
+  </script>
+
+</body>
+</html>
