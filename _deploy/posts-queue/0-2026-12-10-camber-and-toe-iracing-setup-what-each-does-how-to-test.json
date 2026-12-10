@@ -1,0 +1,130 @@
+{
+  "slug": "camber-and-toe-iracing-setup-what-each-does-how-to-test",
+  "tag": "Setup Guides · Alignment",
+  "author": "Carlos Martinez",
+  "readTime": "8 min read",
+  "title": "Camber and toe in iRacing: what each does, how to test",
+  "description": "What camber and toe change in an iRacing setup, how to read inside, middle and outside tyre temps, and a one-change test routine.",
+  "published": "2026-12-10",
+  "dateLabel": "December 10, 2026",
+  "gearKeys": [
+    "moza-r9",
+    "moza-crp2",
+    "cockpit"
+  ],
+  "sections": [
+    {
+      "p": "For my first year in open-setup series I treated camber and toe as numbers someone faster had already solved. I downloaded a setup, saw a lot of negative camber on the front, and assumed more was better. Then I spent a long stint at Road Atlanta watching the inside edges of my front tyres cook while the car got slower every lap. That was the day I started reading the garage screen properly."
+    },
+    {
+      "p": "Camber and toe are the two alignment settings you will touch most often in iRacing. They are also the two that reward a simple, repeatable test more than any theory. This is how I think about each one from my MOZA R9 and CRP2 rig, and the routine I use before I trust a change."
+    },
+    {
+      "h2": "Camber: the lean of the wheel"
+    },
+    {
+      "p": "Camber is the angle of the wheel when you look at the car from the front. Negative camber means the top of the tyre leans in toward the car. Almost every road-racing setup runs negative camber, and the reason is what happens in a corner. The car rolls, the outside tyre takes most of the load, and that roll tips the tyre onto its outer shoulder. Starting with the tyre leaned in means that under load it ends up closer to flat on the track, with more of the contact patch working."
+    },
+    {
+      "p": "The cost shows up in a straight line. A tyre that leans in while the car is upright sits on its inner edge. Under hard braking and on corner exit it has less rubber on the ground than a more upright tyre would. So camber is a trade: more grip mid-corner, less under braking and traction. Where the right balance sits depends on the car and the track. A circuit full of long, loaded corners rewards more camber than one built from heavy braking zones and slow exits."
+    },
+    {
+      "h2": "Toe: where the wheels point"
+    },
+    {
+      "p": "Toe is the angle of the wheels seen from above. Toe-out means the fronts of the tyres point away from each other. Toe-in means they point toward each other."
+    },
+    {
+      "list": [
+        "Front toe-out makes the car respond faster when you first turn the wheel. It also scrubs the tyres on the straights, which adds heat and a little drag.",
+        "Front toe-in calms the car down in a straight line and makes initial turn-in lazier.",
+        "Rear toe-in makes the rear more stable, especially on corner exit when you pick up the throttle. It also adds drag and heat.",
+        "Rear toe-out is rare and makes the rear nervous. I leave it alone unless a specific car's baseline calls for it."
+      ]
+    },
+    {
+      "p": "Toe changes are small numbers with a big effect on feel. A step or two in the garage can turn a car that wanders on the straight into one that tracks cleanly, or the other way round."
+    },
+    {
+      "h2": "What the garage tyre temperatures tell you"
+    },
+    {
+      "p": "After a run, the garage shows three temperatures for each tyre: inside, middle and outside. This is the reading that keeps camber honest. With negative camber, the inside edge running somewhat hotter than the outside is normal and expected. What I look for is the size of the spread."
+    },
+    {
+      "list": [
+        "Inside much hotter than outside: probably more camber than the tyre can use. The inner edge is doing all the work.",
+        "Outside hotter than inside: too little camber for the load that corner is seeing, or the car is rolling onto the shoulder.",
+        "Middle well above both edges: that is a pressure question, not an alignment one. I cover it in <a href=\"iracing-tyre-temps-and-pressures-basic-setup.html\">the tyre temps and pressures guide</a>.",
+        "Both fronts hot across the whole tread after a short run: check front toe before blaming camber."
+      ]
+    },
+    {
+      "tip": "The reading is only useful if you come straight in. A slow in-lap or a long roll down pit road lets the surface cool and evens out the spread. I do my clean laps, drive the in-lap at a normal pace, and stop in the box without dawdling.",
+      "tipLabel": "Come in hot"
+    },
+    {
+      "h2": "My test routine: one change, ~5 clean laps"
+    },
+    {
+      "p": "The mistake I made for months was changing three things at once and then having no idea which one helped. The routine below is slower per session and much faster per month."
+    },
+    {
+      "olist": [
+        "Load the baseline setup and run ~5 clean laps at a pace I can repeat. No hero laps.",
+        "Come straight in and note the inside, middle and outside temperatures for all four tyres, plus one sentence about how the car felt on turn-in, mid-corner and exit.",
+        "Change one thing by a small step. Only camber at one end, or only toe at one end.",
+        "Run another ~5 clean laps at the same pace, on the same fuel load if I can.",
+        "Compare the temperatures and the feel. Keep the change only if both agree."
+      ]
+    },
+    {
+      "p": "Same fuel matters more than I expected. A lighter car hides problems, so I refuel to the same level before each run when I am being serious about it."
+    },
+    {
+      "h2": "The costs that do not show up on one lap"
+    },
+    {
+      "p": "More front camber can make a qualifying lap feel great. The bill arrives later. Braking distances stretch a little because the tyre is on its edge when the car is upright. Over a stint the inside edge wears faster, and the grip you gained in lap three is gone by lap fifteen. If the series I am running has long green-flag stints, I test over a longer run before I commit, and I lean on what I learned about <a href=\"tire-management-strategy-iracing.html\">managing tyres over a stint</a>."
+    },
+    {
+      "p": "Braking technique interacts with this too. A front end with a lot of camber gives less straight-line bite, so the initial hit on the pedal needs a touch more care, and the release into the corner matters more. If that part of your driving is still inconsistent, <a href=\"trail-braking-load-cell-technique.html\">trail braking on a load cell</a> will find you more time than half a degree of camber."
+    },
+    {
+      "h2": "What changes in the wheel"
+    },
+    {
+      "p": "Alignment changes how the wheel loads up, and on a direct drive base you feel it straight away. On my R9, at ~9 N·m, more front camber and toe-out make the wheel build weight earlier on turn-in and feel busier over bumps on the straight. Less of both makes the centre calmer and the build-up more gradual. Neither is a fault. It does mean that after an alignment change I give myself a few laps before judging the car, because part of what feels different is the steering and not the grip. If the feedback itself is confusing, start with <a href=\"iracing-force-feedback-explained.html\">how iRacing force feedback works</a>."
+    },
+    {
+      "h2": "Fixed setups, open setups and locked values"
+    },
+    {
+      "p": "None of this applies in fixed-setup series, where everyone runs the same alignment. In open-setup series you can change it, inside limits. Each car has its own allowed range, and some cars lock certain values or only offer adjustment at one end. Before planning a test I open the garage for that specific car and look at what is adjustable. It saves building a plan around a setting that is greyed out."
+    },
+    {
+      "h2": "Where I would start"
+    },
+    {
+      "p": "Take the iRacing baseline for your car, run the five-lap routine, and write down the tyre spread. If the fronts show a very large inside-to-outside gap, take out a small step of front camber and repeat. If the car is slow to respond on turn-in and the temperatures look even, try a small step of front toe-out. Change one thing, read the tyres, and keep notes. After a few sessions you will have your own numbers for that car, and you will know why they are what they are."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What does negative camber do in iRacing?",
+      "a": "It leans the top of the tyre toward the car so the loaded outside tyre keeps more of its contact patch in a corner. The trade is less grip in a straight line under braking and traction, and more wear on the inside edge."
+    },
+    {
+      "q": "How do I know if I have too much camber?",
+      "a": "After ~5 clean laps, come straight into the pits and read the garage tyre temperatures. An inside edge much hotter than the outside edge suggests more camber than the tyre can use."
+    },
+    {
+      "q": "What is the difference between toe-in and toe-out?",
+      "a": "Toe-out points the fronts of the tyres away from each other and sharpens turn-in. Toe-in points them toward each other and adds stability. Both add some heat and drag compared with zero toe."
+    },
+    {
+      "q": "Can I change camber and toe in fixed setup series?",
+      "a": "No. Fixed setup series lock the alignment for everyone. In open setup series you can adjust it within the range that specific car allows, and some cars lock certain values."
+    }
+  ]
+}
