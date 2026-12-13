@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pit Under Caution or Stay Out: The Decision Tree</title>
+  <meta name="description" content="Learn when to pit during a yellow flag and when to stay out. Track position, fuel, tires, and field gap math that wins races." />
+  <link rel="canonical" href="https://realiracing.com/blog/pit-under-caution-stay-out-strategy-iracing.html" />
+  <meta property="og:title" content="Pit Under Caution or Stay Out: The Decision Tree" />
+  <meta property="og:description" content="Learn when to pit during a yellow flag and when to stay out. Track position, fuel, tires, and field gap math that wins races." />
+  <meta property="og:url" content="https://realiracing.com/blog/pit-under-caution-stay-out-strategy-iracing.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://realiracing.com/assets/photos/track-pitlane.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="562" />
+  <meta property="og:image:alt" content="Crew working in the pit lane" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://realiracing.com/assets/photos/track-pitlane.jpg" />
+  <link rel="stylesheet" href="blog.css?v=20261123" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Pit Under Caution or Stay Out: The Decision Tree",
+    "description": "Learn when to pit during a yellow flag and when to stay out. Track position, fuel, tires, and field gap math that wins races.",
+    "author": { "@type": "Person", "@id": "https://realiracing.com/#carlos", "name": "Carlos Martinez", "url": "https://realiracing.com/", "sameAs": ["https://www.youtube.com/@realtape","https://www.instagram.com/realiracing"] },
+    "publisher": { "@type": "Organization", "name": "RealIRacing", "url": "https://realiracing.com" },
+    "mainEntityOfPage": "https://realiracing.com/blog/pit-under-caution-stay-out-strategy-iracing.html",
+    "image": "https://realiracing.com/assets/photos/track-pitlane.jpg",
+    "datePublished": "2026-11-10",
+    "dateModified": "2026-11-10"
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realiracing.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://realiracing.com/blog/"},{"@type":"ListItem","position":3,"name":"Pit Under Caution or Stay Out: The Decision Tree","item":"https://realiracing.com/blog/pit-under-caution-stay-out-strategy-iracing.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ItemList","name":"The gear in this guide","itemListElement":[{"@type":"ListItem","position":1,"name":"MOZA R9 Direct Drive Wheelbase","description":"9 N·m direct drive — the base bolted to my rig right now","url":"https://realiracing.com/blog/pit-under-caution-stay-out-strategy-iracing.html#rir-gear"}]}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I know if my tires are degraded enough to pit under caution?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Compare your current lap time to your best lap time on this set of tires. If you're more than 0.5 seconds per lap slower than your peak and more than three laps remain in the race, degradation is working against you and pitting gains pace. If you're within 0.2 seconds of peak, your tires still have grip; stay out and protect position. Check the telemetry delta bar during practice to establish that baseline." }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I'm not sure whether I can fuel to the finish on my current load?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Pit. Uncertainty in endurance racing is resolved by putting. Running out of fuel five laps from the end loses the race entirely. A caution that creates doubt about your fuel margin is the caution to pit. Use the stop to top up or splash-and-go, even if you had planned to stay out, because the risk of a late-race fuel stop under green is far higher than the risk of losing two positions under yellow." }
+    },
+    {
+      "@type": "Question",
+      "name": "In a sprint race, is staying out under caution ever the right call if I'm not leading?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, if your tires are significantly fresher than the cars ahead and you have at least five laps to overtake. You're P4 on lap 30 of a 40-lap race with tires that are five laps old, while P1-P3 are all on tires that are 12 laps old. A caution comes. Staying out and restarting P4 with fresher tires than the entire podium is worth more than pitting and exiting P6 or P7 with no time to close the gap." }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I always pit if the leader pits under caution?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. The leader's strategy is built on leading and managing a 30-second gap. Yours may be built on track position in mid-pack or recovering from a bad start. What works for the leader (pitting to keep P1 against a bunched field) may not work for you. Read your own fuel and tire state, not the pit stop of others. That said, if you're in the lead group (P1-P3) and they pit, follow them. The pace differential is real and you'll fall behind if you don't." }
+    }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">
+      <svg class="nav-logo-wheel" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#e8ff00" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#2a2d35" stroke-width="7"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#e8ff00" stroke-width="2" stroke-dasharray="14 56" stroke-dashoffset="-10"/>
+        <line x1="20" y1="20" x2="7" y2="24" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="33" y2="16" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="20" y2="34" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#e8ff00"/>
+      </svg>
+      <span>Real</span>IRacing
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#media">Media</a></li>
+      <li><a href="/#content">Content</a></li>
+      <li><a class="active" href="/blog/">Blog</a></li>
+      <li><a href="/packs/">Setup Packs</a></li>
+      <li><a href="/forum/">Forum</a></li>
+      <li><a href="/gear.html">My Rig</a></li>
+      <li><a href="/#platforms">Platforms</a></li>
+      <li><a class="nav-cta" href="https://www.youtube.com/@realtape" target="_blank">Subscribe</a></li>
+    </ul>
+  </nav>
+
+  <main class="article-wrap">
+    <p class="section-label">Strategy · Racecraft</p>
+    <h1>Pit Under Caution or Stay Out: The Decision Tree</h1>
+    <div class="article-meta">
+      <span class="author"><a href="https://dongaston.com/" rel="noopener" style="color:inherit">Carlos Martinez</a></span>
+      <span class="dot">·</span>
+      <span>Updated November 10, 2026</span>
+      <span class="dot">·</span>
+      <span>8 min read</span>
+      <span class="dot">·</span>
+      <a class="meta-gear" href="#rir-gear">Gear picks ↓</a>
+    </div>
+
+        <figure class="article-photo">
+          <img src="/assets/photos/track-pitlane.jpg" width="1000" height="562" alt="Crew working in the pit lane" srcset="/assets/photos/track-pitlane-sm.jpg 560w, /assets/photos/track-pitlane.jpg 1000w" sizes="(max-width: 760px) 100vw, 712px" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/User:Just_a_Man" target="_blank" rel="noopener nofollow">Just a Man</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener nofollow">CC BY 4.0</a> · Source: <a href="https://commons.wikimedia.org/wiki/File:TC_Gran_Premio_Coronaci%C3%B3n_2025._Domingo._Post_Carrera_-_37.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a></figcaption>
+        </figure>
+
+    <div class="article-body">
+      <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Some links on this page may earn RealIRacing a commission at no extra cost to you. Gear I personally race on is called out as such; other picks are researched recommendations.</p>
+
+      
+
+      <p class="article-lead">A caution flag creates the most consequential decision in sim racing strategy. Do you pit and lose track position to gain fresh tires and fuel, or do you stay out and bank the advantage of running first? The answer depends on math, not instinct: your current gap to the field, fuel consumption relative to the laps remaining, tire degradation trend, and what your competitors will likely do.</p>
+
+      <p>Caution decisions cost races when driven by fear or greed. Most drivers pit too early in a season and stay out too late in an endurance race, because they don't measure their position in the field against their mechanical state. This guide breaks down the framework to make that decision measurable.</p>
+
+      <h2>The core variables: position, fuel, and tire life</h2>
+
+      <p>Your pit decision rests on four facts you must know before the yellow flies. First, your gap to the leader and to the car behind you. In a sprint race, a one-second deficit usually favors pitting if you expect to gain time under green. In a 30-car field where you're P8, that gap is much harder to close on fresh tires. Second, your fuel state relative to race distance. If you can reach the finish on your current load and your competitors cannot, staying out may win the race without overtaking. Third, your tire age in laps. A set of tires at lap 12 of 40 is not yet degraded; a set at lap 35 of 40 is spent whether you pit or not. Fourth, the fuel and tire state of the cars around you. If the car ahead just pitted two laps ago, that driver has no reason to pit again and you cannot close a gap by boxing.</p>
+
+      <div class="tip-box">
+        <span class="box-label">Pre-race math saves pit decisions</span>
+        <p>Pull up your fuel load and consumption rate in the garage before the race. If you're unsure whether you'll make the distance, calculate it: laps remaining times consumption per lap. A caution is no time to learn you're 0.5 gallons short.</p>
+      </div>
+
+      <h2>When staying out wins: the fuel math</h2>
+
+      <p>Stay out if you have structural fuel advantage. You're leading a 40-lap race, on lap 20, and you've burned 1.2 gallons so far. You can run another 18 laps on your current load. The car in second is also at lap 20 but runs hotter and will need to pit. If the caution comes on lap 28, that driver must pit and you hold the lead. Staying out is the automatic call because the math eliminates the chase.</p>
+
+      <p>This logic applies in any position if you have the fuel advantage. You're P4 and the three ahead will all need to pit within the next eight laps, but you won't need to pit for 12 more laps. Stay out now and your track position will be top-three when they exit the pits. The caution accelerates their pit window but doesn't change the math. You spend track position now to gain it back under green.</p>
+
+      <p>The exception: if multiple cars ahead also have low fuel consumption (common in slow-fuel formats), staying out does nothing. You'll sit in their exhaust through the restart and fall back to your true pace. Pitting costs you the position temporarily, but you exit with fresher tires to recover it. Read the setup, not just the fuel numbers.</p>
+
+      <h2>When pitting helps: tire degradation and track position recovery</h2>
+
+      <p>Pit if your tires are so worn that you're losing pace to the field faster than you're gaining from track position. A common trap: you're running P3 on tires at lap 38 of a 40-lap sprint, and a caution comes on lap 39. Staying out guarantees you finish P3, but your lap time is 0.8 seconds slower than fresh tires would be. The cars P4 and P5 will stay out too because they're close. You all finish in the same order. If you pit, you lose two positions in the pit stop but emerge with tires that are one full second faster than anyone else's. On a restart, you may pass both cars inside two laps. Pit.</p>
+
+      <p>The reverse trap: you're P8 with five laps to go and your tires are only three laps old. A caution comes. Staying out is worth more than pitting because the positions ahead are too far to close on fresh rubber, and you keep the advantage of newer tires over the cars behind you. Pitting guarantees you lose positions in the box and have no time to gain them back before the checkered flag. Stay out.</p>
+
+      <ul>
+        <li>Pit if your tires are lapping significantly slower than the field average and more than two laps remain after the restart.</li>
+        <li>Stay out if your tires are within 0.3 seconds per lap of the leader and your track position is top-five.</li>
+        <li>Pit if you're mid-pack and a caution bunches the field, because overtaking a fresher car is easier than defending against one with new tires.</li>
+        <li>Stay out if you're running top-three and your tires still have pace. You lose more to pit stop time and exit gap than you gain from tire freshness.</li>
+      </ul>
+
+      <h2>Reading your competitors' strategies</h2>
+
+      <p>The best caution call accounts for what others will do. If the leader has old tires and low fuel, that driver will pit. The P2 car is fresher and will stay out. You're P3 with mid-range tire age. If you pit, you'll exit behind both and need multiple laps to recover. If you stay out, you'll be ahead of the leader but behind P2, and your tires will degrade faster than both. This call hinges on time remaining and restart position. Under three laps to go, stay out and gamble on luck or contact. Over five laps, pit and use tire advantage.</p>
+
+      <p>In endurance racing, cautions often trigger a cascade of decisions: some teams pit for splash-and-go fuel, others box the full service, some stay out entirely. Your strategy must account for the pit stop delay versus pit stop gain. A 45-second stop costs you one full position in the field. Will the tires you gain back make up for that one position in the remaining distance? If the answer is no, stay out. If the answer is yes and you have confidence in your pace, pit.</p>
+
+      <div class="tip-box">
+        <span class="box-label">Preset your decision threshold</span>
+        <p>Set a lap-time threshold before the race. If you drop 0.5 seconds per lap due to tire wear, you pit the next caution. If you stay within 0.2 seconds, you stay out. Measuring removes emotion.</p>
+      </div>
+
+      <h2>Common mistakes in caution strategy</h2>
+
+      <p>Pitting because you're bored or anxious. A caution gives permission to enter the pits, not a requirement. Most drivers who lead an endurance race and pit under caution lose because they break a working strategy. You were managing fuel and tires perfectly. The caution didn't change your mechanical state. Stay out and execute the plan.</p>
+
+      <p>Staying out to protect position when you have no chance to keep it. You're running P2, eight laps to go, and the yellows fly. The leader is on lap 31 of old tires and will need to pit. You stay out to keep P2. The leader pits and exits P3. You're still P2 on much older tires. For the next five laps, you watch the leader climb back past you as your grip falls away. You sacrificed pace to hold a position you couldn't maintain. Pit, gain tires, and finish P2 cleanly instead of dropping to P4 because you guessed wrong.</p>
+
+      <p>Ignoring what the field does. In a 30-car race, if 20 cars pit and five stay out, you're now running against a very small group with huge fuel and tire advantages. Your decision can't be made in isolation. Watch the pit exit telemetry and commit to the majority strategy. If most leaders pit, pit too. If most mid-pack drivers stay out, consider staying out. Outliers lose races.</p>
+
+      <h2>Practice the decision framework</h2>
+
+      <p>Build a mental checklist before every race. During caution laps, answer these questions in order: (1) How many laps remain after the restart? (2) Can I fuel to the finish from this moment, or will I need another pit stop? (3) How worn are my tires relative to the leader? (4) What gap do I have to the cars I care about (leader, position behind me, next car I can realistically pass)? (5) What did the top-three finishers do in this series last week? The last point matters because track and car parity tend to repeat strategies. If a certain setup, fuel, or tire plan won races on this track before, it's likely to work again.</p>
+
+      <p>A caution is noise in a longer race, not fate. Your pit decision under yellow is one of maybe three or four in a full endurance race. The drivers who win are those who measure each one and own the result. Stay out and fall back to P6, knowing you had fresher tires and ran faster. Pit and hold P3 on older tires, understanding that's the trade you chose. The math makes the strategy defensible. Instinct makes it a complaint.</p>
+
+      
+      <div class="tip-box rir-pitstop-callout">
+        <span class="box-label">From the RealiRacing shop</span>
+        <p><strong>Before your next session, free up your rig.</strong> NWM PitStop is the clean-up + stream-priority script set we run before every session &mdash; our own product, not a third-party pick. <a href="/packs/nwm-pitstop.html?utm_source=realiracing&amp;utm_medium=blog_callout&amp;utm_campaign=pitstop&amp;utm_content=pit-under-caution-stay-out-strategy-iracing">See NWM PitStop &rarr;</a></p>
+      </div>
+
+      <div id="rir-gear"><div class="gear-box">
+        <span class="box-label">The gear in this guide</span>
+        <div class="table-scroll">
+          <table class="gear-table">
+            <thead><tr><th scope="col">Pick</th><th scope="col">Why it made the list</th><th scope="col">Tested?</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9 Direct Drive Wheelbase</a></th><td>9 N·m direct drive — the base bolted to my rig right now</td><td><span class="rig-badge">Raced on</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aff-note">As an Amazon Associate I earn from qualifying purchases. Some links are affiliate links — I may earn a commission at no cost to you.</p>
+      </div></div>
+
+      <div class="cta-box">
+        <h3>Watch it, don't just read about it</h3>
+        <p>I stream and upload iRacing races on my MOZA R9 rig — real laps, real force feedback, real mistakes. See the gear from this guide working before you spend a cent.</p>
+        <a class="btn-primary" href="https://www.youtube.com/@realtape" target="_blank">▶ Subscribe on YouTube</a>
+      </div>
+      <div class="cta-box rir-pack-cta">
+        <h3>Skip the trial and error</h3>
+        <p>The force-feedback, pedal and baseline settings I actually race, written up as setup packs for MOZA, iRacing, ACC and Le Mans Ultimate. The opening section of each pack is free to read.</p>
+        <a class="btn-primary" href="/packs/">See the setup packs &rarr;</a>
+      </div>
+      <div class="cta-box rir-join-box">
+        <h3>Free FFB tuning checklist</h3>
+        <p>The order I tune force feedback in, from rig to wheelbase software to iRacing, plus the clipping check. Enter your email and the checklist opens right here. No spam, unsubscribe anytime.</p>
+        <form class="rir-join" method="post" novalidate data-api="https://netwebmedia.com/api/public/forms/submit" data-form="hub-realiracing-ffb" data-source="blog-ffb-checklist" data-campaign="ffb-checklist" data-dl="/ffb-checklist.html" data-ok="You're in. Here's your checklist:" data-bad="Enter a valid email." data-err="Something went wrong. Please try again.">
+          <div class="jr"><input id="rir-join-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@email.com" aria-label="Email address"><button class="btn-primary" type="submit">Send me the checklist</button></div>
+          <input class="hp" type="text" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="jm" role="status" aria-live="polite"></p>
+          <p class="fine">See the <a href="/privacy.html">privacy notice</a>.</p>
+        </form>
+      </div>
+
+      <h2>FAQ</h2>
+
+      <div class="faq-item">
+        <h3>How do I know if my tires are degraded enough to pit under caution?</h3>
+        <p>Compare your current lap time to your best lap time on this set of tires. If you're more than 0.5 seconds per lap slower than your peak and more than three laps remain in the race, degradation is working against you and pitting gains pace. If you're within 0.2 seconds of peak, your tires still have grip; stay out and protect position. Check the telemetry delta bar during practice to establish that baseline.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What if I'm not sure whether I can fuel to the finish on my current load?</h3>
+        <p>Pit. Uncertainty in endurance racing is resolved by putting. Running out of fuel five laps from the end loses the race entirely. A caution that creates doubt about your fuel margin is the caution to pit. Use the stop to top up or splash-and-go, even if you had planned to stay out, because the risk of a late-race fuel stop under green is far higher than the risk of losing two positions under yellow.</p>
+      </div>
+      <div class="faq-item">
+        <h3>In a sprint race, is staying out under caution ever the right call if I'm not leading?</h3>
+        <p>Yes, if your tires are significantly fresher than the cars ahead and you have at least five laps to overtake. You're P4 on lap 30 of a 40-lap race with tires that are five laps old, while P1-P3 are all on tires that are 12 laps old. A caution comes. Staying out and restarting P4 with fresher tires than the entire podium is worth more than pitting and exiting P6 or P7 with no time to close the gap.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Should I always pit if the leader pits under caution?</h3>
+        <p>No. The leader's strategy is built on leading and managing a 30-second gap. Yours may be built on track position in mid-pack or recovering from a bad start. What works for the leader (pitting to keep P1 against a bunched field) may not work for you. Read your own fuel and tire state, not the pit stop of others. That said, if you're in the lead group (P1-P3) and they pit, follow them. The pace differential is real and you'll fall behind if you don't.</p>
+      </div>
+    </div>
+  </main>
+
+  <div class="related">
+    <h2>Keep reading</h2>
+    <div class="related-grid">
+      <a class="related-card" href="iracing-tow-fast-repair-reset-or-save.html"><span>Race Craft</span>iRacing Tow and Fast Repairs: Reset or Save the Repair?</a>
+      <a class="related-card" href="best-sim-racing-headset-audio.html"><span>Buyer's Guide</span>Best Sim Racing Headset &amp; Audio Setup for iRacing in 2026</a>
+      <a class="related-card" href="watkins-glen-iracing-setup-guide.html"><span>Track Guide</span>Watkins Glen on iRacing: Setup Guide for the Boot and the Bus Stop</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 RealIRacing · iRacing User: <strong>Carlos Martinez9</strong></p>
+    <p style="margin-top:6px;font-size:0.78rem;">
+      <a href="/">Home</a> · <a href="/blog/">Blog</a> ·
+      <a href="https://realiracing.com/go/" target="_blank">realiracing.com/go</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/contact.html">Contact</a>
+    </p>
+    <p class="dg-credit" style="margin-top:8px;font-size:0.78rem;text-align:center">A <a href="https://dongaston.com/" rel="noopener" style="color:inherit;text-decoration:underline">Don Gast&oacute;n</a> company</p>
+  <div class="nwm-credit" style="flex:1 1 100%;width:100%;box-sizing:border-box;margin-top:14px;padding-top:10px;border-top:1px solid rgba(128,128,128,.25);font-size:12px;line-height:1.6;text-align:center;opacity:1">Made by <a href="https://netwebmedia.com/?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;text-decoration:underline">NetWebMedia</a> · est. 2006 · <a class="nwm-credit-cta" href="https://netwebmedia.com/free-audit.html?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;font-weight:600;text-decoration:underline;white-space:nowrap">Want a site like this? Get a free audit →</a></div>
+  </footer>
+
+  <script src="/js/ga4.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/affiliates.js" defer></script>
+  <script src="/js/join.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (typeof renderGearBox === 'function') {
+        renderGearBox('rir-gear', ["moza-r9"], 'The gear in this guide');
+      }
+      if (window.RIR_AFF) { RIR_AFF.hydrateLinks(); }
+    });
+  </script>
+
+</body>
+</html>
