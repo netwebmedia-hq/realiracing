@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Honda Civic Type R TCR iRacing: Setup, Braking, Throttle Control</title>
+  <meta name="description" content="Master the Civic Type R TCR on iRacing with practical setup tuning, braking technique, and throttle discipline for consistent lap times." />
+  <link rel="canonical" href="https://realiracing.com/blog/honda-civic-type-r-tcr-iracing-guide.html" />
+  <meta property="og:title" content="Honda Civic Type R TCR iRacing: Setup, Braking, Throttle Control" />
+  <meta property="og:description" content="Master the Civic Type R TCR on iRacing with practical setup tuning, braking technique, and throttle discipline for consistent lap times." />
+  <meta property="og:url" content="https://realiracing.com/blog/honda-civic-type-r-tcr-iracing-guide.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://realiracing.com/assets/photos/pedals-cover.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="563" />
+  <meta property="og:image:alt" content="Cover art: a rising series of bars" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://realiracing.com/assets/photos/pedals-cover.jpg" />
+  <link rel="stylesheet" href="blog.css?v=20261123" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Honda Civic Type R TCR iRacing: Setup, Braking, Throttle Control",
+    "description": "Master the Civic Type R TCR on iRacing with practical setup tuning, braking technique, and throttle discipline for consistent lap times.",
+    "author": { "@type": "Person", "@id": "https://realiracing.com/#carlos", "name": "Carlos Martinez", "url": "https://realiracing.com/", "sameAs": ["https://www.youtube.com/@realtape","https://www.instagram.com/realiracing"] },
+    "publisher": { "@type": "Organization", "name": "RealIRacing", "url": "https://realiracing.com" },
+    "mainEntityOfPage": "https://realiracing.com/blog/honda-civic-type-r-tcr-iracing-guide.html",
+    "image": "https://realiracing.com/assets/photos/pedals-cover.jpg",
+    "datePublished": "2026-11-10",
+    "dateModified": "2026-11-10"
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realiracing.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://realiracing.com/blog/"},{"@type":"ListItem","position":3,"name":"Honda Civic Type R TCR iRacing: Setup, Braking, Throttle Control","item":"https://realiracing.com/blog/honda-civic-type-r-tcr-iracing-guide.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ItemList","name":"The gear in this guide","itemListElement":[{"@type":"ListItem","position":1,"name":"MOZA R9 Direct Drive Wheelbase","description":"9 N·m direct drive — the base bolted to my rig right now","url":"https://realiracing.com/blog/honda-civic-type-r-tcr-iracing-guide.html#rir-gear"},{"@type":"ListItem","position":2,"name":"MOZA SR-P Load Cell Pedals","description":"the pedals on my rig, managed in the same Pit House software as the R9","url":"https://realiracing.com/blog/honda-civic-type-r-tcr-iracing-guide.html#rir-gear"},{"@type":"ListItem","position":3,"name":"1440p 120 Hz+ G-SYNC Compatible Gaming Monitor","description":"my single-screen setup — high refresh matters more than size","url":"https://realiracing.com/blog/honda-civic-type-r-tcr-iracing-guide.html#rir-gear"}]}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the optimal brake balance for the Civic Type R TCR?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Start at 56-57% front for most circuits. Increase to 57-58% on high-speed tracks or if the car feels loose braking in a straight line. Reduce to 54-55% on technical tracks with many tight corners where you need rear grip for rotation. Adjust in 1% increments and test over a full lap, not just one corner." }
+    },
+    {
+      "@type": "Question",
+      "name": "How much throttle should I apply at the apex of a typical corner?",
+      "acceptedAnswer": { "@type": "Answer", "text": "For a 90-degree turn, apply 50-70% throttle at apex and increase to 85-95% by mid-exit. For slow corners (under 60 mph equivalent), stay at 40-50% at apex. For fast corners (over 100 mph equivalent), maintain 80-90% through apex and increase only after the wheel is straight. Smooth progression prevents wheel spin and maintains grip." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my Civic Type R understeering on entry to every corner?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Check three things in order: first, brake balance is too forward; move 1-2% toward the rear. Second, you are not trail-braking; apply 10-20% throttle while braking to load the front. Third, anti-roll bar balance is stiff at the rear; reduce rear ARB by 2 clicks. Often the cause is not setup but technique: lifting completely off the brakes unloads the front tire." }
+    },
+    {
+      "@type": "Question",
+      "name": "What setup changes help with tire wear in longer races?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Softer anti-roll bars and dampers (1-2 clicks) reduce mechanical grip and lower peak tire stress early in the stint, extending tire life. Stiffer settings make tires peak sooner but degrade faster. For a 30-minute stint where tire wear is a factor, use softer settings and smooth, progressive throttle. For a 15-minute race, you can run stiffer settings and push harder." }
+    }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">
+      <svg class="nav-logo-wheel" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#e8ff00" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#2a2d35" stroke-width="7"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#e8ff00" stroke-width="2" stroke-dasharray="14 56" stroke-dashoffset="-10"/>
+        <line x1="20" y1="20" x2="7" y2="24" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="33" y2="16" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="20" y2="34" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#e8ff00"/>
+      </svg>
+      <span>Real</span>IRacing
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#media">Media</a></li>
+      <li><a href="/#content">Content</a></li>
+      <li><a class="active" href="/blog/">Blog</a></li>
+      <li><a href="/packs/">Setup Packs</a></li>
+      <li><a href="/forum/">Forum</a></li>
+      <li><a href="/gear.html">My Rig</a></li>
+      <li><a href="/#platforms">Platforms</a></li>
+      <li><a class="nav-cta" href="https://www.youtube.com/@realtape" target="_blank">Subscribe</a></li>
+    </ul>
+  </nav>
+
+  <main class="article-wrap">
+    <p class="section-label">Car Guide · Touring Cars</p>
+    <h1>Honda Civic Type R TCR iRacing: Setup, Braking, Throttle Control</h1>
+    <div class="article-meta">
+      <span class="author"><a href="https://dongaston.com/" rel="noopener" style="color:inherit">Carlos Martinez</a></span>
+      <span class="dot">·</span>
+      <span>Updated November 10, 2026</span>
+      <span class="dot">·</span>
+      <span>9 min read</span>
+      <span class="dot">·</span>
+      <a class="meta-gear" href="#rir-gear">Gear picks ↓</a>
+    </div>
+
+        <figure class="article-photo">
+          <img src="/assets/photos/pedals-cover.jpg" width="1000" height="563" alt="Cover art: a rising series of bars" srcset="/assets/photos/pedals-cover-sm.jpg 560w, /assets/photos/pedals-cover.jpg 1000w" sizes="(max-width: 760px) 100vw, 712px" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption>Illustration: RealiRacing</figcaption>
+        </figure>
+
+    <div class="article-body">
+      <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Some links on this page may earn RealIRacing a commission at no extra cost to you. Gear I personally race on is called out as such; other picks are researched recommendations.</p>
+
+      
+
+      <p class="article-lead">The Honda Civic Type R TCR is a front-wheel-drive touring car with a narrow power band and predictable handling, making it forgiving enough for newer drivers while rewarding smooth inputs and discipline. Unlike the heavier GT3 grid, the TCR demands precision in application. Weight transfer happens faster, grip threshold is narrower, and mistakes compound quickly over a race stint. Success in the Civic Type R means building a baseline setup, nailing throttle modulation off slow corners, and trusting the front end through high-speed direction changes.</p>
+
+      <p>This guide covers the fundamentals that separate consistent pace from erratic lap times on the Civic Type R TCR. The focus is on what the car responds to, how to read it, and where setup adjustments create measurable improvements.</p>
+
+      <h2>Starting setup: wing, brake balance, and anti-roll bars</h2>
+
+      <p>Begin with a balanced baseline rather than chasing front or rear bias. The Civic Type R benefits from moderate front anti-roll bar stiffness (ARB) around 10-14 clicks front and 8-12 clicks rear, depending on track. This keeps the front engaged without inducing understeer on entry. Rear ARB should trail front by 2-4 clicks to maintain predictability under load transfer.</p>
+
+      <p>Brake balance is typically 55-58% front. The Civic Type R is lightweight and sits on a narrow track, so it does not need as much rear brake as heavier GT3 cars. If you experience trail-braking understeer into fast corners, small rear bias reductions (moving 1-2% forward) improve turn-in. If the rear locks or feels unpredictable, raise rear brake slightly.</p>
+
+      <p>Wing angles start at 2-3 clicks on both front and rear. Increase front wing if entry understeer dominates slow corners. Increase rear wing if the car rotates too much mid-corner or falls out of line. Most setups land at 3 front and 2-3 rear for general-purpose tracks, with increases for high-downforce circuits like Zandvoort or Hungaroring.</p>
+
+      <div class="tip-box">
+        <span class="box-label">Brake balance by corner type</span>
+        <p>Brake balance is interactive with corner speed. At road courses with mixed corner types, 56-57% front is a reliable start. Oval-style turns demand lower rear bias (54-55%) because weight transfer is sudden. Road America or Le Mans require slight rear bias increase (57-58%) to manage the Civic Type R's tendency to pitch forward under long braking zones.</p>
+      </div>
+
+      <h2>Throttle modulation and mid-corner speed</h2>
+
+      <p>The Civic Type R's handling changes dramatically as you apply throttle. Off-throttle, it understeers gently and is very stable. On-throttle, especially mid-corner, it rotates and the front unloads. Exploiting this requires a smooth, disciplined throttle application rather than sudden power inputs.</p>
+
+      <p>For a typical slow-to-medium corner, apex at 50-60% throttle rather than full idle or full throttle. Progressively increase to 80-90% as the car reaches mid-exit. This maintains stability and prevents the front from sliding on exit. Aggressive drivers often apply too much throttle too early, causing the TCR to push understeer or spin the fronts. The car rewards patience.</p>
+
+      <p>On fast corners (Eau Rouge, Copse, 130R at Suzuka), lift slightly on entry (80-90% throttle maintained) and increase only once the steering wheel is straight. Partial throttle through 90-degree turns keeps the car balanced and prevents sudden weight transfer. Full throttle is reserved for straights and exits of high-speed corners where the road is already aligned with your direction.</p>
+
+      <ul>
+        <li>Slow corners (hairpin, chicane, tight turn-in): apex at 40-50% throttle, build to 70-80% at exit.</li>
+        <li>Medium corners (90-degree turns): maintain 70-80% through apex, increase to 95% only after mid-exit.</li>
+        <li>Fast corners (sweepers, high-speed chicanes): stay at 90%+ throttle, lift only for sudden direction change. Return to throttle immediately after steering returns to straight.</li>
+        <li>Braking zones into corners: full brake on approach, trail-brake lightly (10-20% throttle) on entry if needed for rotation.</li>
+      </ul>
+
+      <h2>Trail-braking and turn-in technique</h2>
+
+      <p>The Civic Type R responds well to light trail-braking into medium-speed corners. Apply brake pressure with the wheel straight, then reduce brake as you turn the wheel. This does two things: it keeps weight on the front tires during the critical grip moment, and it helps the car rotate naturally.</p>
+
+      <p>Common error: lifting completely off the brakes, then turning hard. This unloads the front and causes understeer on entry. Instead, smooth brake release should occur over the same window as your steering input, roughly 1-2 seconds before apex for a typical corner. Release brake pressure proportionally as steering angle increases. By apex, you should be fully off brake and beginning throttle application.</p>
+
+      <p>On very tight corners, trail-brake harder. On fast flowing corners, reduce trail-brake and shift brake application earlier. Read the corner geometry first. A technical chicane (Spoon Curve at Suzuka or the Bus Stop at Spa) demands trail-braking. A long sweeper does not.</p>
+
+      <div class="tip-box">
+        <span class="box-label">Trail-brake to find the limit</span>
+        <p>Trail-braking is where most TCR improvements happen because every driver can execute it better. Practice one corner per session: pick a corner where you struggle for grip, apply 15-20% throttle while braking, and feel how the car turns. Once confident, reduce brake pressure and increase throttle. The Civic Type R will tell you when the front is saturated by pushing understeer or by rotating too much.</p>
+      </div>
+
+      <h2>Suspension tuning for circuit consistency</h2>
+
+      <p>Damper settings affect how the car responds to mid-corner bumps and weight transfer. A common starting point is 7 clicks front rebound, 6 clicks rear rebound, with bump damping 1-2 clicks lower. This keeps the car settled mid-corner without making it loose on kerbs or rough pavement.</p>
+
+      <p>If the car feels unstable under heavy braking or mid-corner (especially noticeable at high-speed corners), increase rebound damping gradually: 8 front, 7 rear. If it feels slow to rotate mid-corner and understeer dominates, reduce rebound slightly: 6 front, 5 rear. These are small adjustments; each click changes the character significantly.</p>
+
+      <p>Ride height and springs: lower ride height improves grip at smooth tracks. At bumpy circuits, raise ride height 1-2 clicks to avoid bottoming and maintain suspension compliance. Spring stiffness should be moderate; the Civic Type R does not need very stiff springs. A reasonable range is 120-135 kN/m front depending on track. Rear springs typically sit 10-15% softer to allow weight transfer without inducing oversteer.</p>
+
+      <ol>
+        <li>Establish a baseline setup using defaults or a community setup from a trusted sim racer.</li>
+        <li>Drive 3-4 laps at moderate pace and note where the car understeers or oversteers.</li>
+        <li>Make one change (typically ARB, brake balance, or damper rebound) and drive the same corner again. Feel the difference.</li>
+        <li>Once you identify a direction (e.g., 'I need more rotation mid-corner'), continue in that direction until the car responds predictably.</li>
+        <li>Run a full stint of 8-12 laps to assess consistency. A good setup should maintain grip throughout, not just show speed on fresh tires.</li>
+      </ol>
+
+      <h2>Tire management and fuel consumption</h2>
+
+      <p>The Civic Type R TCR runs on slick tires with a narrow operating window. Tire warm-up takes 2-3 laps at racing pace. On lap 1, expect 2-3 tenths slower. The front tires are more sensitive to temperature than the rear, so aggressive steering inputs before lap 3 will cause understeer or sudden oversteer as the car builds grip asymmetrically.</p>
+
+      <p>In longer races, monitor tire wear closely from lap 8 onward. Worn fronts lose turn-in grip and require earlier braking. Worn rears lose mid-corner grip and can cause oversteer on exit. If you notice increasing understeer, brake earlier and reduce mid-corner throttle. If oversteer increases, add rear anti-roll bar stiffness or reduce brake bias to rear (moving 1-2% forward) to help the rear stay planted.</p>
+
+      <p>Fuel consumption depends on track and driving style. Smooth throttle application burns less fuel. Aggressive on-throttle inputs and high rpms increase consumption. A typical road course stint (30-40 minutes) uses roughly 1.2-1.5 units of fuel per lap, meaning a 15-lap stint requires about 18-22 units. Always add 2-3 units as a safety buffer to avoid running out on the final lap.</p>
+
+      <h2>Common mistakes and how to fix them</h2>
+
+      <ul>
+        <li><strong>Excessive understeer on entry:</strong> Brake balance is too forward, or trail-braking is too light. Increase rear brake bias by 1-2%, then increase trail-brake pressure and duration. The front needs load during turn-in.</li>
+        <li><strong>Oversteer on mid-corner or exit:</strong> Reduce rear anti-roll bar stiffness by 2 clicks, or increase front ARB by 2 clicks. Also check throttle application: full throttle too early unloads the front and rotates the rear. Delay throttle application until the wheel is straight.</li>
+        <li><strong>Inconsistent lap times (0.5+ second spread):</strong> Throttle modulation is erratic. Focus on one corner and use the same throttle percentage every lap. Once you can run the same time in that corner consistently, apply the same discipline to the next corner.</li>
+        <li><strong>Poor traction out of slow corners:</strong> You are applying throttle too aggressively. Start at 40-50% throttle at apex and build gradually over 1-2 seconds. Also check if brake bias is too forward; if the rear is under-braked, the car cannot pivot as the rear end pushes forward.</li>
+        <li><strong>Feeling disconnected from the car, high steering effort:</strong> Check if you are running a realistic steering sensitivity (1.0x to 1.5x depending on your wheel). If using a direct drive wheelbase like the <a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9</a>, <a href="moza-r9-iracing-settings.html">verify your FFB settings</a> are tuned for road cars, not open-wheel. Touring cars should have moderate feedback, not extreme forces.</li>
+      </ul>
+
+      <div class="tip-box">
+        <span class="box-label">Use TCR as throttle school</span>
+        <p>The Civic Type R TCR teaches throttle discipline better than almost any car in iRacing. If you struggle with consistent pace in GT3 cars, spend 5-10 races in the Civic Type R, focusing entirely on smooth throttle application. The skills transfer directly to faster machinery.</p>
+      </div>
+
+      <h2>Adapting to different track types</h2>
+
+      <p>The Civic Type R setup philosophy changes based on track characteristics. High-speed circuits (COTA, Spa, Le Mans) benefit from stiffer anti-roll bars and higher brake bias forward because long braking zones demand stability. Technical, low-speed tracks (Oulton Park, Road America) need softer ARBs and slightly more rear brake bias to help the car rotate through quick direction changes.</p>
+
+      <p>Bumpy tracks (Zandvoort, Watkins Glen, Donington Park) require softer suspension and higher ride height to absorb impacts. Smooth tracks allow lower ride height and stiffer springs. On gravel-adjacent circuit sections (Rally Finland, Dirt courses), expect the car to be unpredictable; run softer ARBs and higher brake bias to rear (54-55%) to improve rotational control.</p>
+
+      <p>Wet conditions: reduce wing angles by 1 click on both ends and increase brake bias to rear by 2-3% because wet tires lock easily and the front lacks grip. Trail-brake more gently; the margin between understeer and oversteer narrows significantly. Throttle modulation becomes even more critical. Small adjustments yield large handling changes.</p>
+
+      
+      <div class="tip-box rir-pitstop-callout">
+        <span class="box-label">From the RealiRacing shop</span>
+        <p><strong>Before your next session, free up your rig.</strong> NWM PitStop is the clean-up + stream-priority script set we run before every session &mdash; our own product, not a third-party pick. <a href="/packs/nwm-pitstop.html?utm_source=realiracing&amp;utm_medium=blog_callout&amp;utm_campaign=pitstop&amp;utm_content=honda-civic-type-r-tcr-iracing-guide">See NWM PitStop &rarr;</a></p>
+      </div>
+
+      <div id="rir-gear"><div class="gear-box">
+        <span class="box-label">The gear in this guide</span>
+        <div class="table-scroll">
+          <table class="gear-table">
+            <thead><tr><th scope="col">Pick</th><th scope="col">Why it made the list</th><th scope="col">Tested?</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9 Direct Drive Wheelbase</a></th><td>9 N·m direct drive — the base bolted to my rig right now</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=MOZA+SR-P+pedals&amp;rh=p_89%3AMOZA&amp;tag=realiracing-20" data-aff="moza-sr-p" target="_blank" rel="sponsored noopener">MOZA SR-P Load Cell Pedals</a></th><td>the pedals on my rig, managed in the same Pit House software as the R9</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=1440p+144hz+g-sync+compatible+gaming+monitor&amp;tag=realiracing-20" data-aff="monitor-1440p-120" target="_blank" rel="sponsored noopener">1440p 120 Hz+ G-SYNC Compatible Gaming Monitor</a></th><td>my single-screen setup — high refresh matters more than size</td><td><span class="rig-badge">Raced on</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aff-note">As an Amazon Associate I earn from qualifying purchases. Some links are affiliate links — I may earn a commission at no cost to you.</p>
+      </div></div>
+
+      <div class="cta-box">
+        <h3>Watch it, don't just read about it</h3>
+        <p>I stream and upload iRacing races on my MOZA R9 rig — real laps, real force feedback, real mistakes. See the gear from this guide working before you spend a cent.</p>
+        <a class="btn-primary" href="https://www.youtube.com/@realtape" target="_blank">▶ Subscribe on YouTube</a>
+      </div>
+      <div class="cta-box rir-pack-cta">
+        <h3>Skip the trial and error</h3>
+        <p>The force-feedback, pedal and baseline settings I actually race, written up as setup packs for MOZA, iRacing, ACC and Le Mans Ultimate. The opening section of each pack is free to read.</p>
+        <a class="btn-primary" href="/packs/">See the setup packs &rarr;</a>
+      </div>
+      <div class="cta-box rir-join-box">
+        <h3>Free FFB tuning checklist</h3>
+        <p>The order I tune force feedback in, from rig to wheelbase software to iRacing, plus the clipping check. Enter your email and the checklist opens right here. No spam, unsubscribe anytime.</p>
+        <form class="rir-join" method="post" novalidate data-api="https://netwebmedia.com/api/public/forms/submit" data-form="hub-realiracing-ffb" data-source="blog-ffb-checklist" data-campaign="ffb-checklist" data-dl="/ffb-checklist.html" data-ok="You're in. Here's your checklist:" data-bad="Enter a valid email." data-err="Something went wrong. Please try again.">
+          <div class="jr"><input id="rir-join-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@email.com" aria-label="Email address"><button class="btn-primary" type="submit">Send me the checklist</button></div>
+          <input class="hp" type="text" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="jm" role="status" aria-live="polite"></p>
+          <p class="fine">See the <a href="/privacy.html">privacy notice</a>.</p>
+        </form>
+      </div>
+
+      <h2>FAQ</h2>
+
+      <div class="faq-item">
+        <h3>What is the optimal brake balance for the Civic Type R TCR?</h3>
+        <p>Start at 56-57% front for most circuits. Increase to 57-58% on high-speed tracks or if the car feels loose braking in a straight line. Reduce to 54-55% on technical tracks with many tight corners where you need rear grip for rotation. Adjust in 1% increments and test over a full lap, not just one corner.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How much throttle should I apply at the apex of a typical corner?</h3>
+        <p>For a 90-degree turn, apply 50-70% throttle at apex and increase to 85-95% by mid-exit. For slow corners (under 60 mph equivalent), stay at 40-50% at apex. For fast corners (over 100 mph equivalent), maintain 80-90% through apex and increase only after the wheel is straight. Smooth progression prevents wheel spin and maintains grip.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Why is my Civic Type R understeering on entry to every corner?</h3>
+        <p>Check three things in order: first, brake balance is too forward; move 1-2% toward the rear. Second, you are not trail-braking; apply 10-20% throttle while braking to load the front. Third, anti-roll bar balance is stiff at the rear; reduce rear ARB by 2 clicks. Often the cause is not setup but technique: lifting completely off the brakes unloads the front tire.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What setup changes help with tire wear in longer races?</h3>
+        <p>Softer anti-roll bars and dampers (1-2 clicks) reduce mechanical grip and lower peak tire stress early in the stint, extending tire life. Stiffer settings make tires peak sooner but degrade faster. For a 30-minute stint where tire wear is a factor, use softer settings and smooth, progressive throttle. For a 15-minute race, you can run stiffer settings and push harder.</p>
+      </div>
+    </div>
+  </main>
+
+  <div class="related">
+    <h2>Keep reading</h2>
+    <div class="related-grid">
+      <a class="related-card" href="porsche-718-cayman-gt4-clubsport-iracing.html"><span>Car Guide</span>Porsche 718 Cayman GT4 Clubsport iRacing setup and racecraft guide</a>
+      <a class="related-card" href="bmw-m-hybrid-v8-gtp-iracing-guide.html"><span>Car Guide</span>BMW M Hybrid V8 GTP iRacing Guide: Setup and Racecraft</a>
+      <a class="related-card" href="aston-martin-vantage-gt4-iracing-guide.html"><span>Car Guide</span>Aston Martin Vantage GT4 iRacing Setup and Driving Guide</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 RealIRacing · iRacing User: <strong>Carlos Martinez9</strong></p>
+    <p style="margin-top:6px;font-size:0.78rem;">
+      <a href="/">Home</a> · <a href="/blog/">Blog</a> ·
+      <a href="https://realiracing.com/go/" target="_blank">realiracing.com/go</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/contact.html">Contact</a>
+    </p>
+    <p class="dg-credit" style="margin-top:8px;font-size:0.78rem;text-align:center">A <a href="https://dongaston.com/" rel="noopener" style="color:inherit;text-decoration:underline">Don Gast&oacute;n</a> company</p>
+  <div class="nwm-credit" style="flex:1 1 100%;width:100%;box-sizing:border-box;margin-top:14px;padding-top:10px;border-top:1px solid rgba(128,128,128,.25);font-size:12px;line-height:1.6;text-align:center;opacity:1">Made by <a href="https://netwebmedia.com/?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;text-decoration:underline">NetWebMedia</a> · est. 2006 · <a class="nwm-credit-cta" href="https://netwebmedia.com/free-audit.html?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;font-weight:600;text-decoration:underline;white-space:nowrap">Want a site like this? Get a free audit →</a></div>
+  </footer>
+
+  <script src="/js/ga4.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/affiliates.js" defer></script>
+  <script src="/js/join.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (typeof renderGearBox === 'function') {
+        renderGearBox('rir-gear', ["moza-r9","moza-sr-p","monitor-1440p-120"], 'The gear in this guide');
+      }
+      if (window.RIR_AFF) { RIR_AFF.hydrateLinks(); }
+    });
+  </script>
+
+</body>
+</html>
