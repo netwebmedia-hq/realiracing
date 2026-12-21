@@ -59,6 +59,7 @@ jobs:
         id: reels
         run: |
           node _deploy/sync-event-reels.js
+          node _deploy/generate-blogs.js --reindex   # cards for any post the grid is missing
           echo "changed=$(git status --porcelain blog | wc -l)" >> "$GITHUB_OUTPUT"
 
       # ── Link-in-bio hub─────────────────────────────────────────────────
