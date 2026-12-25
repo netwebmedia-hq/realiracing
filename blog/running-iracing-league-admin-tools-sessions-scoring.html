@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Running an iRacing League: Admin Tools, Sessions, Scoring</title>
+  <meta name="description" content="Build a stable league structure with the right tools, session format, and points system. A practical blueprint for league admins managing cars, drivers, and results." />
+  <link rel="canonical" href="https://realiracing.com/blog/running-iracing-league-admin-tools-sessions-scoring.html" />
+  <meta property="og:title" content="Running an iRacing League: Admin Tools, Sessions, Scoring" />
+  <meta property="og:description" content="Build a stable league structure with the right tools, session format, and points system. A practical blueprint for league admins managing cars, drivers, and results." />
+  <meta property="og:url" content="https://realiracing.com/blog/running-iracing-league-admin-tools-sessions-scoring.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://realiracing.com/assets/photos/sim-cover.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="563" />
+  <meta property="og:image:alt" content="Cover art: overlapping waveforms" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://realiracing.com/assets/photos/sim-cover.jpg" />
+  <link rel="stylesheet" href="blog.css?v=20261123" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Running an iRacing League: Admin Tools, Sessions, Scoring",
+    "description": "Build a stable league structure with the right tools, session format, and points system. A practical blueprint for league admins managing cars, drivers, and results.",
+    "author": { "@type": "Person", "@id": "https://realiracing.com/#carlos", "name": "Carlos Martinez", "url": "https://realiracing.com/", "sameAs": ["https://www.youtube.com/@realtape","https://www.instagram.com/realiracing"] },
+    "publisher": { "@type": "Organization", "name": "RealIRacing", "url": "https://realiracing.com" },
+    "mainEntityOfPage": "https://realiracing.com/blog/running-iracing-league-admin-tools-sessions-scoring.html",
+    "image": "https://realiracing.com/assets/photos/sim-cover.jpg",
+    "datePublished": "2026-11-16",
+    "dateModified": "2026-11-16"
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realiracing.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://realiracing.com/blog/"},{"@type":"ListItem","position":3,"name":"Running an iRacing League: Admin Tools, Sessions, Scoring","item":"https://realiracing.com/blog/running-iracing-league-admin-tools-sessions-scoring.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ItemList","name":"The gear in this guide","itemListElement":[{"@type":"ListItem","position":1,"name":"MOZA R9 Direct Drive Wheelbase","description":"9 N·m direct drive — the base bolted to my rig right now","url":"https://realiracing.com/blog/running-iracing-league-admin-tools-sessions-scoring.html#rir-gear"},{"@type":"ListItem","position":2,"name":"Sim Racing Cockpit / Wheel Stand","description":"a rigid mount matters more than the brand — flex kills FFB detail","url":"https://realiracing.com/blog/running-iracing-league-admin-tools-sessions-scoring.html#rir-gear"}]}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between a hosted session and a league?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A hosted session is a one-off race that iRacing creates and closes after the event. A league is a series of hosted sessions tied together by a points table, standings, and persistent driver registration. You set the calendar, choose the cars and tracks, manage the grid rules, and keep all the results across a season. iRacing official series do that for you; a league means you do it." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I import results automatically from iRacing into my league website?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Most league management platforms (LeagueRanker, SimRacing.GP, and others) connect to the iRacing API using your league ID. After you create a hosted session and run a race, the platform polls iRacing for the results and imports them into your standings within minutes. You need to authenticate your league account with the platform once, and then it happens automatically. If you are using a spreadsheet, you can manually paste results or use a macro, but that is slower." }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I use the same points system as Formula 1 or make up my own?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The F1 system (25-18-15-12-10-8-6-4-2-1) is familiar and works well. But simpler systems like 10-9-8-7-6-5-4-3-2-1 or even flat points (everyone gets 10 points for finishing, one less per place behind first) can work too. Choose based on what you want to reward: a steep points curve rewards winning and consistency, while a flat curve means more drivers stay in contention and one bad race does not end the season. Test it for a few weeks and adjust if the championship is too runaway or too tight." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I handle protests and penalties fairly?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Create a simple protest form that asks for the driver name, the incident details, and a link to the replay clip with a timestamp. Set a deadline (48 hours after the race) and post a decision within 24 hours of that. Write your decision down and explain it briefly so drivers understand the standard. Use warnings first, points deductions second, and race bans only for repeat offenders or extreme unsportsmanlike conduct. Post all penalties visibly so the whole league knows the precedent and you are not accused of favoritism." }
+    }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">
+      <svg class="nav-logo-wheel" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#e8ff00" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#2a2d35" stroke-width="7"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#e8ff00" stroke-width="2" stroke-dasharray="14 56" stroke-dashoffset="-10"/>
+        <line x1="20" y1="20" x2="7" y2="24" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="33" y2="16" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="20" y2="34" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#e8ff00"/>
+      </svg>
+      <span>Real</span>IRacing
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#media">Media</a></li>
+      <li><a href="/#content">Content</a></li>
+      <li><a class="active" href="/blog/">Blog</a></li>
+      <li><a href="/packs/">Setup Packs</a></li>
+      <li><a href="/forum/">Forum</a></li>
+      <li><a href="/gear.html">My Rig</a></li>
+      <li><a href="/#platforms">Platforms</a></li>
+      <li><a class="nav-cta" href="https://www.youtube.com/@realtape" target="_blank">Subscribe</a></li>
+    </ul>
+  </nav>
+
+  <main class="article-wrap">
+    <p class="section-label">League Racing · Community</p>
+    <h1>Running an iRacing League: Admin Tools, Sessions, Scoring</h1>
+    <div class="article-meta">
+      <span class="author"><a href="https://dongaston.com/" rel="noopener" style="color:inherit">Carlos Martinez</a></span>
+      <span class="dot">·</span>
+      <span>Updated November 16, 2026</span>
+      <span class="dot">·</span>
+      <span>9 min read</span>
+      <span class="dot">·</span>
+      <a class="meta-gear" href="#rir-gear">Gear picks ↓</a>
+    </div>
+
+        <figure class="article-photo">
+          <img src="/assets/photos/sim-cover.jpg" width="1000" height="563" alt="Cover art: overlapping waveforms" srcset="/assets/photos/sim-cover-sm.jpg 560w, /assets/photos/sim-cover.jpg 1000w" sizes="(max-width: 760px) 100vw, 712px" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption>Illustration: RealiRacing</figcaption>
+        </figure>
+
+    <div class="article-body">
+      <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Some links on this page may earn RealIRacing a commission at no extra cost to you. Gear I personally race on is called out as such; other picks are researched recommendations.</p>
+
+      
+
+      <p class="article-lead">Running an iRacing league is not about driving fast. It is about keeping 12 to 30 drivers showing up on the same night, following the same rules, and trusting that the grid and championship are fair. That requires three things working together: a league management platform, a clear session structure, and a scoring system that rewards what you actually care about.</p>
+
+      <p>Most sim racers know the difference between hosted sessions and official series. A league sits in between. You build your own calendar, set your own cars and tracks, manage your own grid and license rules, and you keep the results. The technical backbone depends on which tools you choose, how you schedule races, and whether your points system encourages the racing culture you want.</p>
+
+      <h2>League Management Platforms and Tools</h2>
+
+      <p>iRacing itself provides hosted session creation, but it does not manage a multi-week championship or pull results automatically. That is where league management platforms come in. The most common options are dedicated websites and spreadsheets that sit on top of iRacing data.</p>
+
+      <p>A league management site reads your iRacing league ID and pulls results after each race, calculates standings, tracks penalties, and shows drivers their points and position in real time. Popular platforms include LeagueRanker, SimRacing.GP, and others that connect to the iRacing API. Many are free or low-cost and handle grid management, driver registration, and championship math automatically.</p>
+
+      <ul>
+        <li>Driver roster and license class verification (keeping rookies, A-class, and pros separated if you run split grids)</li>
+        <li>Automatic result import so you do not manually enter lap times after every race</li>
+        <li>Penalty logging (protest resolutions, DNF penalties, points deductions) that persist across the season</li>
+        <li>Standings and points display that updates in real time and shows championship gaps</li>
+        <li>Notification system so drivers know when they are registered, when the grid is locked, or when results are posted</li>
+        <li>Export and audit trails for disputes</li>
+      </ul>
+
+      <div class="tip-box">
+        <span class="box-label">API and Automation First</span>
+        <p>Before picking a platform, verify that it imports from the iRacing API and that you can customize point values and penalty rules. A platform that requires manual entry after every race will burn you out by week three.</p>
+      </div>
+
+      <p>If your league is very small or you want full control, a well-designed spreadsheet can work. Use VLOOKUP or similar formulas to reference iRacing league results, calculate points, and track grid assignments. The tradeoff is that you spend more time managing data yourself, but you have total flexibility on rules and penalties.</p>
+
+      <h2>Session Structure and Grid Management</h2>
+
+      <p>How you organize your races affects everything: driver morale, entry list turnout, and how much work you do each week. The most common formats are weekly series (same night every week), multi-round events, and endurance rotations. Each has different demands on your tooling and your time.</p>
+
+      <p>A weekly series means every driver races the same track on the same night, same time. Consistency is high, but you need a solid grid lock process so drivers do not miss the start. Most weekly leagues open registration a few days before the race, lock the grid 15-30 minutes before green flag, and auto-withdraw drivers who do not show up. That prevents last-minute no-shows from scrambling your points and grid order.</p>
+
+      <p>For multi-round events (think a sprint weekend with practice, qualify, and a race), you need to manage driver car setups between sessions. iRacing hosted sessions let you set the same car for all sessions, but drivers can still build different setups. Most leagues either allow free setup or request drivers run a baseline (and post questions in Discord so the admin can help). The goal is fast racing, not fast setup work.</p>
+
+      <ol>
+        <li>Open registration on Monday or Tuesday (3-4 days before race)</li>
+        <li>Post the official series rule book, track guide, and car specs in a pinned message</li>
+        <li>Lock the grid 20-30 minutes before the first session (practice, qualify, or race) so latecomers do not join</li>
+        <li>Run practice 15-30 minutes if your league includes new drivers</li>
+        <li>If you run qualifying, start it at a fixed time so drivers do not spread across the lobby for hours</li>
+        <li>Post the starting grid and confirm that all drivers see their qualifying position</li>
+        <li>Race at the scheduled time; do not delay for stragglers</li>
+      </ol>
+
+      <h2>Points Systems and Penalty Handling</h2>
+
+      <p>Your points system shapes the entire season. Some leagues use a simple 25-18-15-12-10-8-6-4-2-1 breakdown, others add bonus points for pole or fastest lap, and some use inversed grids or lottery-based grid selection to shuffle the field every week. The choice depends on your culture: do you reward pace, consistency, or simply showing up and racing clean?</p>
+
+      <p>A flat points structure (everyone in one division, same point values) is simplest to manage. Drivers know exactly what they are chasing. If you run split grids (pro drivers separate from amateurs, or by safety rating), you need separate point tables and a way to decide if a driver promoted mid-season gets pro or amateur points. Most leagues say: you race where you are registered for the season, or they set a cutoff date for moves.</p>
+
+      <ul>
+        <li>Standard Formula 1 style: 25-18-15-12-10-8-6-4-2-1, with 1 point for participation if you finish</li>
+        <li>Flat points: every position gets the same gap (e.g. 10 points for a win, 9 for second, 8 for third) so the field is tighter and mistakes matter less</li>
+        <li>Bonus points: add 2-4 points for pole position or fastest lap, rewarding one-lap pace and consistency</li>
+        <li>Dropped races: drop the worst 1-2 results, so a single DNF or bad week does not ruin the championship</li>
+        <li>Handicap or inverted grids: reverse the standings so the last-place driver starts up front next week, or use a ballast/fuel system if iRacing supports it, to shuffle the grid and prevent one team running away</li>
+      </ul>
+
+      <div class="tip-box">
+        <span class="box-label">Keep Scoring Simple at First</span>
+        <p>Start with a simple points system and add layers only if the league asks for them. Dropped races and bonus points add complexity but help drivers who have one bad night. Avoid overly punitive scoring: drivers should feel like one bad race can be recovered from, or they will not come back.</p>
+      </div>
+
+      <p>Penalties and protests are the hard part. When a driver spins another, hits the wall and causes a caution, or uses a shortcut, you need a clear escalation: warning, points deduction, race ban, or season-long suspension. Most leagues handle this via a protest form (a Google Form or Discord thread) where the aggrieved driver provides a replay clip and timestamp. You review it within 24-48 hours and post a ruling.</p>
+
+      <p>Common mistakes: punishing contact too hard on the first offense (drivers will not return), allowing repeat offenders to race without warnings (the field will resent it), and changing rules mid-season without notice (drivers will feel robbed). Write your rules down before week one. Publish penalties visibly so everyone knows the standard.</p>
+
+      <h2>Keeping the League Alive</h2>
+
+      <p>A league survives on turnout, communication, and consistency. The best tool and best points system will collapse if drivers do not know when to show up or if the admin vanishes for two weeks.</p>
+
+      <ul>
+        <li>Post the calendar and race times in one fixed place (Discord, a league website, or an email list) and do not change them without 2-3 weeks notice</li>
+        <li>Send a reminder 3 days before each race with the track, car, and registration link</li>
+        <li>Post results within 1-2 hours of the race so drivers can see the standings and talk about what happened while it is fresh</li>
+        <li>Hold a brief debrief or Q&A in Discord after the race (even 10 minutes) so drivers feel heard</li>
+        <li>Watch for drivers who stop showing up and ask if they are okay or if the league is not working for them</li>
+        <li>Rotate tracks and cars so every driver has a favorite race (variety keeps long seasons from getting stale)</li>
+      </ul>
+
+      <p>Consistency in administration is worth more than fancy features. Drivers will forgive a simple spreadsheet or a small league site if you are on top of grid locks, protest resolutions, and posting results on time. They will abandon a beautiful platform if the admin is flaky or plays favorites in penalties.</p>
+
+      <h2>Common Pitfalls and How to Avoid Them</h2>
+
+      <p>Turnout drops after week two or three for a reason. New leagues often fail because the admin underestimates how much work it takes to keep 20 drivers coordinated, or they let the first conflict fester instead of handling it immediately.</p>
+
+      <ul>
+        <li>Do not let disputes sit. A protest from week one that you ignore will poison the league by week five. Rule quickly and explain the decision.</li>
+        <li>Do not let one dominant driver or team run away unchallenged for the first half of the season without asking if the grid balancing is working. Consider inverted grids, tracks that suit other cars, or a mid-season mix to keep the championship close.</li>
+        <li>Do not add new rules mid-season without a vote or unanimous agreement. Drivers who signed up expecting one rule set will feel robbed if you suddenly change penalties or points.</li>
+        <li>Do not assume drivers will update their iRacing licenses or sign up on your platform the day before the race. Send reminders early and have a plan for latecomers (they race if there is space, but the grid is locked so they start at the back).</li>
+        <li>Do not run a race if fewer than half your registered drivers show up. Postpone it, run a fun practice session, or reschedule. A single race with 5 drivers will kill momentum for the whole season.</li>
+      </ul>
+
+      <p>Start small. A 12-driver league that meets every Thursday for 10 weeks is better than a 40-driver league that you cannot manage. You can always grow it next season once you know the rhythm and your tools.</p>
+
+      
+      <div class="tip-box rir-pitstop-callout">
+        <span class="box-label">From the RealiRacing shop</span>
+        <p><strong>Before your next session, free up your rig.</strong> NWM PitStop is the clean-up + stream-priority script set we run before every session &mdash; our own product, not a third-party pick. <a href="/packs/nwm-pitstop.html?utm_source=realiracing&amp;utm_medium=blog_callout&amp;utm_campaign=pitstop&amp;utm_content=running-iracing-league-admin-tools-sessions-scoring">See NWM PitStop &rarr;</a></p>
+      </div>
+
+      <div id="rir-gear"><div class="gear-box">
+        <span class="box-label">The gear in this guide</span>
+        <div class="table-scroll">
+          <table class="gear-table">
+            <thead><tr><th scope="col">Pick</th><th scope="col">Why it made the list</th><th scope="col">Tested?</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9 Direct Drive Wheelbase</a></th><td>9 N·m direct drive — the base bolted to my rig right now</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=sim+racing+cockpit+stand&amp;tag=realiracing-20" data-aff="cockpit" target="_blank" rel="sponsored noopener">Sim Racing Cockpit / Wheel Stand</a></th><td>a rigid mount matters more than the brand — flex kills FFB detail</td><td><span class="rig-badge rig-badge--rec">Researched pick</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aff-note">As an Amazon Associate I earn from qualifying purchases. Some links are affiliate links — I may earn a commission at no cost to you.</p>
+      </div></div>
+
+      <div class="cta-box">
+        <h3>Watch it, don't just read about it</h3>
+        <p>I stream and upload iRacing races on my MOZA R9 rig — real laps, real force feedback, real mistakes. See the gear from this guide working before you spend a cent.</p>
+        <a class="btn-primary" href="https://www.youtube.com/@realtape" target="_blank">▶ Subscribe on YouTube</a>
+      </div>
+      <div class="cta-box rir-pack-cta">
+        <h3>Skip the trial and error</h3>
+        <p>The force-feedback, pedal and baseline settings I actually race, written up as setup packs for MOZA, iRacing, ACC and Le Mans Ultimate. The opening section of each pack is free to read.</p>
+        <a class="btn-primary" href="/packs/">See the setup packs &rarr;</a>
+      </div>
+      <div class="cta-box rir-join-box">
+        <h3>Free FFB tuning checklist</h3>
+        <p>The order I tune force feedback in, from rig to wheelbase software to iRacing, plus the clipping check. Enter your email and the checklist opens right here. No spam, unsubscribe anytime.</p>
+        <form class="rir-join" method="post" novalidate data-api="https://netwebmedia.com/api/public/forms/submit" data-form="hub-realiracing-ffb" data-source="blog-ffb-checklist" data-campaign="ffb-checklist" data-dl="/ffb-checklist.html" data-ok="You're in. Here's your checklist:" data-bad="Enter a valid email." data-err="Something went wrong. Please try again.">
+          <div class="jr"><input id="rir-join-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@email.com" aria-label="Email address"><button class="btn-primary" type="submit">Send me the checklist</button></div>
+          <input class="hp" type="text" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="jm" role="status" aria-live="polite"></p>
+          <p class="fine">See the <a href="/privacy.html">privacy notice</a>.</p>
+        </form>
+      </div>
+
+      <h2>FAQ</h2>
+
+      <div class="faq-item">
+        <h3>What is the difference between a hosted session and a league?</h3>
+        <p>A hosted session is a one-off race that iRacing creates and closes after the event. A league is a series of hosted sessions tied together by a points table, standings, and persistent driver registration. You set the calendar, choose the cars and tracks, manage the grid rules, and keep all the results across a season. iRacing official series do that for you; a league means you do it.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How do I import results automatically from iRacing into my league website?</h3>
+        <p>Most league management platforms (LeagueRanker, SimRacing.GP, and others) connect to the iRacing API using your league ID. After you create a hosted session and run a race, the platform polls iRacing for the results and imports them into your standings within minutes. You need to authenticate your league account with the platform once, and then it happens automatically. If you are using a spreadsheet, you can manually paste results or use a macro, but that is slower.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Should I use the same points system as Formula 1 or make up my own?</h3>
+        <p>The F1 system (25-18-15-12-10-8-6-4-2-1) is familiar and works well. But simpler systems like 10-9-8-7-6-5-4-3-2-1 or even flat points (everyone gets 10 points for finishing, one less per place behind first) can work too. Choose based on what you want to reward: a steep points curve rewards winning and consistency, while a flat curve means more drivers stay in contention and one bad race does not end the season. Test it for a few weeks and adjust if the championship is too runaway or too tight.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How do I handle protests and penalties fairly?</h3>
+        <p>Create a simple protest form that asks for the driver name, the incident details, and a link to the replay clip with a timestamp. Set a deadline (48 hours after the race) and post a decision within 24 hours of that. Write your decision down and explain it briefly so drivers understand the standard. Use warnings first, points deductions second, and race bans only for repeat offenders or extreme unsportsmanlike conduct. Post all penalties visibly so the whole league knows the precedent and you are not accused of favoritism.</p>
+      </div>
+    </div>
+  </main>
+
+  <div class="related">
+    <h2>Keep reading</h2>
+    <div class="related-grid">
+      <a class="related-card" href="console-racing-iracing-pc-switch-guide.html"><span>iRacing Tips</span>Console Racing to iRacing on PC: What Changes and What Stays the Same</a>
+      <a class="related-card" href="endurance-racing-driver-swaps-iracing.html"><span>Technique</span>Endurance Racing and Driver Swaps on iRacing: A Practical Guide</a>
+      <a class="related-card" href="aston-martin-vantage-gt4-iracing-guide.html"><span>Car Guide</span>Aston Martin Vantage GT4 iRacing Setup and Driving Guide</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 RealIRacing · iRacing User: <strong>Carlos Martinez9</strong></p>
+    <p style="margin-top:6px;font-size:0.78rem;">
+      <a href="/">Home</a> · <a href="/blog/">Blog</a> ·
+      <a href="https://realiracing.com/go/" target="_blank">realiracing.com/go</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/contact.html">Contact</a>
+    </p>
+    <p class="dg-credit" style="margin-top:8px;font-size:0.78rem;text-align:center">A <a href="https://dongaston.com/" rel="noopener" style="color:inherit;text-decoration:underline">Don Gast&oacute;n</a> company</p>
+  <div class="nwm-credit" style="flex:1 1 100%;width:100%;box-sizing:border-box;margin-top:14px;padding-top:10px;border-top:1px solid rgba(128,128,128,.25);font-size:12px;line-height:1.6;text-align:center;opacity:1">Made by <a href="https://netwebmedia.com/?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;text-decoration:underline">NetWebMedia</a> · est. 2006 · <a class="nwm-credit-cta" href="https://netwebmedia.com/free-audit.html?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;font-weight:600;text-decoration:underline;white-space:nowrap">Want a site like this? Get a free audit →</a></div>
+  </footer>
+
+  <script src="/js/ga4.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/affiliates.js" defer></script>
+  <script src="/js/join.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (typeof renderGearBox === 'function') {
+        renderGearBox('rir-gear', ["moza-r9","cockpit"], 'The gear in this guide');
+      }
+      if (window.RIR_AFF) { RIR_AFF.hydrateLinks(); }
+    });
+  </script>
+
+</body>
+</html>

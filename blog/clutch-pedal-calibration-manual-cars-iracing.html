@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clutch Pedal Calibration for Manual Cars in iRacing</title>
+  <meta name="description" content="Get consistent shift behavior and faster lap times by tuning clutch bite point, linearity, and deadzone for manual transmissions." />
+  <link rel="canonical" href="https://realiracing.com/blog/clutch-pedal-calibration-manual-cars-iracing.html" />
+  <meta property="og:title" content="Clutch Pedal Calibration for Manual Cars in iRacing" />
+  <meta property="og:description" content="Get consistent shift behavior and faster lap times by tuning clutch bite point, linearity, and deadzone for manual transmissions." />
+  <meta property="og:url" content="https://realiracing.com/blog/clutch-pedal-calibration-manual-cars-iracing.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://realiracing.com/assets/photos/pedals-cover.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="563" />
+  <meta property="og:image:alt" content="Cover art: a rising series of bars" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://realiracing.com/assets/photos/pedals-cover.jpg" />
+  <link rel="stylesheet" href="blog.css?v=20261123" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Clutch Pedal Calibration for Manual Cars in iRacing",
+    "description": "Get consistent shift behavior and faster lap times by tuning clutch bite point, linearity, and deadzone for manual transmissions.",
+    "author": { "@type": "Person", "@id": "https://realiracing.com/#carlos", "name": "Carlos Martinez", "url": "https://realiracing.com/", "sameAs": ["https://www.youtube.com/@realtape","https://www.instagram.com/realiracing"] },
+    "publisher": { "@type": "Organization", "name": "RealIRacing", "url": "https://realiracing.com" },
+    "mainEntityOfPage": "https://realiracing.com/blog/clutch-pedal-calibration-manual-cars-iracing.html",
+    "image": "https://realiracing.com/assets/photos/pedals-cover.jpg",
+    "datePublished": "2026-11-16",
+    "dateModified": "2026-11-16"
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realiracing.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://realiracing.com/blog/"},{"@type":"ListItem","position":3,"name":"Clutch Pedal Calibration for Manual Cars in iRacing","item":"https://realiracing.com/blog/clutch-pedal-calibration-manual-cars-iracing.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ItemList","name":"The gear in this guide","itemListElement":[{"@type":"ListItem","position":1,"name":"MOZA SR-P Load Cell Pedals","description":"the pedals on my rig, managed in the same Pit House software as the R9","url":"https://realiracing.com/blog/clutch-pedal-calibration-manual-cars-iracing.html#rir-gear"},{"@type":"ListItem","position":2,"name":"Fanatec CSL Pedals + Load Cell Kit","description":"modular upgrade path inside the Fanatec ecosystem","url":"https://realiracing.com/blog/clutch-pedal-calibration-manual-cars-iracing.html#rir-gear"},{"@type":"ListItem","position":3,"name":"Thrustmaster Load Cell Pedals (T-LCM / Raceline III LC)","description":"budget load-cell brake over USB — the T-LCM itself is out of stock new on Amazon right now, so this opens Thrustmaster’s current Raceline pedals","url":"https://realiracing.com/blog/clutch-pedal-calibration-manual-cars-iracing.html#rir-gear"}]}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What's the difference between clutch bite point and dead zone?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Bite point is where the clutch starts to grip the engine during release. Dead zone is a range at the top of the pedal (fully released) where the clutch is fully engaged and input is ignored. A bite point of 70 percent means you must release 30 percent of the pedal before engagement starts. A dead zone of 3 percent means the top 3 percent of pedal travel produces no change in clutch grip." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do my wheels lock on downshift even with a smooth blip?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Linearity is too high, which creates too much engine braking force near the bite point. Lower linearity to 85-90 percent and test again. If locking persists, raise bite point by 5 percent so the clutch engages later and engine braking has less effect. Locking also happens if dead zone is too low; try raising it to 3-4 percent." }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I use the same clutch settings for every car?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. High-torque formula cars need sharper bite point control (60-70 percent, linearity 80-90 percent) because engine braking is severe. GT3 cars are more forgiving (70-80 percent bite point, 95-100 percent linearity). Save separate profiles for each car type or series you race and swap as needed." }
+    },
+    {
+      "@type": "Question",
+      "name": "My car stalls when I launch from the grid. What do I adjust?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Your bite point is too high, so the clutch doesn't engage until you've released the pedal too far. Lower bite point by 10 percent and try again. If the car still stalls, recalibrate your pedals in iRacing's controller settings to ensure the full range is recognized, then lower bite point again." }
+    }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">
+      <svg class="nav-logo-wheel" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#e8ff00" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#2a2d35" stroke-width="7"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#e8ff00" stroke-width="2" stroke-dasharray="14 56" stroke-dashoffset="-10"/>
+        <line x1="20" y1="20" x2="7" y2="24" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="33" y2="16" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="20" y2="34" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#e8ff00"/>
+      </svg>
+      <span>Real</span>IRacing
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#media">Media</a></li>
+      <li><a href="/#content">Content</a></li>
+      <li><a class="active" href="/blog/">Blog</a></li>
+      <li><a href="/packs/">Setup Packs</a></li>
+      <li><a href="/forum/">Forum</a></li>
+      <li><a href="/gear.html">My Rig</a></li>
+      <li><a href="/#platforms">Platforms</a></li>
+      <li><a class="nav-cta" href="https://www.youtube.com/@realtape" target="_blank">Subscribe</a></li>
+    </ul>
+  </nav>
+
+  <main class="article-wrap">
+    <p class="section-label">Setup Guides · Pedals</p>
+    <h1>Clutch Pedal Calibration for Manual Cars in iRacing</h1>
+    <div class="article-meta">
+      <span class="author"><a href="https://dongaston.com/" rel="noopener" style="color:inherit">Carlos Martinez</a></span>
+      <span class="dot">·</span>
+      <span>Updated November 16, 2026</span>
+      <span class="dot">·</span>
+      <span>8 min read</span>
+      <span class="dot">·</span>
+      <a class="meta-gear" href="#rir-gear">Gear picks ↓</a>
+    </div>
+
+        <figure class="article-photo">
+          <img src="/assets/photos/pedals-cover.jpg" width="1000" height="563" alt="Cover art: a rising series of bars" srcset="/assets/photos/pedals-cover-sm.jpg 560w, /assets/photos/pedals-cover.jpg 1000w" sizes="(max-width: 760px) 100vw, 712px" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption>Illustration: RealiRacing</figcaption>
+        </figure>
+
+    <div class="article-body">
+      <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Some links on this page may earn RealIRacing a commission at no extra cost to you. Gear I personally race on is called out as such; other picks are researched recommendations.</p>
+
+      
+
+      <p class="article-lead">Manual transmissions in iRacing reward precision, but only if your clutch pedal is calibrated correctly. A poorly tuned clutch causes wheel spin on downshifts, sluggish upshifts, and costly stalls on restarts. The setup process is straightforward once you understand what each parameter does and why it matters for shift timing, engine braking, and smooth throttle application.</p>
+
+      <p>Unlike throttle or brake pedals, the clutch doesn't just measure travel distance. It controls engine disconnection during gear changes and engine braking force on downshifts. iRacing's clutch model responds to bite point position, the angle at which the clutch starts to grip, and how quickly you release it. Get this wrong, and you'll spend a lap regaining control after every downshift.</p>
+
+      <h2>Understanding clutch bite point and linearity</h2>
+
+      <p>Bite point is the pedal position where the clutch begins to engage the engine. If your bite point is set too low (too much pedal travel before engagement), you'll need a larger motion to blip the throttle and shift smoothly. If it's set too high (engagement starts near the top), a small pedal twitch can cause wheel spin or stalling.</p>
+
+      <p>Linearity controls how the clutch grip increases as you release the pedal. A linear curve (100 percent) means grip increases evenly across the full range. A lower linearity value creates a more aggressive engagement near the bite point, then levels off, giving you finer control in the sensitive zone where engine braking happens.</p>
+
+      <ul>
+        <li>Bite point: typically 60 to 85 percent for road cars; lower values (50-70 percent) for high-torque racing cars</li>
+        <li>Linearity: 100 percent for predictable, even response; 70 to 90 percent if you want more precision near bite point</li>
+        <li>Start with 70 percent linearity and adjust up only if you need sharper control over engine braking force</li>
+      </ul>
+
+      <h2>Dead zone and peak force settings</h2>
+
+      <p>Dead zone creates a range at the top of the pedal (fully released) where the clutch is fully engaged and no longer responding to input. This prevents small vibrations or noise from the pedal affecting your lap. Most drivers use 2 to 5 percent dead zone.</p>
+
+      <p>Peak force is the maximum clutch engagement pressure. In iRacing, this is capped at 100 percent, but you can lower it to soften the engagement curve if you find the clutch locks up too aggressively. For manual transmissions, 90 to 100 percent is standard; drop to 80 percent only if you're fighting uncontrollable wheel spin on every downshift.</p>
+
+      <div class="tip-box">
+        <span class="box-label">Setup Tip</span>
+        <p>Start with zero dead zone when you first tune your clutch, then add 2 to 3 percent and test a few shifts. You'll feel the difference immediately if the pedal is too sensitive or too loose at full release.</p>
+      </div>
+
+      <h2>Testing and tuning your clutch in practice</h2>
+
+      <p>Load a test car (a manual GT3 or Formula car works well) in a practice session and find a straight with space to accelerate and brake hard. The goal is to shift smoothly without locking the wheels on downshift or spinning wheels on upshift.</p>
+
+      <ol>
+        <li>Accelerate from a standstill in first gear. The car should launch smoothly without stalling or jerking. If it stalls, your bite point is too high.</li>
+        <li>Blip the throttle mid-shift (downshift), then release the clutch. Wheels should not lock up or slide. If they do, lower your linearity to reduce engine braking intensity, or increase bite point slightly.</li>
+        <li>Upshift at steady throttle. The car should catch gear cleanly without wheel spin. Spin on upshift means bite point is too low or linearity is too high.</li>
+        <li>Perform a few consecutive gear changes at racing pace. Shifts should feel identical each time. If shift behavior varies, dead zone is too high or your pedal needs calibration.</li>
+      </ol>
+
+      <h2>Practical settings for common car types</h2>
+
+      <p>Different cars have different engine torque characteristics, so your clutch tuning should adapt. Formula cars need sharper control because engine braking is severe. GT cars are more forgiving because they have gearbox protection and lower peak torque.</p>
+
+      <ul>
+        <li><strong>Formula or open-wheel manual</strong>. Bite point 60-70 percent, linearity 80-90 percent, 1-2 percent dead zone. High linearity means engine braking is easier to modulate for trail braking.</li>
+        <li><strong>GT3 or sports car manual</strong>. Bite point 70-80 percent, linearity 95-100 percent, 2-3 percent dead zone. Lower linearity sensitivity is acceptable because torque is spread across a wider RPM band.</li>
+        <li><strong>Stock car or oval manual (rare)</strong>. Bite point 75-85 percent, linearity 100 percent, 3-5 percent dead zone. Oval cars rarely require precision clutch modulation, so a standard setup works.</li>
+      </ul>
+
+      <p>Test your chosen settings in a qualifying session at a track where you're comfortable. If you catch a snap oversteer on downshift, lower your linearity by 5 percent. If shifts feel sluggish or the car won't lock in gear, raise bite point by 5 percent and test again.</p>
+
+      <h2>Common mistakes and fixes</h2>
+
+      <p>Stalling on restart or launch: bite point too high. Lower it by 10 percent and try again. Wheel spin on upshift or throttle application: bite point too low or linearity too low. Raise bite point first, test, then adjust linearity if needed.</p>
+
+      <p>Locking wheels on downshift or severe oversteer: linearity too high or dead zone too low. Start by raising dead zone to 3-4 percent, then lower linearity to 85 percent if the problem persists. Inconsistent shift behavior or clutch catching randomly: pedal calibration is off. Recalibrate your load cell pedals in Windows or your pedal software, then reset iRacing clutch settings to default and re-tune.</p>
+
+      <p>Remember that your clutch setup is not a one-time setting. Temperature swings during long endurance races can change how your pedal responds, and different cars require different tuning. Save two or three clutch profiles (one for formula, one for GT3, one for stock cars) and swap between them as you change series. This beats spending ten minutes tuning clutch at the start of every race.</p>
+
+      <div class="tip-box">
+        <span class="box-label">Must Do First</span>
+        <p>If you're using load cell pedals like the <a href="https://www.amazon.com/s?k=MOZA+SR-P+pedals&amp;rh=p_89%3AMOZA&amp;tag=realiracing-20" data-aff="moza-sr-p" target="_blank" rel="sponsored noopener">MOZA SR-P</a> or similar, calibrate your pedals in iRacing's controller settings first (press fully down, then fully up). Do this before you adjust clutch bite point or linearity. A miscalibrated pedal range will throw off all your tuning.</p>
+      </div>
+
+      <p>Once your clutch is dialed in, you'll notice smoother shifts, faster lap times, and far fewer incidents caused by wheel spin or stalling. The setup takes 20 minutes in a test session but saves countless laps wasted to recovery. For more on pedal tuning, see the <a href="best-sim-racing-pedals-iracing-2026.html">pedal buyer's guide</a>, which covers how load cell feel affects clutch response.</p>
+
+      
+      <div class="tip-box rir-pitstop-callout">
+        <span class="box-label">From the RealiRacing shop</span>
+        <p><strong>Before your next session, free up your rig.</strong> NWM PitStop is the clean-up + stream-priority script set we run before every session &mdash; our own product, not a third-party pick. <a href="/packs/nwm-pitstop.html?utm_source=realiracing&amp;utm_medium=blog_callout&amp;utm_campaign=pitstop&amp;utm_content=clutch-pedal-calibration-manual-cars-iracing">See NWM PitStop &rarr;</a></p>
+      </div>
+
+      <div id="rir-gear"><div class="gear-box">
+        <span class="box-label">The gear in this guide</span>
+        <div class="table-scroll">
+          <table class="gear-table">
+            <thead><tr><th scope="col">Pick</th><th scope="col">Why it made the list</th><th scope="col">Tested?</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=MOZA+SR-P+pedals&amp;rh=p_89%3AMOZA&amp;tag=realiracing-20" data-aff="moza-sr-p" target="_blank" rel="sponsored noopener">MOZA SR-P Load Cell Pedals</a></th><td>the pedals on my rig, managed in the same Pit House software as the R9</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=Fanatec+CSL+pedals+load+cell+kit&amp;tag=realiracing-20" data-aff="fanatec-csl-pedals-lc" target="_blank" rel="sponsored noopener">Fanatec CSL Pedals + Load Cell Kit</a></th><td>modular upgrade path inside the Fanatec ecosystem</td><td><span class="rig-badge rig-badge--rec">Researched pick</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=Thrustmaster+load+cell+pedals&amp;rh=p_89%3AThrustmaster&amp;tag=realiracing-20" data-aff="thrustmaster-t-lcm" target="_blank" rel="sponsored noopener">Thrustmaster Load Cell Pedals (T-LCM / Raceline III LC)</a></th><td>budget load-cell brake over USB — the T-LCM itself is out of stock new on Amazon right now, so this opens Thrustmaster’s current Raceline pedals</td><td><span class="rig-badge rig-badge--rec">Researched pick</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aff-note">As an Amazon Associate I earn from qualifying purchases. Some links are affiliate links — I may earn a commission at no cost to you.</p>
+      </div></div>
+
+      <div class="cta-box">
+        <h3>Watch it, don't just read about it</h3>
+        <p>I stream and upload iRacing races on my MOZA R9 rig — real laps, real force feedback, real mistakes. See the gear from this guide working before you spend a cent.</p>
+        <a class="btn-primary" href="https://www.youtube.com/@realtape" target="_blank">▶ Subscribe on YouTube</a>
+      </div>
+      <div class="cta-box rir-pack-cta">
+        <h3>Skip the trial and error</h3>
+        <p>The force-feedback, pedal and baseline settings I actually race, written up as setup packs for MOZA, iRacing, ACC and Le Mans Ultimate. The opening section of each pack is free to read.</p>
+        <a class="btn-primary" href="/packs/">See the setup packs &rarr;</a>
+      </div>
+      <div class="cta-box rir-join-box">
+        <h3>Free FFB tuning checklist</h3>
+        <p>The order I tune force feedback in, from rig to wheelbase software to iRacing, plus the clipping check. Enter your email and the checklist opens right here. No spam, unsubscribe anytime.</p>
+        <form class="rir-join" method="post" novalidate data-api="https://netwebmedia.com/api/public/forms/submit" data-form="hub-realiracing-ffb" data-source="blog-ffb-checklist" data-campaign="ffb-checklist" data-dl="/ffb-checklist.html" data-ok="You're in. Here's your checklist:" data-bad="Enter a valid email." data-err="Something went wrong. Please try again.">
+          <div class="jr"><input id="rir-join-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@email.com" aria-label="Email address"><button class="btn-primary" type="submit">Send me the checklist</button></div>
+          <input class="hp" type="text" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="jm" role="status" aria-live="polite"></p>
+          <p class="fine">See the <a href="/privacy.html">privacy notice</a>.</p>
+        </form>
+      </div>
+
+      <h2>FAQ</h2>
+
+      <div class="faq-item">
+        <h3>What's the difference between clutch bite point and dead zone?</h3>
+        <p>Bite point is where the clutch starts to grip the engine during release. Dead zone is a range at the top of the pedal (fully released) where the clutch is fully engaged and input is ignored. A bite point of 70 percent means you must release 30 percent of the pedal before engagement starts. A dead zone of 3 percent means the top 3 percent of pedal travel produces no change in clutch grip.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Why do my wheels lock on downshift even with a smooth blip?</h3>
+        <p>Linearity is too high, which creates too much engine braking force near the bite point. Lower linearity to 85-90 percent and test again. If locking persists, raise bite point by 5 percent so the clutch engages later and engine braking has less effect. Locking also happens if dead zone is too low; try raising it to 3-4 percent.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Should I use the same clutch settings for every car?</h3>
+        <p>No. High-torque formula cars need sharper bite point control (60-70 percent, linearity 80-90 percent) because engine braking is severe. GT3 cars are more forgiving (70-80 percent bite point, 95-100 percent linearity). Save separate profiles for each car type or series you race and swap as needed.</p>
+      </div>
+      <div class="faq-item">
+        <h3>My car stalls when I launch from the grid. What do I adjust?</h3>
+        <p>Your bite point is too high, so the clutch doesn't engage until you've released the pedal too far. Lower bite point by 10 percent and try again. If the car still stalls, recalibrate your pedals in iRacing's controller settings to ensure the full range is recognized, then lower bite point again.</p>
+      </div>
+    </div>
+  </main>
+
+  <div class="related">
+    <h2>Keep reading</h2>
+    <div class="related-grid">
+      <a class="related-card" href="sim-racing-wheel-settings-for-oval.html"><span>Setup Guides</span>Sim Racing Wheel Settings for Oval Racing — What Changes from Road Course</a>
+      <a class="related-card" href="baseline-setup-vs-setup-shops-when-to-stop-fiddling.html"><span>Setup Guides</span>Baseline Setups vs. Setup Shops: When to Stop Fiddling</a>
+      <a class="related-card" href="moza-r9-iracing-settings.html"><span>Setup Guides</span>MOZA R9 iRacing Settings — The Complete FFB Guide (2026)</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 RealIRacing · iRacing User: <strong>Carlos Martinez9</strong></p>
+    <p style="margin-top:6px;font-size:0.78rem;">
+      <a href="/">Home</a> · <a href="/blog/">Blog</a> ·
+      <a href="https://realiracing.com/go/" target="_blank">realiracing.com/go</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/contact.html">Contact</a>
+    </p>
+    <p class="dg-credit" style="margin-top:8px;font-size:0.78rem;text-align:center">A <a href="https://dongaston.com/" rel="noopener" style="color:inherit;text-decoration:underline">Don Gast&oacute;n</a> company</p>
+  <div class="nwm-credit" style="flex:1 1 100%;width:100%;box-sizing:border-box;margin-top:14px;padding-top:10px;border-top:1px solid rgba(128,128,128,.25);font-size:12px;line-height:1.6;text-align:center;opacity:1">Made by <a href="https://netwebmedia.com/?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;text-decoration:underline">NetWebMedia</a> · est. 2006 · <a class="nwm-credit-cta" href="https://netwebmedia.com/free-audit.html?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;font-weight:600;text-decoration:underline;white-space:nowrap">Want a site like this? Get a free audit →</a></div>
+  </footer>
+
+  <script src="/js/ga4.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/affiliates.js" defer></script>
+  <script src="/js/join.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (typeof renderGearBox === 'function') {
+        renderGearBox('rir-gear', ["moza-sr-p","fanatec-csl-pedals-lc","thrustmaster-t-lcm"], 'The gear in this guide');
+      }
+      if (window.RIR_AFF) { RIR_AFF.hydrateLinks(); }
+    });
+  </script>
+
+</body>
+</html>

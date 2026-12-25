@@ -46,8 +46,8 @@
 - [HOTAS and Button Panels for Sim Racing: Setup and Real Trade-offs](https://realiracing.com/blog/hotas-button-panels-sim-racing-rig.html): Learn how to mount HOTAS sticks and button panels on a racing rig, what they're actually useful for, and how to avoid wasting money on gear that sits unused.
 - [Knoxville Raceway iRacing Dirt Guide: Setup, Lines, and Strategy](https://realiracing.com/blog/knoxville-raceway-iracing-dirt-guide.html): Master Knoxville's high-banked dirt oval with proven setup choices, racing lines, and tire strategy for consistent podiums in iRacing.
 - [Cold Tires on the out-lap: how to build heat safely](https://realiracing.com/blog/cold-tyres-out-lap-first-corners-iracing.html): Cold tires won't grip. Learn how to manage the out-lap and first two corners to build heat without losing time or crashing into turn one.
-- [iRacing Button Mapping: What I Bind to My Wheel Buttons First](https://realiracing.com/blog/iracing-button-mapping-wheel-buttons-first-binds.html): A rim only has a handful of buttons. Here is which iRacing controls I put under my thumbs first, and which ones I leave on the keyboard.
-- [iRacing Virtual Mirror and Look Left/Right: Seeing the Cars Beside You on One Screen](https://realiracing.com/blog/iracing-virtual-mirror-look-left-right-single-screen.html): How I combine the iRacing virtual mirror, look left/right buttons, the Relative and the spotter to avoid side contact on a single monitor.
+- [Running an iRacing League: Admin Tools, Sessions, Scoring](https://realiracing.com/blog/running-iracing-league-admin-tools-sessions-scoring.html): Build a stable league structure with the right tools, session format, and points system. A practical blueprint for league admins managing cars, drivers, and results.
+- [Clutch Pedal Calibration for Manual Cars in iRacing](https://realiracing.com/blog/clutch-pedal-calibration-manual-cars-iracing.html): Get consistent shift behavior and faster lap times by tuning clutch bite point, linearity, and deadzone for manual transmissions.
 
 ## More
 - Sitemap: https://realiracing.com/sitemap.xml
