@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Playing iRacing on a Gamepad: Can You Race Without a Wheel?</title>
+  <meta name="description" content="Gamepad control in iRacing is functional but demands different technique. Learn what works, what doesn't, and when a wheel becomes essential." />
+  <link rel="canonical" href="https://realiracing.com/blog/iracing-gamepad-controller-playable-without-wheel.html" />
+  <meta property="og:title" content="Playing iRacing on a Gamepad: Can You Race Without a Wheel?" />
+  <meta property="og:description" content="Gamepad control in iRacing is functional but demands different technique. Learn what works, what doesn't, and when a wheel becomes essential." />
+  <meta property="og:url" content="https://realiracing.com/blog/iracing-gamepad-controller-playable-without-wheel.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://realiracing.com/assets/photos/wheel-cover.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="563" />
+  <meta property="og:image:alt" content="Cover art: concentric arcs turning about a centre" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://realiracing.com/assets/photos/wheel-cover.jpg" />
+  <link rel="stylesheet" href="blog.css?v=20261123" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Playing iRacing on a Gamepad: Can You Race Without a Wheel?",
+    "description": "Gamepad control in iRacing is functional but demands different technique. Learn what works, what doesn't, and when a wheel becomes essential.",
+    "author": { "@type": "Person", "@id": "https://realiracing.com/#carlos", "name": "Carlos Martinez", "url": "https://realiracing.com/", "sameAs": ["https://www.youtube.com/@realtape","https://www.instagram.com/realiracing"] },
+    "publisher": { "@type": "Organization", "name": "RealIRacing", "url": "https://realiracing.com" },
+    "mainEntityOfPage": "https://realiracing.com/blog/iracing-gamepad-controller-playable-without-wheel.html",
+    "image": "https://realiracing.com/assets/photos/wheel-cover.jpg",
+    "datePublished": "2026-11-16",
+    "dateModified": "2026-11-16"
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realiracing.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://realiracing.com/blog/"},{"@type":"ListItem","position":3,"name":"Playing iRacing on a Gamepad: Can You Race Without a Wheel?","item":"https://realiracing.com/blog/iracing-gamepad-controller-playable-without-wheel.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ItemList","name":"The gear in this guide","itemListElement":[{"@type":"ListItem","position":1,"name":"MOZA R9 Direct Drive Wheelbase","description":"9 N·m direct drive — the base bolted to my rig right now","url":"https://realiracing.com/blog/iracing-gamepad-controller-playable-without-wheel.html#rir-gear"},{"@type":"ListItem","position":2,"name":"Thrustmaster T300 RS GT","description":"long-standing budget pick","url":"https://realiracing.com/blog/iracing-gamepad-controller-playable-without-wheel.html#rir-gear"},{"@type":"ListItem","position":3,"name":"MOZA R5 Bundle","description":"entry direct drive — the first real fidelity jump","url":"https://realiracing.com/blog/iracing-gamepad-controller-playable-without-wheel.html#rir-gear"}]}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I race official iRacing series on a gamepad?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Technically yes, but you will start last and finish last in most fields. Official series are populated by wheel users who have steering feedback, analog pedal precision, and years of muscle memory. A gamepad removes all three. You can complete races and earn iRating, but climbing the ladder is significantly slower. Some drivers do it, but it is harder than it needs to be." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is oval racing harder on a gamepad than road racing?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, significantly. Oval racing demands consistent steering inputs at fractional degrees to maintain the racing line through long turns. A joystick cannot deliver that precision reliably. Road racing has shorter corners and more margin for small steering errors. A gamepad is worse at ovals by a wide margin." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the first upgrade I should buy if I move from gamepad to wheel?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A direct drive wheel like a MOZA R9. Steering feedback and force feedback are what a gamepad cannot provide, and they give you immediate lap-time gains and fatigue reduction. Load cell pedals come second. A cockpit frame comes third. Buy in that order." }
+    },
+    {
+      "@type": "Question",
+      "name": "How many hours should I spend on a gamepad before switching to a wheel?",
+      "acceptedAnswer": { "@type": "Answer", "text": "One to two weeks of regular practice. That is enough time to learn the iRacing interface, understand your preferred series, and confirm you enjoy the game. Beyond that, the gamepad becomes a limitation, not a learning tool. If you are racing weekly after two weeks, buy a wheel." }
+    }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">
+      <svg class="nav-logo-wheel" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#e8ff00" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#2a2d35" stroke-width="7"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#e8ff00" stroke-width="2" stroke-dasharray="14 56" stroke-dashoffset="-10"/>
+        <line x1="20" y1="20" x2="7" y2="24" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="33" y2="16" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="20" y2="34" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#e8ff00"/>
+      </svg>
+      <span>Real</span>IRacing
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#media">Media</a></li>
+      <li><a href="/#content">Content</a></li>
+      <li><a class="active" href="/blog/">Blog</a></li>
+      <li><a href="/packs/">Setup Packs</a></li>
+      <li><a href="/forum/">Forum</a></li>
+      <li><a href="/gear.html">My Rig</a></li>
+      <li><a href="/#platforms">Platforms</a></li>
+      <li><a class="nav-cta" href="https://www.youtube.com/@realtape" target="_blank">Subscribe</a></li>
+    </ul>
+  </nav>
+
+  <main class="article-wrap">
+    <p class="section-label">iRacing Tips · Gear</p>
+    <h1>Playing iRacing on a Gamepad: Can You Race Without a Wheel?</h1>
+    <div class="article-meta">
+      <span class="author"><a href="https://dongaston.com/" rel="noopener" style="color:inherit">Carlos Martinez</a></span>
+      <span class="dot">·</span>
+      <span>Updated November 16, 2026</span>
+      <span class="dot">·</span>
+      <span>9 min read</span>
+      <span class="dot">·</span>
+      <a class="meta-gear" href="#rir-gear">Gear picks ↓</a>
+    </div>
+
+        <figure class="article-photo">
+          <img src="/assets/photos/wheel-cover.jpg" width="1000" height="563" alt="Cover art: concentric arcs turning about a centre" srcset="/assets/photos/wheel-cover-sm.jpg 560w, /assets/photos/wheel-cover.jpg 1000w" sizes="(max-width: 760px) 100vw, 712px" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption>Illustration: RealiRacing</figcaption>
+        </figure>
+
+    <div class="article-body">
+      <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Some links on this page may earn RealIRacing a commission at no extra cost to you. Gear I personally race on is called out as such; other picks are researched recommendations.</p>
+
+      
+
+      <p class="article-lead">iRacing supports gamepad input natively. You can connect an Xbox or PlayStation controller to your PC and race. It works. But working and racing competitively are not the same thing. A gamepad removes steering feedback, eliminates fine throttle modulation, and forces you to work around iRacing's design assumptions, which are built around analog pedal axes and smooth steering wheel input. The question isn't whether you can play iRacing on a gamepad. The question is whether you will enjoy it, improve, or stay there.</p>
+
+      <p>Many drivers ask this because they already own a controller, or they want to try iRacing before spending on a wheel. That is a reasonable impulse. This guide explains what you will and will not be able to do, and where the limits actually bite.</p>
+
+      <h2>What a gamepad can do</h2>
+
+      <p>A gamepad gives you two analog sticks and trigger buttons. iRacing maps the right trigger to throttle and left trigger to brake. The right stick controls steering. This arrangement is functional for practice laps, testing setups, and AI races at amateur difficulty. You will not get damage, spins, or barrier contact are all recoverable if you drive smoothly.</p>
+
+      <p>Single-player time trials and practice sessions feel manageable. Throttle control via trigger pressure is coarse compared to a pedal, but constant. Braking has the same limitation. Steering on a stick is imprecise at the limit. It works for road courses more than ovals because oval racing rewards consistent, small steering inputs at the edge of grip, and a joystick cannot deliver that consistently across a full corner.</p>
+
+      <ul>
+        <li>Practice sessions and time trials: fully playable, though slower than wheel drivers</li>
+        <li>AI races at Rookie or Advanced difficulty: manageable if you drive smoothly</li>
+        <li>Road courses: more forgiving than ovals for stick steering</li>
+        <li>Casual hosted sessions: possible if you accept mid-field pace</li>
+        <li>Setup testing: adequate for relative comparison between configurations</li>
+      </ul>
+
+      <h2>Where the gamepad breaks down</h2>
+
+      <p>Official races are where the limits emerge. iRacing official series are populated by drivers with wheels, and even at Rookie level, the field has muscle memory, wheel feedback, and throttle precision that a controller cannot match. You will start further back and finish further back.</p>
+
+      <p>Oval racing is the first wall. Turn-in points, throttle modulation in the apex, and exit acceleration require steering inputs at half-degree increments. A joystick has digital detents in the stick mechanism. You are always slightly over or under where you intend. Lap times suffer. Consistency suffers. After ten laps, your hands ache from compensating.</p>
+
+      <p>Rain and damage multiply the problem. Wet track grip changes constantly. You need to find the grip threshold by feel through the wheel. A gamepad gives you nothing. You are steering blind. Damage changes handling balance mid-corner. A wheel driver feels it and corrects. You apply the same stick input to a car that now behaves differently, and you crash.</p>
+
+      <p>Multi-class racing and traffic also expose the limitation. Defending or overtaking requires precise steering at the limit while managing throttle slip. That simultaneous control is native to a wheel. On a stick, you are managing two independent analog axes without the mechanical coupling that makes a wheel intuitive. Close racing becomes a lottery.</p>
+
+      <ul>
+        <li>Official races: competitive disadvantage grows with field strength</li>
+        <li>Oval racing: steering precision requirements exceed what a stick reliably delivers</li>
+        <li>Wet weather: no tactile feedback to find the grip limit by feel</li>
+        <li>Damage: handling changes go undetected until you crash</li>
+        <li>Wheel-to-wheel racing: simultaneous steering and throttle control is clunky</li>
+        <li>Long stints: hand fatigue and repetitive strain from stick compensation</li>
+      </ul>
+
+      <h2>The throttle and brake precision gap</h2>
+
+      <p>Many gamepad drivers think steering is the main problem. Throttle control is actually worse. A trigger button is a linear analog input, like an accelerator pedal. That sounds good until you need to hold exactly 87 percent throttle through a medium-speed corner while the car is yawing. A pedal lets you do it by feel and muscle memory. A trigger requires you to watch your telemetry gauge. By then, you have already locked the wheels or spun the rear.</p>
+
+      <p>Braking is the same. Threshold braking, the technique that separates amateur from faster drivers, means finding the exact pressure where the wheels are on the verge of locking but not locked. This is feel-based. A load cell pedal gives you physical feedback. A trigger gives you nothing. You brake to a pressure value you have memorized, but that value changes with track temperature, tire wear, fuel load, and damage. You cannot adapt in real time.</p>
+
+      <div class="tip-box">
+        <span class="box-label">Telemetry truth</span>
+        <p>Turn on the telemetry overlay (black box) if you race on a gamepad. Watch throttle and brake traces during replays. You will see inconsistency that a pedal driver would catch by feel. That inconsistency is lap time you are leaving on the table.</p>
+      </div>
+
+      <h2>Setup sensitivity you cannot feel</h2>
+
+      <p>One common suggestion is that a gamepad is fine for learning setups. It is not. Setup changes in iRacing are small. A 1 percent change in spring rate affects how the car responds to your mid-corner throttle input. A 0.5 N/mm change in damping shifts the grip threshold by millimeters. A wheel driver feels these changes immediately. Brake balance shifts 2 percent? A wheel driver knows within one corner. A gamepad driver logs three laps, compares lap times, and waits for the variance to settle because they cannot feel the difference lap-to-lap.</p>
+
+      <p>You can still tune on a gamepad. It just takes longer, and you will miss subtle improvements that come from driver feedback, not stopwatch feedback. If your goal is to learn iRacing fundamentals, a gamepad is good enough. If your goal is to understand how setups actually change the car, you need a wheel.</p>
+
+      <h2>When a gamepad is actually enough</h2>
+
+      <p>Be honest about what you want to do. If your goal is to try iRacing before spending money, run five practice sessions and a few time trials. You will understand the game, the UI, the community, and whether you enjoy oval racing or road racing more. A gamepad is completely adequate for that.</p>
+
+      <p>If your goal is to race in official series, stay competitive in your safety rating band, and improve your iRating, stop here. Buy a wheel. A used <a href="https://www.amazon.com/s?k=MOZA+R5+bundle&amp;rh=p_89%3AMOZA&amp;tag=realiracing-20" data-aff="moza-r5" target="_blank" rel="sponsored noopener">MOZA R5</a> or entry <a href="https://www.amazon.com/dp/B0FBGZHFN3?tag=realiracing-20" data-aff="fanatec-csl-dd" target="_blank" rel="sponsored noopener">Fanatec CSL DD</a> will cost less than a year of iRacing subscription, and the improvement in pace is immediate and measurable.</p>
+
+      <p>If your goal is to race in hosted leagues or casual sessions with friends, a gamepad works. You will not be as fast, and you will work harder to stay on the track. If the goal is fun, that is enough.</p>
+
+      <ul>
+        <li>Single-player AI races: gamepad is fully sufficient</li>
+        <li>Casual hosted sessions with friends: playable, accept slower pace</li>
+        <li>Trial and evaluation of iRacing: adequate for 1-2 weeks</li>
+        <li>Official ranked series: wheel becomes necessary for consistent improvement</li>
+      </ul>
+
+      <h2>The upgrade path from gamepad to wheel</h2>
+
+      <p>If you decide to move to a wheel, do not overthink it. An entry direct drive wheel like the <a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9</a> or a belt-drive wheel like a <a href="https://www.amazon.com/dp/B01M1L2NRL?tag=realiracing-20" data-aff="thrustmaster-t300" target="_blank" rel="sponsored noopener">Thrustmaster T300</a> will feel like a different game. Your first lap on a wheel will be faster than your best gamepad lap, even if you are rusty. The steering feedback alone changes what your brain can do.</p>
+
+      <p>You do not need a full rig immediately. A wheel on a desk works. Load cell pedals come second, after you have felt what a wheel can do. A cockpit frame and monitor mount come third. The order matters because each upgrade gives you something you cannot replicate on the previous setup. A wheel gives you steering feel. Pedals give you throttle and brake precision. A rig gives you positioning and fatigue resistance on long races. A gamepad gives you none of these, so the first upgrade is the wheel, not anything else.</p>
+
+      <p>If you are already committed to iRacing and racing weekly, factor a wheel into your budget within the first month. Used direct drive wheelbases often sell for ~$300-400, well below new prices. That is cheaper than you think, and it removes the single largest limitation you will face in official races.</p>
+
+      
+      <div class="tip-box rir-pitstop-callout">
+        <span class="box-label">From the RealiRacing shop</span>
+        <p><strong>Before your next session, free up your rig.</strong> NWM PitStop is the clean-up + stream-priority script set we run before every session &mdash; our own product, not a third-party pick. <a href="/packs/nwm-pitstop.html?utm_source=realiracing&amp;utm_medium=blog_callout&amp;utm_campaign=pitstop&amp;utm_content=iracing-gamepad-controller-playable-without-wheel">See NWM PitStop &rarr;</a></p>
+      </div>
+
+      <div id="rir-gear"><div class="gear-box">
+        <span class="box-label">The gear in this guide</span>
+        <div class="table-scroll">
+          <table class="gear-table">
+            <thead><tr><th scope="col">Pick</th><th scope="col">Why it made the list</th><th scope="col">Tested?</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9 Direct Drive Wheelbase</a></th><td>9 N·m direct drive — the base bolted to my rig right now</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/dp/B01M1L2NRL?tag=realiracing-20" data-aff="thrustmaster-t300" target="_blank" rel="sponsored noopener">Thrustmaster T300 RS GT</a></th><td>long-standing budget pick</td><td><span class="rig-badge rig-badge--rec">Researched pick</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=MOZA+R5+bundle&amp;rh=p_89%3AMOZA&amp;tag=realiracing-20" data-aff="moza-r5" target="_blank" rel="sponsored noopener">MOZA R5 Bundle</a></th><td>entry direct drive — the first real fidelity jump</td><td><span class="rig-badge rig-badge--rec">Researched pick</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aff-note">As an Amazon Associate I earn from qualifying purchases. Some links are affiliate links — I may earn a commission at no cost to you.</p>
+      </div></div>
+
+      <div class="cta-box">
+        <h3>Watch it, don't just read about it</h3>
+        <p>I stream and upload iRacing races on my MOZA R9 rig — real laps, real force feedback, real mistakes. See the gear from this guide working before you spend a cent.</p>
+        <a class="btn-primary" href="https://www.youtube.com/@realtape" target="_blank">▶ Subscribe on YouTube</a>
+      </div>
+      <div class="cta-box rir-pack-cta">
+        <h3>Skip the trial and error</h3>
+        <p>The force-feedback, pedal and baseline settings I actually race, written up as setup packs for MOZA, iRacing, ACC and Le Mans Ultimate. The opening section of each pack is free to read.</p>
+        <a class="btn-primary" href="/packs/">See the setup packs &rarr;</a>
+      </div>
+      <div class="cta-box rir-join-box">
+        <h3>Free FFB tuning checklist</h3>
+        <p>The order I tune force feedback in, from rig to wheelbase software to iRacing, plus the clipping check. Enter your email and the checklist opens right here. No spam, unsubscribe anytime.</p>
+        <form class="rir-join" method="post" novalidate data-api="https://netwebmedia.com/api/public/forms/submit" data-form="hub-realiracing-ffb" data-source="blog-ffb-checklist" data-campaign="ffb-checklist" data-dl="/ffb-checklist.html" data-ok="You're in. Here's your checklist:" data-bad="Enter a valid email." data-err="Something went wrong. Please try again.">
+          <div class="jr"><input id="rir-join-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@email.com" aria-label="Email address"><button class="btn-primary" type="submit">Send me the checklist</button></div>
+          <input class="hp" type="text" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="jm" role="status" aria-live="polite"></p>
+          <p class="fine">See the <a href="/privacy.html">privacy notice</a>.</p>
+        </form>
+      </div>
+
+      <h2>FAQ</h2>
+
+      <div class="faq-item">
+        <h3>Can I race official iRacing series on a gamepad?</h3>
+        <p>Technically yes, but you will start last and finish last in most fields. Official series are populated by wheel users who have steering feedback, analog pedal precision, and years of muscle memory. A gamepad removes all three. You can complete races and earn iRating, but climbing the ladder is significantly slower. Some drivers do it, but it is harder than it needs to be.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is oval racing harder on a gamepad than road racing?</h3>
+        <p>Yes, significantly. Oval racing demands consistent steering inputs at fractional degrees to maintain the racing line through long turns. A joystick cannot deliver that precision reliably. Road racing has shorter corners and more margin for small steering errors. A gamepad is worse at ovals by a wide margin.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What is the first upgrade I should buy if I move from gamepad to wheel?</h3>
+        <p>A direct drive wheel like a MOZA R9. Steering feedback and force feedback are what a gamepad cannot provide, and they give you immediate lap-time gains and fatigue reduction. Load cell pedals come second. A cockpit frame comes third. Buy in that order.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How many hours should I spend on a gamepad before switching to a wheel?</h3>
+        <p>One to two weeks of regular practice. That is enough time to learn the iRacing interface, understand your preferred series, and confirm you enjoy the game. Beyond that, the gamepad becomes a limitation, not a learning tool. If you are racing weekly after two weeks, buy a wheel.</p>
+      </div>
+    </div>
+  </main>
+
+  <div class="related">
+    <h2>Keep reading</h2>
+    <div class="related-grid">
+      <a class="related-card" href="pit-stop-strategy-undercut-overcut-track-position.html"><span>iRacing Tips</span>Pit Stop Strategy: Undercut, Overcut, and Track Position</a>
+      <a class="related-card" href="rallycross-and-dirt-iracing-guide.html"><span>iRacing Tips</span>RallyCross and Dirt on iRacing: Setup, Technique, and What Changes</a>
+      <a class="related-card" href="iracing-practice-week-structured-improvement.html"><span>iRacing Tips</span>How to structure a week of iRacing practice for genuine improvement</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 RealIRacing · iRacing User: <strong>Carlos Martinez9</strong></p>
+    <p style="margin-top:6px;font-size:0.78rem;">
+      <a href="/">Home</a> · <a href="/blog/">Blog</a> ·
+      <a href="https://realiracing.com/go/" target="_blank">realiracing.com/go</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/contact.html">Contact</a>
+    </p>
+    <p class="dg-credit" style="margin-top:8px;font-size:0.78rem;text-align:center">A <a href="https://dongaston.com/" rel="noopener" style="color:inherit;text-decoration:underline">Don Gast&oacute;n</a> company</p>
+  <div class="nwm-credit" style="flex:1 1 100%;width:100%;box-sizing:border-box;margin-top:14px;padding-top:10px;border-top:1px solid rgba(128,128,128,.25);font-size:12px;line-height:1.6;text-align:center;opacity:1">Made by <a href="https://netwebmedia.com/?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;text-decoration:underline">NetWebMedia</a> · est. 2006 · <a class="nwm-credit-cta" href="https://netwebmedia.com/free-audit.html?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;font-weight:600;text-decoration:underline;white-space:nowrap">Want a site like this? Get a free audit →</a></div>
+  </footer>
+
+  <script src="/js/ga4.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/affiliates.js" defer></script>
+  <script src="/js/join.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (typeof renderGearBox === 'function') {
+        renderGearBox('rir-gear', ["moza-r9","thrustmaster-t300","moza-r5"], 'The gear in this guide');
+      }
+      if (window.RIR_AFF) { RIR_AFF.hydrateLinks(); }
+    });
+  </script>
+
+</body>
+</html>
