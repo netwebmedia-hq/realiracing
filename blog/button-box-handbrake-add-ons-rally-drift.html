@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Button Boxes and Handbrakes for Rally and Drift in iRacing</title>
+  <meta name="description" content="Add button boxes and hydraulic handbrakes to control rally and drift cars without sacrificing wheel real estate or FFB clarity." />
+  <link rel="canonical" href="https://realiracing.com/blog/button-box-handbrake-add-ons-rally-drift.html" />
+  <meta property="og:title" content="Button Boxes and Handbrakes for Rally and Drift in iRacing" />
+  <meta property="og:description" content="Add button boxes and hydraulic handbrakes to control rally and drift cars without sacrificing wheel real estate or FFB clarity." />
+  <meta property="og:url" content="https://realiracing.com/blog/button-box-handbrake-add-ons-rally-drift.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://realiracing.com/assets/photos/wheel-steering.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="573" />
+  <meta property="og:image:alt" content="The steering wheel inside a race car" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://realiracing.com/assets/photos/wheel-steering.jpg" />
+  <link rel="stylesheet" href="blog.css?v=20261123" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Button Boxes and Handbrakes for Rally and Drift in iRacing",
+    "description": "Add button boxes and hydraulic handbrakes to control rally and drift cars without sacrificing wheel real estate or FFB clarity.",
+    "author": { "@type": "Person", "@id": "https://realiracing.com/#carlos", "name": "Carlos Martinez", "url": "https://realiracing.com/", "sameAs": ["https://www.youtube.com/@realtape","https://www.instagram.com/realiracing"] },
+    "publisher": { "@type": "Organization", "name": "RealIRacing", "url": "https://realiracing.com" },
+    "mainEntityOfPage": "https://realiracing.com/blog/button-box-handbrake-add-ons-rally-drift.html",
+    "image": "https://realiracing.com/assets/photos/wheel-steering.jpg",
+    "datePublished": "2026-11-16",
+    "dateModified": "2026-11-16"
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realiracing.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://realiracing.com/blog/"},{"@type":"ListItem","position":3,"name":"Button Boxes and Handbrakes for Rally and Drift in iRacing","item":"https://realiracing.com/blog/button-box-handbrake-add-ons-rally-drift.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ItemList","name":"The gear in this guide","itemListElement":[{"@type":"ListItem","position":1,"name":"MOZA R9 Direct Drive Wheelbase","description":"9 N·m direct drive — the base bolted to my rig right now","url":"https://realiracing.com/blog/button-box-handbrake-add-ons-rally-drift.html#rir-gear"}]}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need a button box if I only race rally occasionally?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. If you rally once a month, wheel buttons or keyboard binds are sufficient. A button box makes sense if you race rally or drift weekly and want faster, more ergonomic inputs." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use a keyboard or gamepad for handbrake instead of a dedicated device?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Technically yes, but it is clumsy. A keyboard key is on-off, and a gamepad trigger lacks the analog precision you need for drift braking modulation. A dedicated handbrake, even a cheap mechanical one, gives you continuous analog control." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between a hydraulic and spring-return handbrake for drift?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A hydraulic handbrake holds pressure as long as you hold the lever, letting you modulate brake pressure mid-drift. A spring-return handbrake snaps back to neutral after release, which is better for rally where you need quick taps. For drift, hydraulic gives more control; for rally, spring-return feels more natural." }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does a decent button box and handbrake setup cost?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A simple 8-button box costs roughly 100 to 150 USD. A mechanical spring-return handbrake costs 150 to 300 USD. A hydraulic handbrake costs 300 to 600 USD. Total: budget 250 to 750 USD for a solid setup, or 100 to 200 USD if you go DIY for the button box and use a mechanical handbrake." }
+    }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">
+      <svg class="nav-logo-wheel" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#e8ff00" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#2a2d35" stroke-width="7"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#e8ff00" stroke-width="2" stroke-dasharray="14 56" stroke-dashoffset="-10"/>
+        <line x1="20" y1="20" x2="7" y2="24" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="33" y2="16" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="20" y2="34" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#e8ff00"/>
+      </svg>
+      <span>Real</span>IRacing
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#media">Media</a></li>
+      <li><a href="/#content">Content</a></li>
+      <li><a class="active" href="/blog/">Blog</a></li>
+      <li><a href="/packs/">Setup Packs</a></li>
+      <li><a href="/forum/">Forum</a></li>
+      <li><a href="/gear.html">My Rig</a></li>
+      <li><a href="/#platforms">Platforms</a></li>
+      <li><a class="nav-cta" href="https://www.youtube.com/@realtape" target="_blank">Subscribe</a></li>
+    </ul>
+  </nav>
+
+  <main class="article-wrap">
+    <p class="section-label">Hardware · Input Devices</p>
+    <h1>Button Boxes and Handbrakes for Rally and Drift in iRacing</h1>
+    <div class="article-meta">
+      <span class="author"><a href="https://dongaston.com/" rel="noopener" style="color:inherit">Carlos Martinez</a></span>
+      <span class="dot">·</span>
+      <span>Updated November 16, 2026</span>
+      <span class="dot">·</span>
+      <span>9 min read</span>
+      <span class="dot">·</span>
+      <a class="meta-gear" href="#rir-gear">Gear picks ↓</a>
+    </div>
+
+        <figure class="article-photo">
+          <img src="/assets/photos/wheel-steering.jpg" width="1000" height="573" alt="The steering wheel inside a race car" srcset="/assets/photos/wheel-steering-sm.jpg 560w, /assets/photos/wheel-steering.jpg 1000w" sizes="(max-width: 760px) 100vw, 712px" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Formule_Renault_-_GTRO_RACING_-_Circuit_Los_Arcos_Navarra_Espagne_Spain_-_Image_Picture_Photography_(15685088522).jpg" target="_blank" rel="noopener nofollow">Grand Parc - Bordeaux, France from France</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener nofollow">CC BY 2.0</a> · Source: <a href="https://commons.wikimedia.org/wiki/File:Formule_Renault_-_GTRO_RACING_-_Circuit_Los_Arcos_Navarra_Espagne_Spain_-_Image_Picture_Photography_(15685088522).jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a></figcaption>
+        </figure>
+
+    <div class="article-body">
+      <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Some links on this page may earn RealIRacing a commission at no extra cost to you. Gear I personally race on is called out as such; other picks are researched recommendations.</p>
+
+      
+
+      <p class="article-lead">Rally and drift cars in iRacing demand inputs that standard wheels cannot handle cleanly. A sequential shifter, turbo anti-lag, differential adjustments, and a handbrake each need their own control, and they all carry weight during a race. Button boxes and dedicated handbrakes move those functions off your steering wheel, freeing up button real estate and letting you use a lighter, more responsive wheel setup.</p>
+
+      <p>This is not a cosmetic upgrade. When you have a button box, you can keep your rally car's handbrake on a physical lever instead of a wheel button, which means more precise brake modulation, faster reflexes, and no accidental inputs during aggressive steering inputs. The same logic applies to drift cars that use paddle shifters or rotary dial shifters: a dedicated handbrake gives you a third hand for car control.</p>
+
+      <h2>What a Button Box Does</h2>
+
+      <p>A button box is a secondary control panel, usually mounted to the left of your seat or on a separate stand, that holds switches, rotaries, and buttons for functions you use less frequently or need quick access to outside your wheel. In rally, that includes anti-lag, differential bias, brake balance adjustments, and sometimes a clutch if you run manual starts. In drift, a button box can hold turbo boost controls or display settings.</p>
+
+      <p>The primary advantage is modularity. You are not competing for wheel real estate with 12 extra buttons that obscure your grip or add weight. A wheel designed for grip and FFB feedback stays lean. A button box sits in a fixed position where your left hand can find controls by muscle memory alone, without looking.</p>
+
+      <ul>
+        <li>Rotary dials for multi-position settings like differential lock percentage or fuel mixture</li>
+        <li>Toggle switches for on-off functions like anti-lag, traction control modes, or pit limiter</li>
+        <li>Momentary buttons for quick actions like turbo deployment or brake balance adjustment</li>
+        <li>Encoder knobs for smooth adjustment of brake or throttle bias while driving</li>
+        <li>LED feedback to show which mode or setting is currently active</li>
+      </ul>
+
+      <div class="tip-box">
+        <span class="box-label">Button Box and Handbrake Work Together</span>
+        <p>A button box does not replace a handbrake. It complements one. Use your button box for settings and modes you adjust mid-race, and use a dedicated handbrake for the actual car control input.</p>
+      </div>
+
+      <h2>Handbrakes: Hydraulic vs. Spring-Return</h2>
+
+      <p>A dedicated handbrake in iRacing rally and drift is as essential as pedals. iRacing registers the handbrake as an analog input, meaning the game reads how hard you pull or push it, not just whether it is on or off. A hydraulic handbrake mimics real car behavior: it holds pressure as long as you hold the lever, then releases fully when you let go. A spring-return handbrake (sometimes called a cable handbrake) pulls back to neutral on its own.</p>
+
+      <p>For rally, most drivers prefer a cable-return or spring-loaded handbrake because it matches the feel of rallying with one hand on the steering wheel and quick handbrake taps for tight hairpins. For drift, a hydraulic handbrake that holds pressure gives you more control over sustained drifts where you modulate the brake to hold the angle. Neither is objectively better: the difference is feel and what your muscle memory expects.</p>
+
+      <ul>
+        <li>Hydraulic handbrakes hold pressure and require an active release. They let you modulate brake pressure mid-action and suit sustained drifts or multi-stage corners.</li>
+        <li>Spring-return handbrakes snap back to neutral after you release them. They suit rally where you need quick, clean inputs and do not want to hold the lever.</li>
+        <li>Cable-based systems sit between the two: they return slowly to neutral and are common in budget rigs.</li>
+        <li>Load cell handbrakes (rare, high-end) read the force you apply, not just position, for ultra-fine control.</li>
+      </ul>
+
+      <h2>Choosing Button Box and Handbrake Brands</h2>
+
+      <p>Popular button box makers include SimXperience, Heusinkveld, and smaller specialists like NGRS. Most are unbranded aluminum or 3D-printed frames with mechanical switches and rotary encoders that you can program via USB. Cost ranges from roughly 100 to 400 USD depending on the number of inputs and build quality. A good starting point is a simple 8 to 12-button box with one or two rotary dials: enough to handle anti-lag, differential, and brake balance without overwhelming your setup.</p>
+
+      <p>Handbrakes come from Heusinkveld, SimXperience, Fanatec, and boutique makers. Hydraulic systems cost roughly 300 to 600 USD; mechanical cable or spring-return systems cost 150 to 300 USD. Heusinkveld makes the most common reference model, the Ultimate Plus, which uses a master cylinder and brake fluid to simulate hydraulic feel. It is a heavy, immobile unit that bolts to your cockpit frame and can handle real force without slipping.</p>
+
+      <ul>
+        <li>Heusinkveld Ultimate Plus: hydraulic, expensive, immobile, most realistic feel</li>
+        <li>SimXperience (various models): compact, adjustable spring rates, suits portable rigs</li>
+        <li>Fanatec ClubSport Handbrake: lighter, hybrid feel, integrates with Fanatec ecosystem</li>
+        <li>DIY mechanical handbrakes: budget option using PVC, springs, and potentiometers</li>
+      </ul>
+
+      <h2>Integration and Cockpit Placement</h2>
+
+      <p>A button box should live within arm's reach of your steering wheel, usually mounted to the left side of your seat or on a separate stand between your legs. If you have a full <a href="best-sim-racing-cockpit-2026.html">cockpit frame</a>, you can bolt it to an aluminum profile or mount it on the existing rig. The goal is accessibility without distraction: your left hand should know where every button and dial is by touch alone.</p>
+
+      <p>A handbrake mounts to the left side of your seat, typically where your left leg would be in a real rally or drift car. It needs a stable base so pulling or pushing it does not shift your rig. A cockpit frame is crucial here: a loose stand will wobble and ruin your inputs. If you are on a budget cockpit, you may need to weld or clamp the handbrake mount yourself.</p>
+
+      <p>Both devices connect to your PC via USB, usually to a hub or directly to the motherboard. Make sure your USB hub is powered; <a href="usb-power-hubs-peripheral-dropout-iracing.html">unpowered hubs can cause dropout</a> during intense inputs. Test all connections before a race.</p>
+
+      <ol>
+        <li>Mount the handbrake to your cockpit frame on the left side, 15 to 20 degrees forward of your hip for natural lever reach</li>
+        <li>Mount the button box on the left armrest or on a separate aluminum stand, within 12 inches of your left hand</li>
+        <li>Connect both devices to a powered USB hub, not to your motherboard directly if you have other peripherals</li>
+        <li>Assign buttons and axes in the iRacing control menu and test each one in a practice session before racing</li>
+        <li>Cover or tape any unused buttons to avoid accidental presses during bumpy corners</li>
+      </ol>
+
+      <h2>Programming and iRacing Setup</h2>
+
+      <p>Most button boxes use software like Leo Bodnar's BBI32U or custom firmware that maps each switch and dial to a USB HID input. You assign these in iRacing's control menu just as you would wheel buttons. The handbrake shows up as an analog axis, so you calibrate its min and max travel and check the dead zone.</p>
+
+      <p>For rally, your button box should include at least anti-lag toggle, differential lock (or differential bias adjustment), and brake balance offset. A second dial for fuel mixture is useful in endurance rallies. Assign them to buttons or rotaries that make physical sense: a rotary dial for bias feels more natural than a momentary button that steps through percentages.</p>
+
+      <p>For drift, your button box handles turbo boost, nitrous, or differential adjustment. The handbrake is your primary control: bind it to a single axis and tune the deadzone so small inputs do not trigger accidental brakes. Drift setups often run very low handbrake linearity so small movements give subtle lock, and large pulls give hard lock.</p>
+
+      <div class="tip-box">
+        <span class="box-label">Calibration Before Racing</span>
+        <p>Test your button box and handbrake calibration in a practice session on a small oval or dirt track first. Iron out any drift in calibration or unexpected axis reversals before you enter a league race.</p>
+      </div>
+
+      <h2>Common Mistakes and How to Avoid Them</h2>
+
+      <p>One frequent mistake is mounting the handbrake too far forward or at the wrong angle. If you have to reach or bend your wrist to grip it, you will lose smooth modulation and fatigue faster. Handbrakes should sit where your natural resting arm angle can grab and move it. Test by sitting in your rig with your steering wheel in position and finding where your left arm naturally lands.</p>
+
+      <p>Another is cramming too many buttons into the button box. More inputs do not make you faster. Stick to functions you actually adjust mid-race. Anti-lag, differential, and brake balance are the core set. Everything else can wait for practice or a pit stop.</p>
+
+      <p>Using a powered USB hub connected to your motherboard instead of a wall power supply can cause dropout. Handbrakes and button boxes draw more power than small wheels because they have motors or solenoids in some cases. If your inputs cut out during a race, check your USB power first. A cheap powered hub is worth it.</p>
+
+      <ul>
+        <li>Mount the handbrake at a natural arm angle. If you have to reach or flex your wrist, raise or move it closer.</li>
+        <li>Start with 8 to 12 buttons and add more only if you use every one in a race.</li>
+        <li>Connect to a powered USB hub, not an unpowered one or directly to the motherboard.</li>
+        <li>Calibrate every device in practice before entering a league race.</li>
+        <li>Label or color-code buttons and dials so you can find them by touch in the dark.</li>
+      </ul>
+
+      <h2>Worth the Investment?</h2>
+
+      <p>A button box is not mandatory for rally or drift. You can assign functions to wheel buttons or use the numeric pad on your keyboard. But if you race rally or drift regularly, a dedicated handbrake and a small button box (8 to 12 buttons, roughly 150 to 300 USD combined for budget options) will improve your consistency and free up mental load. You will stop fumbling for buttons and start focusing on the racing.</p>
+
+      <p>A high-end hydraulic handbrake is expensive (300 to 600 USD) and only worth it if you compete in formal drift or rally leagues where the extra realism and modulation matter. For casual racing or practice, a mechanical spring-return handbrake does the job just fine and costs half as much.</p>
+
+      <p>The real win is ergonomics and repeatability. When your hands know exactly where to find the handbrake and each button, you stop thinking about inputs and start thinking about racing.</p>
+
+      
+      <div class="tip-box rir-pitstop-callout">
+        <span class="box-label">From the RealiRacing shop</span>
+        <p><strong>Before your next session, free up your rig.</strong> NWM PitStop is the clean-up + stream-priority script set we run before every session &mdash; our own product, not a third-party pick. <a href="/packs/nwm-pitstop.html?utm_source=realiracing&amp;utm_medium=blog_callout&amp;utm_campaign=pitstop&amp;utm_content=button-box-handbrake-add-ons-rally-drift">See NWM PitStop &rarr;</a></p>
+      </div>
+
+      <div id="rir-gear"><div class="gear-box">
+        <span class="box-label">The gear in this guide</span>
+        <div class="table-scroll">
+          <table class="gear-table">
+            <thead><tr><th scope="col">Pick</th><th scope="col">Why it made the list</th><th scope="col">Tested?</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9 Direct Drive Wheelbase</a></th><td>9 N·m direct drive — the base bolted to my rig right now</td><td><span class="rig-badge">Raced on</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aff-note">As an Amazon Associate I earn from qualifying purchases. Some links are affiliate links — I may earn a commission at no cost to you.</p>
+      </div></div>
+
+      <div class="cta-box">
+        <h3>Watch it, don't just read about it</h3>
+        <p>I stream and upload iRacing races on my MOZA R9 rig — real laps, real force feedback, real mistakes. See the gear from this guide working before you spend a cent.</p>
+        <a class="btn-primary" href="https://www.youtube.com/@realtape" target="_blank">▶ Subscribe on YouTube</a>
+      </div>
+      <div class="cta-box rir-pack-cta">
+        <h3>Skip the trial and error</h3>
+        <p>The force-feedback, pedal and baseline settings I actually race, written up as setup packs for MOZA, iRacing, ACC and Le Mans Ultimate. The opening section of each pack is free to read.</p>
+        <a class="btn-primary" href="/packs/">See the setup packs &rarr;</a>
+      </div>
+      <div class="cta-box rir-join-box">
+        <h3>Free FFB tuning checklist</h3>
+        <p>The order I tune force feedback in, from rig to wheelbase software to iRacing, plus the clipping check. Enter your email and the checklist opens right here. No spam, unsubscribe anytime.</p>
+        <form class="rir-join" method="post" novalidate data-api="https://netwebmedia.com/api/public/forms/submit" data-form="hub-realiracing-ffb" data-source="blog-ffb-checklist" data-campaign="ffb-checklist" data-dl="/ffb-checklist.html" data-ok="You're in. Here's your checklist:" data-bad="Enter a valid email." data-err="Something went wrong. Please try again.">
+          <div class="jr"><input id="rir-join-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@email.com" aria-label="Email address"><button class="btn-primary" type="submit">Send me the checklist</button></div>
+          <input class="hp" type="text" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="jm" role="status" aria-live="polite"></p>
+          <p class="fine">See the <a href="/privacy.html">privacy notice</a>.</p>
+        </form>
+      </div>
+
+      <h2>FAQ</h2>
+
+      <div class="faq-item">
+        <h3>Do I need a button box if I only race rally occasionally?</h3>
+        <p>No. If you rally once a month, wheel buttons or keyboard binds are sufficient. A button box makes sense if you race rally or drift weekly and want faster, more ergonomic inputs.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I use a keyboard or gamepad for handbrake instead of a dedicated device?</h3>
+        <p>Technically yes, but it is clumsy. A keyboard key is on-off, and a gamepad trigger lacks the analog precision you need for drift braking modulation. A dedicated handbrake, even a cheap mechanical one, gives you continuous analog control.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What is the difference between a hydraulic and spring-return handbrake for drift?</h3>
+        <p>A hydraulic handbrake holds pressure as long as you hold the lever, letting you modulate brake pressure mid-drift. A spring-return handbrake snaps back to neutral after release, which is better for rally where you need quick taps. For drift, hydraulic gives more control; for rally, spring-return feels more natural.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How much does a decent button box and handbrake setup cost?</h3>
+        <p>A simple 8-button box costs roughly 100 to 150 USD. A mechanical spring-return handbrake costs 150 to 300 USD. A hydraulic handbrake costs 300 to 600 USD. Total: budget 250 to 750 USD for a solid setup, or 100 to 200 USD if you go DIY for the button box and use a mechanical handbrake.</p>
+      </div>
+    </div>
+  </main>
+
+  <div class="related">
+    <h2>Keep reading</h2>
+    <div class="related-grid">
+      <a class="related-card" href="wheel-rim-shapes-explained.html"><span>Hardware</span>Sim Racing Wheel Rim Shapes Explained: Round, GT, and Formula</a>
+      <a class="related-card" href="gaming-laptops-iracing-performance-expectations.html"><span>Hardware</span>Gaming Laptops for iRacing: What to Expect and What Breaks</a>
+      <a class="related-card" href="pc-bottlenecks-for-iracing-frame-times.html"><span>Hardware</span>PC Bottlenecks for iRacing: CPU, GPU, and Frame Time Consistency</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 RealIRacing · iRacing User: <strong>Carlos Martinez9</strong></p>
+    <p style="margin-top:6px;font-size:0.78rem;">
+      <a href="/">Home</a> · <a href="/blog/">Blog</a> ·
+      <a href="https://realiracing.com/go/" target="_blank">realiracing.com/go</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/contact.html">Contact</a>
+    </p>
+    <p class="dg-credit" style="margin-top:8px;font-size:0.78rem;text-align:center">A <a href="https://dongaston.com/" rel="noopener" style="color:inherit;text-decoration:underline">Don Gast&oacute;n</a> company</p>
+  <div class="nwm-credit" style="flex:1 1 100%;width:100%;box-sizing:border-box;margin-top:14px;padding-top:10px;border-top:1px solid rgba(128,128,128,.25);font-size:12px;line-height:1.6;text-align:center;opacity:1">Made by <a href="https://netwebmedia.com/?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;text-decoration:underline">NetWebMedia</a> · est. 2006 · <a class="nwm-credit-cta" href="https://netwebmedia.com/free-audit.html?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;font-weight:600;text-decoration:underline;white-space:nowrap">Want a site like this? Get a free audit →</a></div>
+  </footer>
+
+  <script src="/js/ga4.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/affiliates.js" defer></script>
+  <script src="/js/join.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (typeof renderGearBox === 'function') {
+        renderGearBox('rir-gear', ["moza-r9"], 'The gear in this guide');
+      }
+      if (window.RIR_AFF) { RIR_AFF.hydrateLinks(); }
+    });
+  </script>
+
+</body>
+</html>
