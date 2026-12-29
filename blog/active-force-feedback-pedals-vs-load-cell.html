@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Active Force-Feedback Pedals vs Load Cells: What You Actually Gain</title>
+  <meta name="description" content="Load cells measure pressure. Active pedals apply it back to your foot. Here's what the difference means for your lap times and consistency." />
+  <link rel="canonical" href="https://realiracing.com/blog/active-force-feedback-pedals-vs-load-cell.html" />
+  <meta property="og:title" content="Active Force-Feedback Pedals vs Load Cells: What You Actually Gain" />
+  <meta property="og:description" content="Load cells measure pressure. Active pedals apply it back to your foot. Here's what the difference means for your lap times and consistency." />
+  <meta property="og:url" content="https://realiracing.com/blog/active-force-feedback-pedals-vs-load-cell.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://realiracing.com/assets/photos/pedals-cover.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="563" />
+  <meta property="og:image:alt" content="Cover art: a rising series of bars" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://realiracing.com/assets/photos/pedals-cover.jpg" />
+  <link rel="stylesheet" href="blog.css?v=20261123" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Active Force-Feedback Pedals vs Load Cells: What You Actually Gain",
+    "description": "Load cells measure pressure. Active pedals apply it back to your foot. Here's what the difference means for your lap times and consistency.",
+    "author": { "@type": "Person", "@id": "https://realiracing.com/#carlos", "name": "Carlos Martinez", "url": "https://realiracing.com/", "sameAs": ["https://www.youtube.com/@realtape","https://www.instagram.com/realiracing"] },
+    "publisher": { "@type": "Organization", "name": "RealIRacing", "url": "https://realiracing.com" },
+    "mainEntityOfPage": "https://realiracing.com/blog/active-force-feedback-pedals-vs-load-cell.html",
+    "image": "https://realiracing.com/assets/photos/pedals-cover.jpg",
+    "datePublished": "2026-11-16",
+    "dateModified": "2026-11-16"
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realiracing.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://realiracing.com/blog/"},{"@type":"ListItem","position":3,"name":"Active Force-Feedback Pedals vs Load Cells: What You Actually Gain","item":"https://realiracing.com/blog/active-force-feedback-pedals-vs-load-cell.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ItemList","name":"The gear in this guide","itemListElement":[{"@type":"ListItem","position":1,"name":"MOZA SR-P Load Cell Pedals","description":"the pedals on my rig, managed in the same Pit House software as the R9","url":"https://realiracing.com/blog/active-force-feedback-pedals-vs-load-cell.html#rir-gear"}]}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do active force-feedback pedals actually improve lap time?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, but the gain is typically 0.2 to 0.6 seconds over load cell pedals, and only after you've learned to interpret the feedback (usually 4 to 8 weeks). The improvement is most visible on bumpy tracks and in endurance racing where tire feel changes over time. On smooth tracks, the advantage is smaller. Load cells alone deliver a larger immediate gain (0.5 to 1.5 seconds over springs), so most drivers should master those first." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use active pedals without learning to tune them?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, most active pedal systems ship with reasonable default settings that work across most cars and tracks. However, you'll unlock more of the benefit if you spend time adjusting motor response strength and spring stiffness for different cars. Beginners often find the defaults overwhelming. Wait until you're consistent with load cells before moving to active pedals if setup complexity concerns you." }
+    },
+    {
+      "@type": "Question",
+      "name": "Are active pedals more reliable than load cells?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Load cells are more robust because they're purely mechanical. Active pedals add motors, electronics and power consumption, which introduces potential failure points. Most commercial active pedal systems are mature and reliable, but repair or replacement can be more expensive. If reliability matters more than feedback, stick with load cells." }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I buy active pedals if I'm new to sim racing?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Spend your budget on load cell pedals and a stable wheel base first. Active pedals require that you already understand consistent modulation and pressure feel. You'll waste most of the feedback because your foot doesn't yet know what it's feeling. After 1 to 2 seasons with load cells, revisit active pedals if you're hitting a plateau on smooth, well-known tracks." }
+    }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">
+      <svg class="nav-logo-wheel" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#e8ff00" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#2a2d35" stroke-width="7"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#e8ff00" stroke-width="2" stroke-dasharray="14 56" stroke-dashoffset="-10"/>
+        <line x1="20" y1="20" x2="7" y2="24" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="33" y2="16" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="20" y2="34" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#e8ff00"/>
+      </svg>
+      <span>Real</span>IRacing
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#media">Media</a></li>
+      <li><a href="/#content">Content</a></li>
+      <li><a class="active" href="/blog/">Blog</a></li>
+      <li><a href="/packs/">Setup Packs</a></li>
+      <li><a href="/forum/">Forum</a></li>
+      <li><a href="/gear.html">My Rig</a></li>
+      <li><a href="/#platforms">Platforms</a></li>
+      <li><a class="nav-cta" href="https://www.youtube.com/@realtape" target="_blank">Subscribe</a></li>
+    </ul>
+  </nav>
+
+  <main class="article-wrap">
+    <p class="section-label">Hardware · Pedals</p>
+    <h1>Active Force-Feedback Pedals vs Load Cells: What You Actually Gain</h1>
+    <div class="article-meta">
+      <span class="author"><a href="https://dongaston.com/" rel="noopener" style="color:inherit">Carlos Martinez</a></span>
+      <span class="dot">·</span>
+      <span>Updated November 16, 2026</span>
+      <span class="dot">·</span>
+      <span>9 min read</span>
+      <span class="dot">·</span>
+      <a class="meta-gear" href="#rir-gear">Gear picks ↓</a>
+    </div>
+
+        <figure class="article-photo">
+          <img src="/assets/photos/pedals-cover.jpg" width="1000" height="563" alt="Cover art: a rising series of bars" srcset="/assets/photos/pedals-cover-sm.jpg 560w, /assets/photos/pedals-cover.jpg 1000w" sizes="(max-width: 760px) 100vw, 712px" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption>Illustration: RealiRacing</figcaption>
+        </figure>
+
+    <div class="article-body">
+      <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Some links on this page may earn RealIRacing a commission at no extra cost to you. Gear I personally race on is called out as such; other picks are researched recommendations.</p>
+
+      
+
+      <p class="article-lead">Load cell pedals transformed sim racing by replacing spring resistance with real pressure measurement. They let you brake with the precision of a road car. But active force-feedback pedals go further: they don't just measure what your foot does, they push back against it with motors that respond to the sim. The difference sounds exotic. In practice, it splits into two separate gains: consistency in modulation and information you can feel rather than read on a display.</p>
+
+      <p>Understanding which pedal type fits your racing depends on what your foot actually needs to improve. Load cells solved the biggest problem: eliminating the spring's interference with pressure modulation. Active pedals solve the next problem: giving your body real-time feedback about grip, load transfer and throttle input without looking away from the track.</p>
+
+      <h2>What load cells do (and don't)</h2>
+
+      <p>A load cell pedal measures the force applied to the pedal assembly. Brake down with 50 kg of pressure, and the sim reads 50 kg. Release to 25 kg, and the sim sees that change in milliseconds. No springs fighting your input. No dead zone at the top of the pedal. No need to press past a tactile bump to reach full brake.</p>
+
+      <p>The payoff is repeatability. Every time you apply the same pressure, the car responds the same way. This makes heel-and-toe downshifting reliable, trail braking exact, and throttle application smooth. Most sim racers entering competitive racing buy load cell pedals first because they fix the core problem: consistency in feel and response.</p>
+
+      <p>What load cells do not do is speak to your foot. You apply pressure. The pedal resists with a fixed mechanical resistance (spring, friction, or none). The sim responds to your input. Your body learns to repeat that input by memorizing the pedal position and pressure. You're flying blind in one direction: you have no feel for whether the tires are on the edge of grip or the car is about to oversteer on exit. You see it on screen or hear it in the engine note. Your foot cannot feel it.</p>
+
+      <h2>What active force-feedback adds</h2>
+
+      <p>Active pedals use motors to apply variable resistance to the brake and throttle. When the sim calculates that the rear tires are losing grip on corner exit, the throttle pedal can stiffen slightly, telling your foot the car is at the limit. When you're running out of braking distance into a corner, the brake pedal can get heavier. When you modulate a downshift, the pedals can pulse or simulate the feeling of engine braking.</p>
+
+      <p>This is not gimmick resistance. The feedback is calculated from live tire telemetry, weight transfer, and vehicle state. A load cell pedal never changes resistance. An active pedal's resistance curve updates lap to lap, corner to corner, based on real sim physics.</p>
+
+      <ul>
+        <li><strong>Tire edge feedback:</strong> Feel when you're pushing the limit of grip on throttle application or braking. The pedal resists more as grip runs out.</li>
+        <li><strong>Load transfer:</strong> Active resistance reflects weight shift. Smooth downshifts reduce brake pedal resistance slightly. Aggressive threshold braking increases it.</li>
+        <li><strong>Engine braking in manual cars:</strong> The throttle pedal can simulate the drag of downshifts without needing a separate clutch input.</li>
+        <li><strong>ABS and traction control feel:</strong> Motors can pulse or stiffen to reflect what the car's systems are doing, turning a visual flag into a tactile signal.</li>
+        <li><strong>Reduced cognitive load:</strong> Instead of watching tire temps, tire wear, or a fuel map widget, you feel it in the pedal. Your foot tells you what the car needs.</li>
+      </ul>
+
+      <h2>The practical lap-time difference</h2>
+
+      <p>Load cells improve lap time by eliminating modulation errors. A spring pedal forces you to guess where full braking is. A load cell pedal lets you trail brake with millimeter precision. The improvement is real and immediate: typically 0.5 to 1.5 seconds per lap depending on track complexity and car.</p>
+
+      <p>Active force-feedback improves lap time by reducing mistakes and improving decision-making. When you feel the throttle getting heavier as you exit a slow corner, you modulate sooner and more smoothly. When you feel the brake pedal pulse as ABS activates, you brake into the corner with more confidence. The lap-time gain is smaller and more subtle: typically 0.2 to 0.6 seconds over load cells alone, and only if you're already using load cells consistently.</p>
+
+      <p>The catch: active pedals demand that you learn to interpret the feedback, and that takes practice. A new driver with load cells will immediately gain 0.5 seconds. A new driver with active pedals might gain only 0.2 seconds in week one because the brain hasn't learned to interpret the motors yet. After six weeks, the active pedal driver catches up and can exceed the load cell driver because they have more information at their fingertips.</p>
+
+      <div class="tip-box">
+        <span class="box-label">When active pedals matter most</span>
+        <p>Active feedback helps most on bumpy tracks where you lose road feel, in cars with heavy brake bias imbalance where feel guides your input, and in endurance racing where you need to conserve tires over hours. On smooth tracks and in quick qualifying laps, the advantage shrinks.</p>
+      </div>
+
+      <h2>The hardware cost and complexity tradeoff</h2>
+
+      <p>Load cell pedals cost between ~$200 and ~$500 for a quality set. An entry-level active pedal set costs ~$600 to ~$900. Mid-range active pedals run ~$900 to ~$1,500. The price difference reflects the motors, amplifier, power supply, and tuning required to run them reliably.</p>
+
+      <p>Setup complexity matters. Load cell pedals calibrate once and work for years if maintained. Active pedals require tuning for different cars and tracks because the feedback characteristics change. Many active pedal systems let you adjust spring stiffness, motor response curve, and strength independently. That's power for experienced racers and overwhelming for beginners.</p>
+
+      <p>Reliability is better for load cells because they're mechanical. Active pedals add electronics, motors and power draw. Most commercial active pedal systems are mature and stable, but they do add one more component that can fail. Replacement costs for active pedal electronics can run $200 to $400. Replacement load cell sensors cost $50 to $150.</p>
+
+      <h2>When load cells are the right choice</h2>
+
+      <ul>
+        <li>You're new to sim racing and your first priority is learning consistent braking and throttle modulation without distraction.</li>
+        <li>Your budget is under $400 and upgrading the wheel or rig will give better returns.</li>
+        <li>You race primarily on smooth tracks where you have clear road feel and don't need extra feedback.</li>
+        <li>You drive very smoothly and rarely approach the edge of grip. Tire feedback helps less when you're not at the limit.</li>
+        <li>You prefer simplicity and want pedals that calibrate once and require no ongoing tuning.</li>
+      </ul>
+
+      <h2>When active force-feedback makes sense</h2>
+
+      <ul>
+        <li>You've been racing with load cells for at least two seasons and want to close the final 0.3 to 0.5 seconds of inconsistency.</li>
+        <li>You drive bumpy tracks like the Nordschleife or Nurburgring and need better road feel without touching the display.</li>
+        <li>You race rally or dirt in iRacing where feedback about weight transfer and tire edge is critical to smoothness.</li>
+        <li>You're doing endurance racing and want real-time feel for tire degradation and grip levels over a multi-hour stint.</li>
+        <li>You enjoy tuning and want granular control over how the car communicates its state to your foot.</li>
+      </ul>
+
+      <h2>Migration path: load cells first, then active</h2>
+
+      <p>Most serious sim racers follow this progression: a spring pedal (or standard load cell kit), then a high-quality load cell pedal set, then active force-feedback. This order makes sense because each step teaches you to extract information from more sophisticated hardware.</p>
+
+      <p>With a spring pedal, you learn pedal travel and pressure. With load cells, you learn repeatability and precision modulation. With active pedals, you learn to interpret real-time tire state and car limits. Skipping from springs to active pedals usually wastes the active system's potential because your foot isn't trained to notice the feedback yet.</p>
+
+      <p>If you're currently racing with spring pedals or basic load cells, the upgrade to quality load cells will return more lap time than active pedals will. Once you've internalized load cell feel and your lap times are limited by your foot's ability to interpret what the car is doing (not by pedal precision), active feedback starts paying dividends. For a detailed comparison of load cell options, <a href="best-sim-racing-pedals-iracing-2026.html">see the pedal buyer's guide</a>.</p>
+
+      <h2>The bottom line</h2>
+
+      <p>Load cells measure what your foot does. Active pedals measure what the car is doing and tell your foot about it. Load cells solve the precision problem. Active pedals solve the feedback problem. If you don't have load cells yet, buy those first. If you have load cells and you're still making mistakes on throttle application or trail braking, more feedback won't help: you need more practice or a better baseline setup. If you have load cells, you've hit a plateau despite weeks of practice, and you race on complex or bumpy tracks, active force-feedback can unlock the last 0.3 to 0.5 seconds of inconsistency. The gain is real but requires that you retrain your foot to interpret motor feedback. It's not magic, and it's not for everyone. It's the next level of communication between driver and machine.</p>
+
+      
+      <div class="tip-box rir-pitstop-callout">
+        <span class="box-label">From the RealiRacing shop</span>
+        <p><strong>Before your next session, free up your rig.</strong> NWM PitStop is the clean-up + stream-priority script set we run before every session &mdash; our own product, not a third-party pick. <a href="/packs/nwm-pitstop.html?utm_source=realiracing&amp;utm_medium=blog_callout&amp;utm_campaign=pitstop&amp;utm_content=active-force-feedback-pedals-vs-load-cell">See NWM PitStop &rarr;</a></p>
+      </div>
+
+      <div id="rir-gear"><div class="gear-box">
+        <span class="box-label">The gear in this guide</span>
+        <div class="table-scroll">
+          <table class="gear-table">
+            <thead><tr><th scope="col">Pick</th><th scope="col">Why it made the list</th><th scope="col">Tested?</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=MOZA+SR-P+pedals&amp;rh=p_89%3AMOZA&amp;tag=realiracing-20" data-aff="moza-sr-p" target="_blank" rel="sponsored noopener">MOZA SR-P Load Cell Pedals</a></th><td>the pedals on my rig, managed in the same Pit House software as the R9</td><td><span class="rig-badge">Raced on</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aff-note">As an Amazon Associate I earn from qualifying purchases. Some links are affiliate links — I may earn a commission at no cost to you.</p>
+      </div></div>
+
+      <div class="cta-box">
+        <h3>Watch it, don't just read about it</h3>
+        <p>I stream and upload iRacing races on my MOZA R9 rig — real laps, real force feedback, real mistakes. See the gear from this guide working before you spend a cent.</p>
+        <a class="btn-primary" href="https://www.youtube.com/@realtape" target="_blank">▶ Subscribe on YouTube</a>
+      </div>
+      <div class="cta-box rir-pack-cta">
+        <h3>Skip the trial and error</h3>
+        <p>The force-feedback, pedal and baseline settings I actually race, written up as setup packs for MOZA, iRacing, ACC and Le Mans Ultimate. The opening section of each pack is free to read.</p>
+        <a class="btn-primary" href="/packs/">See the setup packs &rarr;</a>
+      </div>
+      <div class="cta-box rir-join-box">
+        <h3>Free FFB tuning checklist</h3>
+        <p>The order I tune force feedback in, from rig to wheelbase software to iRacing, plus the clipping check. Enter your email and the checklist opens right here. No spam, unsubscribe anytime.</p>
+        <form class="rir-join" method="post" novalidate data-api="https://netwebmedia.com/api/public/forms/submit" data-form="hub-realiracing-ffb" data-source="blog-ffb-checklist" data-campaign="ffb-checklist" data-dl="/ffb-checklist.html" data-ok="You're in. Here's your checklist:" data-bad="Enter a valid email." data-err="Something went wrong. Please try again.">
+          <div class="jr"><input id="rir-join-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@email.com" aria-label="Email address"><button class="btn-primary" type="submit">Send me the checklist</button></div>
+          <input class="hp" type="text" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="jm" role="status" aria-live="polite"></p>
+          <p class="fine">See the <a href="/privacy.html">privacy notice</a>.</p>
+        </form>
+      </div>
+
+      <h2>FAQ</h2>
+
+      <div class="faq-item">
+        <h3>Do active force-feedback pedals actually improve lap time?</h3>
+        <p>Yes, but the gain is typically 0.2 to 0.6 seconds over load cell pedals, and only after you've learned to interpret the feedback (usually 4 to 8 weeks). The improvement is most visible on bumpy tracks and in endurance racing where tire feel changes over time. On smooth tracks, the advantage is smaller. Load cells alone deliver a larger immediate gain (0.5 to 1.5 seconds over springs), so most drivers should master those first.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I use active pedals without learning to tune them?</h3>
+        <p>Yes, most active pedal systems ship with reasonable default settings that work across most cars and tracks. However, you'll unlock more of the benefit if you spend time adjusting motor response strength and spring stiffness for different cars. Beginners often find the defaults overwhelming. Wait until you're consistent with load cells before moving to active pedals if setup complexity concerns you.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Are active pedals more reliable than load cells?</h3>
+        <p>Load cells are more robust because they're purely mechanical. Active pedals add motors, electronics and power consumption, which introduces potential failure points. Most commercial active pedal systems are mature and reliable, but repair or replacement can be more expensive. If reliability matters more than feedback, stick with load cells.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Should I buy active pedals if I'm new to sim racing?</h3>
+        <p>No. Spend your budget on load cell pedals and a stable wheel base first. Active pedals require that you already understand consistent modulation and pressure feel. You'll waste most of the feedback because your foot doesn't yet know what it's feeling. After 1 to 2 seasons with load cells, revisit active pedals if you're hitting a plateau on smooth, well-known tracks.</p>
+      </div>
+    </div>
+  </main>
+
+  <div class="related">
+    <h2>Keep reading</h2>
+    <div class="related-grid">
+      <a class="related-card" href="direct-drive-wheelbase-maintenance-firmware.html"><span>Hardware</span>Direct Drive Wheelbase Maintenance and Firmware Updates Guide</a>
+      <a class="related-card" href="wheel-rim-shapes-explained.html"><span>Hardware</span>Sim Racing Wheel Rim Shapes Explained: Round, GT, and Formula</a>
+      <a class="related-card" href="button-box-handbrake-add-ons-rally-drift.html"><span>Hardware</span>Button Boxes and Handbrakes for Rally and Drift in iRacing</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 RealIRacing · iRacing User: <strong>Carlos Martinez9</strong></p>
+    <p style="margin-top:6px;font-size:0.78rem;">
+      <a href="/">Home</a> · <a href="/blog/">Blog</a> ·
+      <a href="https://realiracing.com/go/" target="_blank">realiracing.com/go</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/contact.html">Contact</a>
+    </p>
+    <p class="dg-credit" style="margin-top:8px;font-size:0.78rem;text-align:center">A <a href="https://dongaston.com/" rel="noopener" style="color:inherit;text-decoration:underline">Don Gast&oacute;n</a> company</p>
+  <div class="nwm-credit" style="flex:1 1 100%;width:100%;box-sizing:border-box;margin-top:14px;padding-top:10px;border-top:1px solid rgba(128,128,128,.25);font-size:12px;line-height:1.6;text-align:center;opacity:1">Made by <a href="https://netwebmedia.com/?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;text-decoration:underline">NetWebMedia</a> · est. 2006 · <a class="nwm-credit-cta" href="https://netwebmedia.com/free-audit.html?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;font-weight:600;text-decoration:underline;white-space:nowrap">Want a site like this? Get a free audit →</a></div>
+  </footer>
+
+  <script src="/js/ga4.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/affiliates.js" defer></script>
+  <script src="/js/join.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (typeof renderGearBox === 'function') {
+        renderGearBox('rir-gear', ["moza-sr-p"], 'The gear in this guide');
+      }
+      if (window.RIR_AFF) { RIR_AFF.hydrateLinks(); }
+    });
+  </script>
+
+</body>
+</html>
