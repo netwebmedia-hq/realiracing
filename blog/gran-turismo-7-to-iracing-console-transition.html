@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gran Turismo 7 to iRacing: What Changes for Console Drivers</title>
+  <meta name="description" content="Moving from Gran Turismo 7 to iRacing? Learn the physics shifts, multiplayer rules, and rig setup differences that console drivers face." />
+  <link rel="canonical" href="https://realiracing.com/blog/gran-turismo-7-to-iracing-console-transition.html" />
+  <meta property="og:title" content="Gran Turismo 7 to iRacing: What Changes for Console Drivers" />
+  <meta property="og:description" content="Moving from Gran Turismo 7 to iRacing? Learn the physics shifts, multiplayer rules, and rig setup differences that console drivers face." />
+  <meta property="og:url" content="https://realiracing.com/blog/gran-turismo-7-to-iracing-console-transition.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://realiracing.com/assets/photos/rig-cover.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="563" />
+  <meta property="og:image:alt" content="Cover art: overlapping isometric blocks" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://realiracing.com/assets/photos/rig-cover.jpg" />
+  <link rel="stylesheet" href="blog.css?v=20261123" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Gran Turismo 7 to iRacing: What Changes for Console Drivers",
+    "description": "Moving from Gran Turismo 7 to iRacing? Learn the physics shifts, multiplayer rules, and rig setup differences that console drivers face.",
+    "author": { "@type": "Person", "@id": "https://realiracing.com/#carlos", "name": "Carlos Martinez", "url": "https://realiracing.com/", "sameAs": ["https://www.youtube.com/@realtape","https://www.instagram.com/realiracing"] },
+    "publisher": { "@type": "Organization", "name": "RealIRacing", "url": "https://realiracing.com" },
+    "mainEntityOfPage": "https://realiracing.com/blog/gran-turismo-7-to-iracing-console-transition.html",
+    "image": "https://realiracing.com/assets/photos/rig-cover.jpg",
+    "datePublished": "2026-11-16",
+    "dateModified": "2026-11-16"
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://realiracing.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://realiracing.com/blog/"},{"@type":"ListItem","position":3,"name":"Gran Turismo 7 to iRacing: What Changes for Console Drivers","item":"https://realiracing.com/blog/gran-turismo-7-to-iracing-console-transition.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ItemList","name":"The gear in this guide","itemListElement":[{"@type":"ListItem","position":1,"name":"MOZA R9 Direct Drive Wheelbase","description":"9 N·m direct drive — the base bolted to my rig right now","url":"https://realiracing.com/blog/gran-turismo-7-to-iracing-console-transition.html#rir-gear"},{"@type":"ListItem","position":2,"name":"MOZA SR-P Load Cell Pedals","description":"the pedals on my rig, managed in the same Pit House software as the R9","url":"https://realiracing.com/blog/gran-turismo-7-to-iracing-console-transition.html#rir-gear"},{"@type":"ListItem","position":3,"name":"NVIDIA GeForce RTX 5060 Ti (8 GB)","description":"renders iRacing and NVENC-encodes the stream on the same chip","url":"https://realiracing.com/blog/gran-turismo-7-to-iracing-console-transition.html#rir-gear"},{"@type":"ListItem","position":4,"name":"1440p 120 Hz+ G-SYNC Compatible Gaming Monitor","description":"my single-screen setup — high refresh matters more than size","url":"https://realiracing.com/blog/gran-turismo-7-to-iracing-console-transition.html#rir-gear"}]}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I use my PlayStation wheel in iRacing on PC?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Most PlayStation wheels (DualSense, official PlayStation Racing Wheel, etc.) have poor or no support in iRacing on PC. Some controllers may detect as input devices but force feedback often does not work. You will need a PC-compatible wheel from Fanatec, Thrustmaster, or MOZA for a proper iRacing experience." }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does it cost to switch from Gran Turismo 7 to iRacing?",
+      "acceptedAnswer": { "@type": "Answer", "text": "If you need a PC and wheel: a used mid-range gaming PC is ~300-800 USD, a budget wheel and pedals are ~200-400 USD, and iRacing subscription is ~5 USD per month. If you already own a PC and a compatible wheel, iRacing costs ~60 USD per year. Tracks and cars are included in the base subscription." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my lap time feel so much slower in iRacing compared to Gran Turismo 7?",
+      "acceptedAnswer": { "@type": "Answer", "text": "iRacing tires have a sharper grip breakpoint, so the driving style that works in Gran Turismo 7 (late braking, smooth mid-corner power) will overshoot corners and lose time in iRacing. You need to brake earlier, turn in more decisively, and apply throttle more gradually. Your baseline lap time will drop 1-2 seconds per lap initially, then climb back as you adapt to iRacing's physics." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the best starting series for a Gran Turismo 7 player moving to iRacing?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Rookie MX-5 Cup (road racing) or Rookie street stock (oval racing) are both excellent entry points. The MX-5 Cup is slower and more forgiving, making it ideal for learning iRacing's physics and multiplayer rules. After 20-30 races and promotion to D license, you can move to GT3, Indycar Rookie, or other series depending on your preference." }
+    }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">
+      <svg class="nav-logo-wheel" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#e8ff00" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#2a2d35" stroke-width="7"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#e8ff00" stroke-width="2" stroke-dasharray="14 56" stroke-dashoffset="-10"/>
+        <line x1="20" y1="20" x2="7" y2="24" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="33" y2="16" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="20" y1="20" x2="20" y2="34" stroke="#e8ff00" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="#e8ff00"/>
+      </svg>
+      <span>Real</span>IRacing
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#media">Media</a></li>
+      <li><a href="/#content">Content</a></li>
+      <li><a class="active" href="/blog/">Blog</a></li>
+      <li><a href="/packs/">Setup Packs</a></li>
+      <li><a href="/forum/">Forum</a></li>
+      <li><a href="/gear.html">My Rig</a></li>
+      <li><a href="/#platforms">Platforms</a></li>
+      <li><a class="nav-cta" href="https://www.youtube.com/@realtape" target="_blank">Subscribe</a></li>
+    </ul>
+  </nav>
+
+  <main class="article-wrap">
+    <p class="section-label">iRacing Tips · Getting Started</p>
+    <h1>Gran Turismo 7 to iRacing: What Changes for Console Drivers</h1>
+    <div class="article-meta">
+      <span class="author"><a href="https://dongaston.com/" rel="noopener" style="color:inherit">Carlos Martinez</a></span>
+      <span class="dot">·</span>
+      <span>Updated November 16, 2026</span>
+      <span class="dot">·</span>
+      <span>9 min read</span>
+      <span class="dot">·</span>
+      <a class="meta-gear" href="#rir-gear">Gear picks ↓</a>
+    </div>
+
+        <figure class="article-photo">
+          <img src="/assets/photos/rig-cover.jpg" width="1000" height="563" alt="Cover art: overlapping isometric blocks" srcset="/assets/photos/rig-cover-sm.jpg 560w, /assets/photos/rig-cover.jpg 1000w" sizes="(max-width: 760px) 100vw, 712px" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption>Illustration: RealiRacing</figcaption>
+        </figure>
+
+    <div class="article-body">
+      <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Some links on this page may earn RealIRacing a commission at no extra cost to you. Gear I personally race on is called out as such; other picks are researched recommendations.</p>
+
+      
+
+      <p class="article-lead">Gran Turismo 7 is a polished racing sim on PlayStation, but iRacing demands a different mindset. Physics behave differently, multiplayer has real consequences, and your console wheel may not work at all. Console drivers moving to PC iRacing often find the first week harder than expected, not because they lack talent, but because they are learning a new ruleset.</p>
+
+      <p>The gap is not insurmountable. Many sim racers come from GT7 and climb iRacing licence grades without issue. The key is understanding where the two sims diverge, what your hardware needs to be, and how to reset your expectations about feedback, tire behavior, and competitive rules.</p>
+
+      <h2>Physics and tire behavior shift</h2>
+
+      <p>Gran Turismo 7 uses a physics engine tuned for console play. It is forgiving, responsive, and rewards smooth inputs. Tires grip earlier, lose grip more gradually, and mistakes are often recoverable. iRacing runs on a different engine, and the tire model is strict. It reflects real tire physics more closely, which means grip drops sharply at the edge, oversteer and understeer penalties are immediate, and the margin for error shrinks.</p>
+
+      <p>In Gran Turismo 7, you can brake late into a corner, turn in with moderate steering angle, and the car will grip. In iRacing, the same line will produce a spin or a wide exit. iRacing tires have a sharp breakpoint. Cross it and you lose traction instantly. This is not harder or easier, only different. It requires you to find the edge gradually, not search for how much the car will forgive.</p>
+
+      <ul>
+        <li>Braking points are earlier and harder in iRacing; threshold braking produces tiny threshold-braking inputs rather than long trail-braking zones</li>
+        <li>Throttle application is more linear; aggressive mid-corner power will produce oversteer, not grip</li>
+        <li>Downforce behaves more realistically; losing DRS or running in turbulent air has a stronger effect</li>
+        <li>Tire temperature builds and drops faster; a cold lap after pit stop will slide more than in GT7</li>
+        <li>Setup changes have larger effects; small camber or brake-bias adjustments shift lap time more noticeably</li>
+      </ul>
+
+      <div class="tip-box">
+        <span class="box-label">Start with the MX-5</span>
+        <p>Spend your first week driving the MX-5 Cup series. The low grip and forgiving racing format lets you learn the iRacing tire edge without the pressure of GT3 or stock car racing. Once you understand how much you can push before losing traction, moving to faster cars feels natural.</p>
+      </div>
+
+      <h2>Force feedback is weaker and more subtle</h2>
+
+      <p>Gran Turismo 7 delivers strong, almost cinematic force feedback. The wheel tugs, shakes, and communicates every road ripple. iRacing outputs force feedback, but many drivers find it feels quieter and more refined. This is partly because iRacing runs on a PC (not a PlayStation with a dedicated servo), and partly by design. iRacing feedback emphasizes small changes in grip, not dramatic shakes.</p>
+
+      <p>If you plug a DualSense or PlayStation-compatible wheel into iRacing on PC, the wheel may work for steering input but often the FFB is weak or missing entirely. iRacing was built around Fanatec, Thrustmaster, and MOZA hardware. Console wheels have mixed compatibility. Many console racers upgrading to PC iRacing also upgrade to a PC-native wheel like the <a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9</a>, which outputs iRacing's FFB faithfully.</p>
+
+      <p>The shift in feedback can feel unsettling. You lose the constant rumble and gain a quieter sense of what the tires are doing. Adapt by turning up force feedback in iRacing settings once your wheel is working, and trust the steering angle and visual cues more. Within a few races, you will read the wheel correctly.</p>
+
+      <h2>Multiplayer has real rules and consequences</h2>
+
+      <p>Gran Turismo 7 penalizes reckless driving through pit lane lane restrictions and time penalties, but collision physics are soft and casual play rarely ends a race early. iRacing is strict. A serious collision ends your race immediately, your safety rating drops, and your incident count climbs. These consequences matter. Your safety rating gates you out of faster series and cleaner racing for weeks if you drop it.</p>
+
+      <p>iRacing also enforces pit road speed limits, yellow flag procedures, and rule-of-the-road etiquette. Rejoining after a spin or off-track excursion is risky. If another car hits you while you are coming back on track, you share the blame. Many console drivers are shocked by how fragile the first lap can be. A tap that would be a nothingburger in Gran Turismo 7 becomes a 4x incident (four times the incident count) in iRacing.</p>
+
+      <ol>
+        <li>Start in Rookie and low-license series (D license oval, C license road) where the racing is less intense and you can rebuild safety rating if needed</li>
+        <li>Avoid the inside line on the first lap if you are not at the front; stay left, stay smooth, and let aggressive drivers pass</li>
+        <li>Learn pit road speed limits for each track before the race; exceeding them costs time and compounds mistakes</li>
+        <li>Understand yellow flag rules: you cannot advance position under yellow, and aggressive overtaking under caution is illegal</li>
+        <li>If you spin or go off, stay off the track until traffic clears before rejoining; a collision while rejoining is partly your fault</li>
+      </ol>
+
+      <h2>PC hardware is non-negotiable</h2>
+
+      <p>iRacing runs on Windows PC only. If you are on PlayStation, you need a PC. The good news: iRacing runs on modest hardware. A used mid-range gaming PC from 2021 or later will handle 60+ FPS at 1440p. A modern budget PC is cheaper than a PlayStation 5 Pro plus a racing wheel.</p>
+
+      <p>Your console wheel likely will not work on PC iRacing. PlayStation wheels, Xbox wheels, and even premium console wheels have poor or zero support in the iRacing driver. You will need a PC-compatible wheel like a <a href="https://www.amazon.com/dp/B07PGGDJSG?tag=realiracing-20" data-aff="logitech-g923" target="_blank" rel="sponsored noopener">Logitech G923</a>, <a href="https://www.amazon.com/dp/B01M1L2NRL?tag=realiracing-20" data-aff="thrustmaster-t300" target="_blank" rel="sponsored noopener">Thrustmaster T300</a>, or MOZA wheelbase. If you already have a PC wheel, you are set. If not, budget ~200-800 USD for a wheel and pedals depending on your budget.</p></p>
+
+      <ul>
+        <li>PC requirement: Windows 10 or 11, any CPU from the last 5 years, 16 GB+ RAM, RTX 2070 / RX 5700 or newer GPU, and 1 monitor (VR optional but not required)</li>
+        <li>Wheel requirement: Fanatec, Thrustmaster, or MOZA hardware with native PC iRacing support; console wheels often do not work reliably</li>
+        <li>Internet: wired Ethernet is preferred; WiFi adds latency and packet loss in a multiplayer race, which can cause lag and disconnections</li>
+        <li>Monitor: 60 Hz minimum, 100+ Hz recommended to match iRacing frame rates and reduce input lag</li>
+      </ul>
+
+      <h2>Setup tuning is more direct</h2>
+
+      <p>Gran Turismo 7 has deep tuning menus. iRacing also has tuning, but most tracks and series come with preset setups. Rookies cannot modify setups in Rookie class; they race with one stock setup. This is intentional. iRacing wants new drivers to learn driving first, setup second.</p>
+
+      <p>Once you advance beyond Rookie, you can tune. The iRacing setup menu is less visual than Gran Turismo 7, but the logic is clearer. A change to brake bias or downforce has a direct effect you can measure in the lap timer. iRacing also lets you download setups from the community and modify them. Many console drivers find this less overwhelming than Gran Turismo 7, where tuning is more art than science.</p>
+
+      <div class="tip-box">
+        <span class="box-label">Setup comes second</span>
+        <p>Do not obsess over setup your first week. Nine out of ten lap-time gains come from smooth inputs and understanding the tire edge, not from camber or sway bar tweaks. Run the stock setup, learn the track, and revisit setup once you have a baseline lap time.</p>
+      </div>
+
+      <h2>Licensing and progression feel different</h2>
+
+      <p>Gran Turismo 7 gates content by car level and progression milestones. iRacing gates it by safety rating and driver rating. Your safety rating (SR) is a behavior score. It climbs when you race clean, drops when you cause incidents. Your driver rating (iR) is a skill estimate, calculated like a chess rating. It rises when you beat faster drivers, falls when you lose to slower ones. Both matter, and both are visible to everyone.</p>
+
+      <p>New drivers start at Rookie license with ~1200 iR and 4.0 SR (before modifiers). To advance, you need a threshold iR (usually 1600-2000) and minimum SR (usually 3.0 to 4.0). The first month is about climbing to D license and understanding the multiplayer rules. After that, progression is real. If you want to race GT3 cars or Indycar, you will need C or B license.</p></p>
+
+      <ul>
+        <li>Safety rating starts high and drops fast if you cause damage; losing SR to 2.0 locks you out of most series until you climb back to 3.0+</li>
+        <li>Driver rating is hidden from you but public to others; it determines the strength of your competition and affects series you are eligible for</li>
+        <li>Progression is seasonal; each season is 12 weeks, and your rating can swing a lot based on a few key results</li>
+        <li>Rejoining your former GT7 friends may be hard at first; you will all be in Rookie, but your iR will reflect actual pace within a few races</li>
+      </ul>
+
+      <h2>Track learning is faster but requires precision</h2>
+
+      <p>iRacing tracks are detailed and accurate to the real world. Many are based on laser scans. This means layout is realistic, but it also means curb placement, elevation, and surface changes matter. Gran Turismo 7 tracks are stylized; iRacing tracks are documentation.</p>
+
+      <p>The upside: once you learn an iRacing track, you have learned the real track (or a very close facsimile). Many iRacing drivers say that learning Road Atlanta or Suzuka in iRacing taught them line and pace better than YouTube prep. The downside: there are fewer margin-for-error corners. A subtle brake bias adjustment or a quarter-turn of steering at the apex changes your line significantly.</p>
+
+      <p>Use iRacing's practice mode to brake-test, experiment with apexes, and build a mental map. The community builds and shares setups on sites like setups.gg. Download a decent setup, run 10 laps to feel the car, and you will be ready for a race within 30 minutes.</p>
+
+      <h2>Your first week checklist</h2>
+
+      <ol>
+        <li>Buy or borrow a Windows PC and a PC-compatible wheel; test both before committing to iRacing subscription</li>
+        <li>Start iRacing with a trial week; run Rookie MX-5 Cup or Rookie stock car (if you prefer ovals) for 5-10 races</li>
+        <li>Read iRacing's Sporting Code (available free online); pay special attention to blue flag rules and rejoining procedures</li>
+        <li>Disable high force feedback settings in iRacing controls; start conservative and tune up once you trust the wheel</li>
+        <li>Join a beginner league or use the hosted sessions (non-official races) for a few sessions to acclimate before official races</li>
+        <li>Track your lap time using the Delta bar; focus on consistency and pace over a 5-lap run, not single outlaps</li>
+        <li>After 20 official races, review your incident log and identify if incidents are your fault or due to rules misunderstanding</li>
+      </ol>
+
+      <p>The transition from Gran Turismo 7 to iRacing is not a wall. It is a shift in expectations and a new set of rules. Console drivers bring smooth inputs and racing intuition; they just need to learn where the tire edge is in iRacing, respect the multiplayer penalty system, and upgrade their PC. Within a month, most console racers find their pace and climb into D license racing. Within three months, they forget Gran Turismo 7 ever felt normal. That is when you know the transition is complete.</p>
+
+      
+      <div class="tip-box rir-pitstop-callout">
+        <span class="box-label">From the RealiRacing shop</span>
+        <p><strong>Before your next session, free up your rig.</strong> NWM PitStop is the clean-up + stream-priority script set we run before every session &mdash; our own product, not a third-party pick. <a href="/packs/nwm-pitstop.html?utm_source=realiracing&amp;utm_medium=blog_callout&amp;utm_campaign=pitstop&amp;utm_content=gran-turismo-7-to-iracing-console-transition">See NWM PitStop &rarr;</a></p>
+      </div>
+
+      <div id="rir-gear"><div class="gear-box">
+        <span class="box-label">The gear in this guide</span>
+        <div class="table-scroll">
+          <table class="gear-table">
+            <thead><tr><th scope="col">Pick</th><th scope="col">Why it made the list</th><th scope="col">Tested?</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><a href="https://www.amazon.com/dp/B0FGCDTKSX?tag=realiracing-20" data-aff="moza-r9" target="_blank" rel="sponsored noopener">MOZA R9 Direct Drive Wheelbase</a></th><td>9 N·m direct drive — the base bolted to my rig right now</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=MOZA+SR-P+pedals&amp;rh=p_89%3AMOZA&amp;tag=realiracing-20" data-aff="moza-sr-p" target="_blank" rel="sponsored noopener">MOZA SR-P Load Cell Pedals</a></th><td>the pedals on my rig, managed in the same Pit House software as the R9</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=RTX+5060+Ti+8GB+graphics+card&amp;tag=realiracing-20" data-aff="gpu-rtx-5060-ti" target="_blank" rel="sponsored noopener">NVIDIA GeForce RTX 5060 Ti (8 GB)</a></th><td>renders iRacing and NVENC-encodes the stream on the same chip</td><td><span class="rig-badge">Raced on</span></td></tr>
+            <tr><th scope="row"><a href="https://www.amazon.com/s?k=1440p+144hz+g-sync+compatible+gaming+monitor&amp;tag=realiracing-20" data-aff="monitor-1440p-120" target="_blank" rel="sponsored noopener">1440p 120 Hz+ G-SYNC Compatible Gaming Monitor</a></th><td>my single-screen setup — high refresh matters more than size</td><td><span class="rig-badge">Raced on</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="aff-note">As an Amazon Associate I earn from qualifying purchases. Some links are affiliate links — I may earn a commission at no cost to you.</p>
+      </div></div>
+
+      <div class="cta-box">
+        <h3>Watch it, don't just read about it</h3>
+        <p>I stream and upload iRacing races on my MOZA R9 rig — real laps, real force feedback, real mistakes. See the gear from this guide working before you spend a cent.</p>
+        <a class="btn-primary" href="https://www.youtube.com/@realtape" target="_blank">▶ Subscribe on YouTube</a>
+      </div>
+      <div class="cta-box rir-pack-cta">
+        <h3>Skip the trial and error</h3>
+        <p>The force-feedback, pedal and baseline settings I actually race, written up as setup packs for MOZA, iRacing, ACC and Le Mans Ultimate. The opening section of each pack is free to read.</p>
+        <a class="btn-primary" href="/packs/">See the setup packs &rarr;</a>
+      </div>
+      <div class="cta-box rir-join-box">
+        <h3>Free FFB tuning checklist</h3>
+        <p>The order I tune force feedback in, from rig to wheelbase software to iRacing, plus the clipping check. Enter your email and the checklist opens right here. No spam, unsubscribe anytime.</p>
+        <form class="rir-join" method="post" novalidate data-api="https://netwebmedia.com/api/public/forms/submit" data-form="hub-realiracing-ffb" data-source="blog-ffb-checklist" data-campaign="ffb-checklist" data-dl="/ffb-checklist.html" data-ok="You're in. Here's your checklist:" data-bad="Enter a valid email." data-err="Something went wrong. Please try again.">
+          <div class="jr"><input id="rir-join-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@email.com" aria-label="Email address"><button class="btn-primary" type="submit">Send me the checklist</button></div>
+          <input class="hp" type="text" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="jm" role="status" aria-live="polite"></p>
+          <p class="fine">See the <a href="/privacy.html">privacy notice</a>.</p>
+        </form>
+      </div>
+
+      <h2>FAQ</h2>
+
+      <div class="faq-item">
+        <h3>Can I use my PlayStation wheel in iRacing on PC?</h3>
+        <p>Most PlayStation wheels (DualSense, official PlayStation Racing Wheel, etc.) have poor or no support in iRacing on PC. Some controllers may detect as input devices but force feedback often does not work. You will need a PC-compatible wheel from Fanatec, Thrustmaster, or MOZA for a proper iRacing experience.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How much does it cost to switch from Gran Turismo 7 to iRacing?</h3>
+        <p>If you need a PC and wheel: a used mid-range gaming PC is ~300-800 USD, a budget wheel and pedals are ~200-400 USD, and iRacing subscription is ~5 USD per month. If you already own a PC and a compatible wheel, iRacing costs ~60 USD per year. Tracks and cars are included in the base subscription.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Why does my lap time feel so much slower in iRacing compared to Gran Turismo 7?</h3>
+        <p>iRacing tires have a sharper grip breakpoint, so the driving style that works in Gran Turismo 7 (late braking, smooth mid-corner power) will overshoot corners and lose time in iRacing. You need to brake earlier, turn in more decisively, and apply throttle more gradually. Your baseline lap time will drop 1-2 seconds per lap initially, then climb back as you adapt to iRacing's physics.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What is the best starting series for a Gran Turismo 7 player moving to iRacing?</h3>
+        <p>Rookie MX-5 Cup (road racing) or Rookie street stock (oval racing) are both excellent entry points. The MX-5 Cup is slower and more forgiving, making it ideal for learning iRacing's physics and multiplayer rules. After 20-30 races and promotion to D license, you can move to GT3, Indycar Rookie, or other series depending on your preference.</p>
+      </div>
+    </div>
+  </main>
+
+  <div class="related">
+    <h2>Keep reading</h2>
+    <div class="related-grid">
+      <a class="related-card" href="pit-stop-strategy-undercut-overcut-track-position.html"><span>iRacing Tips</span>Pit Stop Strategy: Undercut, Overcut, and Track Position</a>
+      <a class="related-card" href="how-to-improve-iracing-irating-fast.html"><span>iRacing Tips</span>How to Improve Your iRacing iRating Fast — Without Wrecking Your Safety Rating</a>
+      <a class="related-card" href="iracing-starter-setup-guide-2026.html"><span>iRacing Tips</span>The Complete iRacing Starter Setup for Beginners (2026)</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 RealIRacing · iRacing User: <strong>Carlos Martinez9</strong></p>
+    <p style="margin-top:6px;font-size:0.78rem;">
+      <a href="/">Home</a> · <a href="/blog/">Blog</a> ·
+      <a href="https://realiracing.com/go/" target="_blank">realiracing.com/go</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/contact.html">Contact</a>
+    </p>
+    <p class="dg-credit" style="margin-top:8px;font-size:0.78rem;text-align:center">A <a href="https://dongaston.com/" rel="noopener" style="color:inherit;text-decoration:underline">Don Gast&oacute;n</a> company</p>
+  <div class="nwm-credit" style="flex:1 1 100%;width:100%;box-sizing:border-box;margin-top:14px;padding-top:10px;border-top:1px solid rgba(128,128,128,.25);font-size:12px;line-height:1.6;text-align:center;opacity:1">Made by <a href="https://netwebmedia.com/?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;text-decoration:underline">NetWebMedia</a> · est. 2006 · <a class="nwm-credit-cta" href="https://netwebmedia.com/free-audit.html?utm_source=realiracing&amp;utm_medium=footer&amp;utm_campaign=made-by" rel="noopener" style="color:inherit;font-weight:600;text-decoration:underline;white-space:nowrap">Want a site like this? Get a free audit →</a></div>
+  </footer>
+
+  <script src="/js/ga4.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/affiliates.js" defer></script>
+  <script src="/js/join.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (typeof renderGearBox === 'function') {
+        renderGearBox('rir-gear', ["moza-r9","moza-sr-p","gpu-rtx-5060-ti","monitor-1440p-120"], 'The gear in this guide');
+      }
+      if (window.RIR_AFF) { RIR_AFF.hydrateLinks(); }
+    });
+  </script>
+
+</body>
+</html>
